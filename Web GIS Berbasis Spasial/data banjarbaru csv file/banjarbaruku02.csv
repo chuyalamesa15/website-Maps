@@ -1,0 +1,1081 @@
+osm_id,osm_type,staff_count_nurses,landuse,government,man_made,beds,medical_system_western,communication_mobile,access,tourism,operator_type,toilets_disposal,health_facility_level,building,rooms,isced_level,capacity,office,toilets_handwashing,health_facility_bed,network,healthcare,status,military,health_facility_type,opening_hours,leisure,staff_count_doctors,amenity,shop,operator,tower,name,communication_radio,emergency,longitude,latitude,geom_type
+5841467685,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,Mie Mercon Pak Harley,,,114.6147347,-3.3569354,POINT
+4617408589,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,pharmacy,,Nashrul Nita,,Rumah Herbal Madani,,,114.8578964,-3.4601512,POINT
+4840683522,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Sekolah calon Bintara,,,114.8702686,-3.4829124,POINT
+4949874221,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mobile_phone,Andri Rahardian,,SAKA Ponsel,,,114.8499667,-3.4636167,POINT
+5137426721,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mobile_phone,,,SAKA Ponsel,,,114.8501187,-3.4635748,POINT
+5793464653,nodes,,,,,,,,,apartment,,,,,,,,,,,,,,,,,,,,,,,Kos ungu,,,114.8427054,-3.4504674,POINT
+5795295853,nodes,,,,,,,,,apartment,,,,,,,,,,,,,,,,,,,,,,,Kos ijam,,,114.8477449,-3.4554758,POINT
+5800502753,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copyshop,,,Gajah Belang,,,114.8402104,-3.4506972,POINT
+6109160187,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,ayam geprek solo,,,114.8367256,-3.4423898,POINT
+7277160628,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.6388554,-3.3669072,POINT
+7203790693,nodes,,,,,,,,,,,,,,,,,political_party,,,,,,,,,,,,,,,Gerindra,,,114.663823,-3.3981587,POINT
+7203790497,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,TRAC,,,114.6896048,-3.4338068,POINT
+7203790555,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,RM SAMBAL ACAN RAJA BANJAR,,,114.67946,-3.4195769,POINT
+6758870972,nodes,,,,,,,,,viewpoint,,,,,,,,,,,,,,,,,,,,,,,,,,114.7646157,-3.4953608,POINT
+6207857792,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 4 Martapura,,,114.8470026,-3.4328134,POINT
+5475394285,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,photo,,,Borneo Digital Store Banjarbaru,,,114.8225543,-3.4420999,POINT
+4104626290,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Km 29,,,114.7859122,-3.4485795,POINT
+4305614656,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Toko Suryani,,,114.7872524,-3.4486544,POINT
+4305562405,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,Media Kalimantan,,,114.767067,-3.4457225,POINT
+4305566430,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Rumah Makan Subur Group,,,114.7581892,-3.4441634,POINT
+4104589490,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Banjar Indah,,,114.6218476,-3.3463859,POINT
+4104614689,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,"Indomaret Km 8,1",,,114.636543,-3.362771,POINT
+4104595014,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Km 8,,,114.636738,-3.3636812,POINT
+4104589623,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Ayani km 21,,,114.7105553,-3.4443326,POINT
+1805689219,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,hospital,,,,Pustu Handil Suruk,,no,114.6148213,-3.5465337,POINT
+13366063073,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,PT KMP,,,114.6536967,-3.3860581,POINT
+13368580432,nodes,,,,,,,,,,,,,,,,,,,,,,,,,Mo-Sa 08:00-18:00,,,,clothes,,,Eazywear,,,114.6674791,-3.3720881,POINT
+4236896398,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.661886,-3.3964983,POINT
+5608572706,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6715432,-3.4085204,POINT
+6764270843,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6289102,-3.3408647,POINT
+6764270873,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6321525,-3.3575537,POINT
+6764270875,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6342755,-3.3606531,POINT
+6764270878,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6372289,-3.3644587,POINT
+7203841230,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6276852,-3.3508514,POINT
+4104584190,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.6184188,-3.3384898,POINT
+7203790608,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.6747599,-3.413686,POINT
+13765570394,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,cafe,,,,Cafe 18 15,,,114.624414,-3.3334219,POINT
+9041116517,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Muhammadiyah Boarding School (MBS) Banjarbaru (in progress),,,114.8162869,-3.4780181,POINT
+6764270869,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,houseware,,,Informa,,,114.6295355,-3.3545587,POINT
+5903896532,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mobile_phone,,,Lucky Ponsel,,,114.8109799,-3.4416829,POINT
+12682708108,nodes,,,,,,,,,,,,,,,,,,,,,alternative,,,,09:00-18:00,,,,,,,Reflexology Rudy Hermanto,,,114.83831,-3.4437292,POINT
+12712311179,nodes,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,Rumah Sakit Umum Nirwana,,yes,114.8404189,-3.4391909,POINT
+12339587736,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,Bradja77 Pisang Keju,,,114.8534647,-3.4292436,POINT
+8832196558,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,AZ Express Food,,,114.8343578,-3.4431578,POINT
+11795279129,nodes,,,,,,,,,,,,,,,,,,,,,,,,,Mo-Su 09:00-06:00,,,fast_food,,,,HokBen,,,114.8343109,-3.4432907,POINT
+12296321901,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Bubur Ayam Plus 99,,,114.836797,-3.4371359,POINT
+12296321902,nodes,,,,,,,,,,,,,,,,,,,,,,,,,Su-Fr,,,restaurant,,,,Pempek Eko Putra,,,114.8349918,-3.4467919,POINT
+9050193987,nodes,,,,,,,,,,,,,,,,,telecommunication,,,,,,,,,,,,,,,Telkomsel,,,114.8476181,-3.4418391,POINT
+9065215646,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8484267,-3.4392563,POINT
+9065215647,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8484154,-3.4392555,POINT
+9065215648,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8484041,-3.4392554,POINT
+11926033503,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Central Asia,,BCA,,,114.8483925,-3.4392551,POINT
+11926033504,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle,,,Honda,,,114.8480461,-3.4372873,POINT
+11926033505,nodes,,,,,,,,,,,,,,,,,insurance,,,,,,,,,,,,,,,FIF Martapura,,,114.848031,-3.436962,POINT
+11743357346,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,Universitas Borneo Lestari,,,114.852229,-3.4613468,POINT
+3026469094,nodes,,,local_government,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Gubernur Provinsi Kalimantan Selatan,,,114.8338245,-3.4845227,POINT
+3941938236,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,Indomaret PM Noor 2,,,,,114.8679818,-3.4493758,POINT
+4104875092,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,"Indomaret A Yani Km 37,5",,,114.8489821,-3.4315882,POINT
+3941929770,nodes,,,,,,,,,,,,,,,,,,,,,,,,,07:00-22:00,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8461998,-3.4534516,POINT
+4958813823,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8502149,-3.4637529,POINT
+9021854894,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8442979,-3.4608459,POINT
+13121509933,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.848844,-3.4347853,POINT
+3941928223,nodes,,,,,,,,,,,,,,,,,,,,,,,,,07:00-22:00,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8487045,-3.4607127,POINT
+4104838993,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8470784,-3.4487219,POINT
+4104875090,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8373392,-3.4433133,POINT
+4104880689,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8679794,-3.4494278,POINT
+9021871270,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8441243,-3.4614543,POINT
+8023495065,nodes,,,government,,,,,,,,,,,,,,government,,,,,,,,Mo-Fr 08:00-17:00,,,,,,,Kantor Badan Kepegawaian Daerah dan Pengembangan Sumber Daya Manusia (BKDPSDM) Kabupaten Banjar,,,114.8482531,-3.4248062,POINT
+6764270874,nodes,,,,,,,,,,,,,,,,,,,,,pharmacy,,,,,,,pharmacy,,,,Kimia Farma,,,114.6335411,-3.3594895,POINT
+6207819500,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,post_office,,,,Kantor Pos Kemuning,,,114.8305969,-3.4451669,POINT
+4305565514,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,Budi Mulia,,,114.7693369,-3.4465372,POINT
+4104604098,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,"Indomaret Km 7,2",,,114.6308698,-3.3561167,POINT
+7399478356,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.7857034,-3.3265846,POINT
+11035395563,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.7823855,-3.3261883,POINT
+12662996043,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6883526,-3.4249941,POINT
+12592600895,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.614264,-3.4563053,POINT
+12567082254,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6402901,-3.3262632,POINT
+11391526456,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6267973,-3.3577631,POINT
+11391526593,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6236182,-3.3613029,POINT
+11346427852,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6643073,-3.3610612,POINT
+11346427853,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6504946,-3.3603998,POINT
+11063068546,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6912488,-3.3611128,POINT
+11048852506,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6143559,-3.3467273,POINT
+11035367941,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.709648,-3.3262699,POINT
+9215125080,nodes,,,,,,,,,,,,,,,,,,,,,,,,,Mo-Su 10:30-17:30,,,,furniture,,,CELLINI Banjarmasin - Galery,,,114.6320824,-3.3617414,POINT
+7832064628,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6208131,-3.3418605,POINT
+12682708107,nodes,,,,,,,,,hostel,,,,,,,,,,,,,,,,,,,,,,,Kost Khusus Putri,,,114.8382987,-3.4440553,POINT
+12702406922,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.8132081,-3.4343288,POINT
+12702406925,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,laundry,,,A Laundry,,,114.8130177,-3.4343248,POINT
+12295967309,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Warung Saida,,,114.8306179,-3.4458546,POINT
+12736338162,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,,,Toko Buah Riska,,,114.8304629,-3.4435243,POINT
+8832196863,nodes,,,,,,,,,,,,,,,,,,,,,pharmacy,,,,,,,pharmacy,,,,Apotek Thaibah,,,114.8289604,-3.4429756,POINT
+12747307840,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,optician,,,Modern Optikal,,,114.8296663,-3.4431245,POINT
+12747621450,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,general,,,Toko Mubarak,,,114.8302082,-3.4435507,POINT
+12747621462,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,general,,,Toko Kamil,,,114.8303736,-3.443553,POINT
+12747621472,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,general,,,Toko Sembako Lisa,,,114.8299312,-3.44353,POINT
+12757165222,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.8310571,-3.4430392,POINT
+12769745826,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.8312419,-3.4432729,POINT
+12843415385,nodes,,,,satellite_dish,,,,,,,,,,,,,,,,,,,,,,,,,,PT Satelit Nusantara Tiga,,,,,114.8218368,-3.4998561,POINT
+12843415386,nodes,,,,satellite_dish,,,,,,,,,,,,,,,,,,,,,,,,,,PT Satelit Nusantara Tiga,,,,,114.8216883,-3.4996228,POINT
+12796393661,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Home Stay Al Anwari Hotel Syariah Banjarbaru,,,114.8309229,-3.443647,POINT
+12770381886,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle_repair,,,,,,114.8312834,-3.4433748,POINT
+12747621467,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,watches,,,Benawa Custom Jam Dinding,,,114.8301113,-3.4435506,POINT
+12749892400,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,watches,,,Toko Jam Targibul Ikhwan,,,114.8297304,-3.4435129,POINT
+12747267761,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,tailor,,,Bordir Tasik,,,114.8292361,-3.4432577,POINT
+12736465202,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,rice,,,Mitra Tani (H. Ahur),,,114.8305841,-3.4441581,POINT
+12736465209,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,Sonic Chicken cab. Kemuning,,,114.8303619,-3.4440666,POINT
+12736338179,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,houseware,,,Toko Plastik & Kemasan Syiqi,,,114.8306012,-3.4435046,POINT
+12732750325,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,,,Toko Sayur Ahmad,,,114.8291692,-3.4433851,POINT
+12732750326,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,,,Toko Buah Alif,,,114.829166,-3.4434893,POINT
+12672444816,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,garden_centre,Win Hortinurs,,Hortibun Pusat Perbenihan Hortikultura dan Perkebunan,,,114.8387628,-3.4432949,POINT
+9074053871,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8263611,-3.4388901,POINT
+4299435998,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,Yayasan Cahaya Keluarga Madani,,RA Ulumul Qur'an Al-Madani,,,114.7893558,-3.4694211,POINT
+13842517935,nodes,,,,,,,,,attraction,,,,,,,,,,,,,,,,,,,,,,,Rumah Terbalik,,,114.8090434,-3.4969427,POINT
+13842517937,nodes,,,,,,,,,attraction,,,,,,,,,,,,,,,,,,,,,,,Stasiun Kereta Wisata,,,114.8083217,-3.4967192,POINT
+3166755866,nodes,,,,,,,,,,government,,,,,,,,,,,clinic,,,,,,,clinic,,Ministry of Health,,Puskesmas Loktabat Utara,,,114.8183913,-3.4305801,POINT
+3178229099,nodes,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,RS Pelita Insani,,,114.8515705,-3.4235825,POINT
+3610260145,nodes,,,,,,,,,,government,,,,,,,,,,,clinic,,,,,,,clinic,,Ministry of Health,,Puskesmas Dalam Pagar,,,114.8413053,-3.3887278,POINT
+11926033488,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8155033,-3.4264292,POINT
+4104820596,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8500096,-3.4235719,POINT
+4104820597,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8469468,-3.4197074,POINT
+4104820599,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8498109,-3.4105738,POINT
+4104820600,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8471882,-3.4063256,POINT
+4104838991,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8318313,-3.4246067,POINT
+4104880690,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8505963,-3.4197065,POINT
+4104880990,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8516259,-3.4240469,POINT
+4104880991,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8546893,-3.4215512,POINT
+4261923989,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.850082,-3.4013118,POINT
+13121401265,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8499879,-3.415281,POINT
+7203790495,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BRI,,,114.6977552,-3.4435512,POINT
+7203295974,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Spesial Belut Surabaya,,,114.8219656,-3.4389849,POINT
+6764270871,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BRI,,,114.6307596,-3.3559241,POINT
+6764271204,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Samsat,,,114.622838,-3.3470318,POINT
+6764271197,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Ayam Goreng Mega,,,114.6335898,-3.3587402,POINT
+4763212624,nodes,,,,,,,,,hostel,,,,,,,,,,,,,,,,,,,,,,,Penginapan Ar-Rahman,,,114.75185,-3.4358632,POINT
+8429789302,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6250512,-3.3493139,POINT
+4305565483,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Hotel Novotel,,,114.7649822,-3.4457243,POINT
+12736338180,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,stationery,,,Toko Alat Tulis Kantor Syiqi,,,114.830621,-3.4434692,POINT
+12747621473,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,clothes,,,,,,114.829862,-3.4435158,POINT
+12749892385,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yes,,,UD. Benawa Putra,,,114.8300684,-3.4434846,POINT
+12749892398,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,photo,,,Foto Anugerah,,,114.8297654,-3.4434958,POINT
+12757165219,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Takoyaki Wae,,,114.8310257,-3.4431025,POINT
+12757165220,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,cafe,,,,Kedai Teras Inklusi,,,114.8310659,-3.4431036,POINT
+12757165221,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,Jobar Burger,,,114.8310296,-3.443039,POINT
+12769745823,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,beverages,,,Es Dawet Ayu Rizky,,,114.8312266,-3.4431018,POINT
+12769745824,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle_repair,,,,,,114.8312301,-3.4431694,POINT
+12769745825,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle_repair,,,,,,114.8312363,-3.4432409,POINT
+12770381871,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,pastry,,,Pisang Keju Kemuning,,,114.8306004,-3.4434361,POINT
+12770381872,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,,,Kios Aneka Pisang,,,114.8306549,-3.4434296,POINT
+12770381873,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen_food,,,Kulinera Snack & Frozen,,,114.8306353,-3.4433791,POINT
+12770381887,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Warung Ketupat Mama Mitha,,,114.8313194,-3.4434317,POINT
+12770381888,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,general,,,Warung Barokah Mamang Madan,,,114.8313542,-3.4434752,POINT
+12749892399,nodes,,,,,,,,,,,,,,,,,,,,,pharmacy,,,,,,,pharmacy,,,,Apotek Anna,,,114.8297993,-3.4435287,POINT
+12749908201,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,,,,,,114.8297037,-3.4435374,POINT
+12295959499,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,Mama Anis,,Toko Sayur Mama Anis,,,114.8301611,-3.4435701,POINT
+12732750324,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,rice,,,Toko Beras Rakhim,,,114.8291699,-3.4433539,POINT
+3050822968,nodes,,,,,,,,,,,,,,,,,,,,,,,,,10:00-24:00,,,cafe,,,,W Kopi,,,114.8284669,-3.4426022,POINT
+12295959500,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,greengrocer,,,Kios Pisang Khadijah,,,114.8292073,-3.4432295,POINT
+12295967310,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,general,,,Toko Fadilah,,,114.8303967,-3.4448197,POINT
+11795277688,nodes,,,local_government,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Banjarbaru Selatan,,,114.818421,-3.4536653,POINT
+4305457814,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,Kepolisian Negara Republik Indonesia,,Satuan Brigadir Mobil Daerah Kepolisian Daerah Kalimantan Selatan,,,114.8031184,-3.4501365,POINT
+4305463674,nodes,,military,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,Denzipur,,,114.7979733,-3.4480444,POINT
+4305468507,nodes,,,public_service,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Komisi Pemilihan Umum Kota Banjarbaru,,,114.814631,-3.4626536,POINT
+9023161120,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8224963,-3.4424581,POINT
+9023161121,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,Bank Mandiri,,,114.8224404,-3.4424728,POINT
+9041116521,nodes,,,,,,,,,,religious,,,,,,,,,,,,,,,,,,school,,Muhammadiyah,,Muhammadiyah Boarding School Banjarbaru,,,114.8148692,-3.4613852,POINT
+9041116523,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,Banjarbaru Futsal Center,,,114.8174188,-3.4586054,POINT
+9050126084,nodes,,,public_service,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Peternakan Kalsel,,,114.8313827,-3.4419934,POINT
+9050126085,nodes,,,public_service,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Kelautan dan Perikanan Kalsel,,,114.8321549,-3.4421251,POINT
+9050126086,nodes,,,public_service,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Mal Pelayanan Publik Kota Banjarbaru,,,114.8298008,-3.4413464,POINT
+9050126087,nodes,,,,,,,,,,,,,,,,,water_utility,,,,,,,,,,,,,,,PDAM Intan Banjar,,,114.8293678,-3.4410752,POINT
+9054709401,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8225571,-3.4424608,POINT
+9054709402,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.822589,-3.442462,POINT
+9054709403,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8225281,-3.4424594,POINT
+11795282292,nodes,,,,,,,,,,,,,,,,,educational_institution,,,,,,,,,,,,,,,Dinas Pendidikan Banjarbaru,,,114.8197537,-3.4528925,POINT
+11795269830,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,,,ATM Bank Kalsel,,,114.8183367,-3.4534198,POINT
+11795279374,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Bakso Pa'Min,,,114.8177147,-3.4496998,POINT
+11652001192,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,"Doyan Ayam Liang Anggang, Banjar Baru",,,114.7537518,-3.4553024,POINT
+6140039786,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,Mo-Fr 08:00-17:00,,,,,,,Dinas PUPR Provinsi Kalsel,,,114.8219496,-3.4872919,POINT
+8333735632,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,Badan Pengelolaan Keuangan dan Aset Daerah (BPKAD) Provinsi Kalsel,,,114.8249054,-3.4863986,POINT
+8389634902,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kebun Raya Banua,,,114.8136536,-3.4907054,POINT
+8832196781,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,McDonald's,,,114.8254449,-3.4424188,POINT
+9041063803,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Badan Perencanaan dan Pembangunan Daerah Provinsi Kalimantan Selatan,,,114.8295508,-3.4839287,POINT
+9041063804,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Inspektorat Daerah Provinsi Kalsel,,,114.8267028,-3.4839482,POINT
+9041063805,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas PMD Provinsi Kalsel,,,114.8269564,-3.4845031,POINT
+9041063806,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor BPBD Provinsi Kalsel,,,114.8256689,-3.4842889,POINT
+9041063807,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Pemberdayaan Perempuan & PA Provinsi Kalsel,,,114.828278,-3.485355,POINT
+9041063808,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Badan Kesatuan Bangsa dan Politik Provinsi Kalimantan Selatan,,,114.8277025,-3.485647,POINT
+9041063809,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Lingkungan Hidup Provinsi Kalsel,,,114.8282103,-3.4891861,POINT
+9041063810,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Badan Riset dan Inovasi Daerah Provinsi Kalsel,,,114.8304369,-3.487301,POINT
+9041063811,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas PTSP Kalsel,,,114.8278612,-3.488182,POINT
+9041063812,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Perindustriaan Provinsi Kalimantan Selatan,,,114.8260891,-3.4878352,POINT
+9041063813,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,Dinas Komunikasi dan Informatika Provinsi Kalsel,,,114.8252338,-3.4894938,POINT
+9041063814,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor PIP2B Provinsi Kalimantan Selatan,,,114.82194,-3.4850829,POINT
+11795258179,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,SUZUKI Mitra,,,114.8143082,-3.444652,POINT
+13121545950,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,,,,,,114.7448232,-3.442043,POINT
+13371541373,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,Kepolisian Negara Republik Indonesia,,Markas Kepolisian Daerah Provinsi Kalimantan Selatan,,,114.8316362,-3.4889664,POINT
+13433729918,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Depo Arsip Provinsi Kalsel,,,114.8296228,-3.4875419,POINT
+13433729919,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Pendidikan dan Kebudayaan Provinsi Kalsel,,,114.8251029,-3.4888743,POINT
+13433729926,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,BAPENDA Provinsi Kalsel,,,114.8255711,-3.4862992,POINT
+13433729938,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.8224469,-3.4862851,POINT
+13433729948,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,BPOM Provinsi Kalsel,,,114.8272129,-3.4822411,POINT
+13433731456,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,DPRD Provinsi Kalimantan Selatan,,,114.8259554,-3.480942,POINT
+13433731457,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Persemaian BPTH Pemprov Kalimantan Selatan,,,114.8224444,-3.4788398,POINT
+5021258648,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8001196,-3.4493154,POINT
+6070919392,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.7421906,-3.4531146,POINT
+8832196864,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8253967,-3.4429561,POINT
+11795253328,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8183412,-3.4505878,POINT
+11926033502,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8099247,-3.4616295,POINT
+13121545951,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.7492053,-3.4429935,POINT
+4104626291,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8113674,-3.4617394,POINT
+4104626292,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8072709,-3.4468121,POINT
+4104643089,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8171939,-3.4475024,POINT
+4104643189,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8289421,-3.4602779,POINT
+4104643289,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8067583,-3.4422063,POINT
+11926033501,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8027454,-3.4617986,POINT
+12702406923,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.8131612,-3.4343302,POINT
+12702406924,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.8130673,-3.4346662,POINT
+7203295971,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,,,,114.8220543,-3.4389445,POINT
+9023154316,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8316252,-3.4389183,POINT
+9050126081,nodes,,,public_service,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,SAMSAT Banjarbaru,,,114.8322932,-3.4394514,POINT
+9050126082,nodes,,,legislative,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dewan Perwakilan Rakyat Daerah Kota Banjarbasu,,,114.8316378,-3.4399044,POINT
+9050126083,nodes,,,ministry,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas ESDM Kalsel,,,114.8323268,-3.43991,POINT
+9050126088,nodes,,,ministry,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Pekerjaan Umum Banjarbaru,,,114.8300428,-3.4402743,POINT
+10188841422,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Bukopin,,,,,114.8202629,-3.4344232,POINT
+11926033487,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,,,,114.820263,-3.4344824,POINT
+4104617490,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,"Indomaret A Yani Km 24,7",,,114.7447436,-3.4420213,POINT
+13091987550,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,laundry,,,Arba Laundry & Dry Clean,,,114.8214932,-3.4404246,POINT
+7203295973,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.8219943,-3.4389504,POINT
+4104643091,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8079421,-3.4342512,POINT
+4104820595,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8232401,-3.4350021,POINT
+4104820698,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8262659,-3.4425775,POINT
+4104839093,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.8162024,-3.4348509,POINT
+4143915291,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.7515109,-3.436844,POINT
+7203763064,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.720677,-3.4428742,POINT
+9066577626,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8066723,-3.4440307,POINT
+9065316934,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8481505,-3.4371311,POINT
+9065316932,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8481738,-3.4371374,POINT
+9065316933,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8482004,-3.4371364,POINT
+9054690174,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8463824,-3.4532397,POINT
+9054709410,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269338,-3.4430082,POINT
+9054709406,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.826934,-3.4429485,POINT
+9054709407,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269338,-3.4429303,POINT
+9054709409,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269346,-3.4430278,POINT
+9046215288,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8390542,-3.4427834,POINT
+9046215289,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BRI,,,114.8390766,-3.4427442,POINT
+9054743493,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,chemist,,,Apotek ULM,,,114.8443611,-3.4435898,POINT
+9054743494,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8390555,-3.4427894,POINT
+9054743495,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8395429,-3.4427755,POINT
+9054743496,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BNI,,,114.8395737,-3.442772,POINT
+9050221494,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8349735,-3.4427121,POINT
+9054735351,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Soto Banjar H Anang,,,114.8389785,-3.4427915,POINT
+9054735353,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.834971,-3.4426279,POINT
+9054735354,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8349723,-3.4426474,POINT
+9053981150,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Subur Group,,,114.8484081,-3.4602269,POINT
+9053981149,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Lombiok Merah,,,114.8463455,-3.4558093,POINT
+9050193981,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,computer,,,Fama Computer,,,114.8426244,-3.4414048,POINT
+9050193982,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,supermarket,,,MM Pinus,,,114.8425246,-3.4417442,POINT
+9050193983,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,electronics,,,Pondok Elektronik,,,114.8428573,-3.4417922,POINT
+8838727859,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,Mandiri,,BNI,,,114.8064788,-3.4470629,POINT
+9050221496,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BNI,,,114.8271711,-3.4430618,POINT
+8838727858,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8065129,-3.4470996,POINT
+9050126080,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,clothes,,,Kalibre,,,114.8448531,-3.4429596,POINT
+9050126090,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,BPSDMD Kalsel,,,114.834093,-3.4386681,POINT
+9046215291,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8304536,-3.4456876,POINT
+9046153128,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8436207,-3.4381921,POINT
+9046153127,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8447508,-3.4369453,POINT
+9041116522,nodes,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,RSU Syifa Medika,,,114.8165312,-3.4583279,POINT
+9023149190,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8417396,-3.4390588,POINT
+8838729456,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8530854,-3.4323641,POINT
+8838727873,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8518803,-3.4422445,POINT
+7418825935,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8472527,-3.4417777,POINT
+8838729486,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8532174,-3.4385328,POINT
+8838727846,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8034407,-3.4427047,POINT
+8832196810,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,toilets,,,,,,,114.8312296,-3.446211,POINT
+8832196850,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,cafe,,,,Janji Jiwa,,,114.8324331,-3.4437466,POINT
+8832196851,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,fitness_centre,,,,,,Aswa Studio,,,114.8323676,-3.4435013,POINT
+8832196841,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,picnic_table,,,,,,,,,114.8322668,-3.4439339,POINT
+8429789303,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6214342,-3.3557013,POINT
+8429789299,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6303727,-3.3459534,POINT
+4305596787,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Mitsubishi,,,114.7189857,-3.4427209,POINT
+6743619584,nodes,,,,,,,,,,,,,,,,,,,,,,,,,Mo-Su 09:00-21:00,,,restaurant,,,,BANJAR PERMAI,,,114.8219859,-3.4430234,POINT
+6743729129,nodes,,,,,,,,,hotel,,,,,"50",,,,,,,,,,,,,,,,,,Banjar Permai Hotel,,,114.8218563,-3.4430179,POINT
+11391498772,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,tyres,,,,,,114.6395123,-3.3676447,POINT
+11391526457,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.620136,-3.3594091,POINT
+11391526458,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6200281,-3.3594895,POINT
+11377216398,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 5 Sungai Ulin,,,114.8540386,-3.442571,POINT
+11377107327,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Lapangan Voli (Sukiyadi),,,114.8522658,-3.4409637,POINT
+11377107328,nodes,,,yes,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor UPT Tahura Sultan Adam,,,114.8515473,-3.440893,POINT
+7203790762,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,tractor_dealership,,,Traktor Nusantara,,,114.653888,-3.3851774,POINT
+9074053869,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8264319,-3.4388898,POINT
+9074053870,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8262858,-3.438891,POINT
+11035353686,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8225918,-3.3619187,POINT
+10971974373,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,books,Beni Raharjo,,Geosiana Press,,,114.8185288,-3.4286329,POINT
+7832064629,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6657217,-3.4029802,POINT
+7520827027,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Tanaman Pangan Dan Holtikultura,,,114.8143383,-3.4029033,POINT
+13842517934,nodes,,,,,,,,,attraction,,,,,,,,,,,,,,,,,,,,,,,Lorong Hantu,,,114.809155,-3.4974843,POINT
+13842517936,nodes,,,,,,,,,attraction,,,,,,,,,,,,,,,,,,,,,,,Kereta Gantung,,,114.8087106,-3.4983892,POINT
+13896717321,nodes,,,,,,,,,checkpoint,,,,,,,,,,,,,,,,,,,,,,,Pos Retribusi Tahura Sultan Adam,,,114.9357357,-3.5146673,POINT
+4104601791,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.7346824,-3.4416621,POINT
+4236896399,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,travel_agency,,,CV Mura Kata - to Palangka Raya - Sampit,,,114.6621093,-3.3970726,POINT
+5608572704,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,pastry,,,Bingka Raysa Gambut,,,114.6696483,-3.4060605,POINT
+7203790763,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,HINO,,,114.6561838,-3.3879115,POINT
+6764271135,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle,,,Yamaha,,,114.6495381,-3.3807424,POINT
+6764271122,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,Sampoerna,,,114.6465319,-3.3781611,POINT
+4763211055,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Warung Pak Lan,,,114.7506693,-3.4368443,POINT
+6900561720,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Dapur Galuh,,,114.6920065,-3.4373649,POINT
+7415972692,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 4 Banjarbaru,,,114.7124174,-3.4355845,POINT
+9920138402,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,clothes,,,KAMIJA,,,114.7496666,-3.4362258,POINT
+4104643090,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Indomaret Golf Raya,,,114.7413974,-3.4338558,POINT
+6787281785,nodes,,,,,,,,,caravan_site,,,,,,,,,,,,,,,,,,,,,,,Mess,,,114.7498791,-3.4309842,POINT
+2959618191,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,TK Madinatul 'Ilmi,,,114.7030285,-3.4258394,POINT
+6780199685,nodes,,,,,,,,,apartment,,,,,,,,,,,,,,,,,,,,,,,rmah widi,,,114.7543596,-3.4115749,POINT
+5608572705,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Warung Makan Papadaan Gambut,,,114.6708485,-3.4076228,POINT
+7390723030,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 1 Gambut,,,114.6761432,-3.4086817,POINT
+4305615296,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Pondok Pesantren YASIN,,,114.7814256,-3.4646674,POINT
+4104585292,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Trikora 1,,,114.7417828,-3.4528783,POINT
+7203790469,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Pos Polisi Liang Anggang,,,114.6997915,-3.445748,POINT
+4104604390,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Peramuan,,,114.7390249,-3.4459728,POINT
+7203790443,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Mandala,,,114.7080634,-3.4450071,POINT
+7203790461,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car_repair,,,Restu Guru,,,114.7025324,-3.4446392,POINT
+4305603805,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Waroeng Bamboe,,,114.7245005,-3.4431016,POINT
+7203790489,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.6974773,-3.4428253,POINT
+7203790490,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,,,,114.6978075,-3.4430579,POINT
+4305596933,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,Nusantara Jaya Mix,,,114.7199688,-3.4407476,POINT
+4104642889,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Angkasa,,,114.7484496,-3.4376871,POINT
+6764271205,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,electronics,,,Pondok Elektronik,,,114.6238505,-3.3472689,POINT
+4104583991,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,"Indomaret Km 5,7",,,114.6248309,-3.3472554,POINT
+8429789301,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6230087,-3.3466001,POINT
+6761386972,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Mandiri Car Drive Thru,,,,,114.6227513,-3.3443177,POINT
+7223050194,nodes,,,yes,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,PT. Pertani (Persero),,,114.6294929,-3.3460526,POINT
+4104584189,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Pramuka 87,,,114.6290408,-3.3467049,POINT
+7223050193,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle,,,Honda,,,114.6285724,-3.3469523,POINT
+6764271203,nodes,,,,,,,,,,,,,,,,,political_party,,,,,,,,,,,,,,,Partai PAN,,,114.6251208,-3.3474906,POINT
+6764271202,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mobile_phone,,,Samsung Service,,,114.625188,-3.347639,POINT
+7203837756,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,furniture,,,INFORMA,,,114.6254879,-3.3493091,POINT
+7223050138,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,tyres,PT. Trijaya Perkasa Abadi,,GT Radial,,,114.6256156,-3.3494417,POINT
+4654929290,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car_repair,,,Ford,,,114.6258769,-3.3494621,POINT
+4104589491,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,"Indomaret Km 6,7",,,114.6278338,-3.3510474,POINT
+3514016637,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,Bank Mitra,,,114.6273388,-3.3514894,POINT
+4104589589,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Beruntung Jaya,,,114.6227092,-3.3522848,POINT
+6764270870,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Polsek Kertak Hanyar,,,114.6300249,-3.3549486,POINT
+9843029523,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Amaris Hotel Banjar,,,114.6294043,-3.3542508,POINT
+6653451585,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,,,,114.6271824,-3.3522332,POINT
+4555555993,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,supermarket,,,Giant Ekstra,,,114.626732,-3.3521176,POINT
+8432652259,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6302935,-3.3355106,POINT
+8429789289,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6335538,-3.3328008,POINT
+8429789292,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.620879,-3.3354048,POINT
+8429789293,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6217561,-3.336085,POINT
+8432652260,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6325707,-3.3385779,POINT
+4104584089,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,convenience,,,Indomaret Pramuka 34,,,114.6285646,-3.341126,POINT
+6761790324,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Wong Solo,,,114.6289084,-3.3428216,POINT
+6653418883,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,supermarket,,,Giant Express,,,114.6219068,-3.3426769,POINT
+6761386931,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BCA,,,114.6209968,-3.3421484,POINT
+12295981859,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Hotel Aeris,,,114.8222486,-3.4391985,POINT
+12330494001,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,Kepolisian Negara Republik Indonesia,,Kepolisian Resor Banjarbaru,,,114.8365354,-3.4433769,POINT
+12383492854,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,stationery,,,Toko Usaha Jaya,,,114.8291443,-3.4445104,POINT
+12662996042,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6994878,-3.4151866,POINT
+7203790496,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6920793,-3.4357188,POINT
+7203790506,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.6894657,-3.4331729,POINT
+12762092572,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8657446,-3.3627729,POINT
+11715723498,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,jewelry,Beni Raharjo,,Ratu Permata Nusantara,,,114.8490344,-3.4077717,POINT
+7223050140,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle_repair,,,Yamaha,,,114.6253687,-3.349083,POINT
+8429789297,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.6177086,-3.3373522,POINT
+11035367942,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.7094388,-3.3264065,POINT
+11035353687,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8226911,-3.3629014,POINT
+5382844076,nodes,,,,,,,,,,,,,,,,,estate_agent,,,,,,,,,,,,,,,Kantor Manajemen Persada Mas,,,114.6351613,-3.3659475,POINT
+6764270877,nodes,,,,,,,,,,,,,,,,,political_party,,,,,,,,,,,,,,,Partai Nasdem,,,114.6375904,-3.3649148,POINT
+6764270876,nodes,,,,,,,,,,,,,,,,,telecommunication,,,,,,,,,,,,,,,Indosat Oredoo,,,114.6344875,-3.3608942,POINT
+9215114338,nodes,,,,,,,,,,,,,,,,,estate_agent,,,,,,,,"Mo-Fr 09:00-17:00; Sa 09:00-16:00",,,,,,,PRIMERA Properti - Banjarmasin,,,114.6322046,-3.3616919,POINT
+7996549088,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,supermarket,,,Loket PPOB Uvaya,,,114.6161472,-3.3449228,POINT
+6764271207,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Otoritas Jasa Keunangan,,,114.6198951,-3.342042,POINT
+6761386930,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,Bank Muamalat,,,114.6198526,-3.3406316,POINT
+6764271208,nodes,,military,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,,,,114.6190344,-3.3407989,POINT
+4338188390,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,,electronics,Fajri,,Fajri Sevice Elektronik,,,114.8670354,-3.400621,POINT
+4338190389,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Polsek Astambul,,,114.8956738,-3.3775749,POINT
+3021606949,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Camat Astambul,,,114.895648,-3.3777696,POINT
+8838729450,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,AZ Express Food,,,114.8559344,-3.4266536,POINT
+4839771325,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,ATM BRI 623,,,,,114.8924218,-3.4565606,POINT
+8838727874,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8553171,-3.4445901,POINT
+7203841229,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Chevrolet,,,114.629225,-3.3528541,POINT
+6758870971,nodes,,,,,,,,,viewpoint,,,,,,,,,,,,,,,,,,,,,,,,,,114.7622043,-3.4931647,POINT
+9041116520,nodes,,,,,,,,,,,,,,,,,educational_institution,,,,,,,,,,,,,,,Pondok Pesantren Hidayatullah,,,114.81195,-3.4835252,POINT
+9041116519,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Islam Integral Hidayatullah Banjarbaru,,,114.8117148,-3.4832093,POINT
+4299436210,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,Yayasan Cahaya Keluarga Madani,,MTs Ulumul Qur'an Al-Madani,,,114.7895988,-3.4691367,POINT
+4305622843,nodes,,,,,,,,,,,,,,,,,ngo,,,,,,,,,,,,,,,Bina Autis Indonesia,,,114.7899361,-3.4693155,POINT
+4299436380,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,Yayasan Cahaya Keluarga Madani,,Madani Daycare,,,114.7895657,-3.4695226,POINT
+8021151722,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.7892929,-3.4709189,POINT
+8389681701,nodes,,,,,,,,,artwork,,,,,,,,,,,,,,,,,,,,,,,,,,114.8074474,-3.5023345,POINT
+7832064649,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.735802,-3.5569636,POINT
+1805654312,nodes,,,,,,,,,attraction,,,,,,,,,,,,,,,,,,,,,,,,,,114.761782,-3.543349,POINT
+8832196879,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,kiosk,,,,,,114.8235798,-3.4428638,POINT
+9023161119,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8257392,-3.4426397,POINT
+9054735352,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8349747,-3.4426048,POINT
+8832196855,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,,,,114.8323213,-3.4427784,POINT
+9050221493,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BRI,,,114.8349057,-3.4427433,POINT
+4104839094,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,"Indomaret Km 33,5",,,114.8209393,-3.442379,POINT
+8832196782,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8239411,-3.4419065,POINT
+9012967775,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Public Safety Center - Dinkes Banjarbaru,,PSC 119 Banjarbaru,,ambulance_station,114.8271638,-3.4417932,POINT
+8832196787,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8322137,-3.441481,POINT
+9050193988,nodes,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,RSU Al-Mansyur Medika,,,114.8480654,-3.4418648,POINT
+5792150253,nodes,,,,,,,,,hostel,,,,,,,,,,,,,,,,,,,,,,,,,,114.859714,-3.4414533,POINT
+7390743763,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 2 Martapura,,,114.8761851,-3.4398871,POINT
+4177909589,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Indomaret Cempaka Banjarbaru,,,114.8519269,-3.491309,POINT
+8146353600,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,Gedung KH Idham Khalid,,,114.8349068,-3.4843667,POINT
+7390775345,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 1 Karang Intan,,,114.9276526,-3.478648,POINT
+4545977883,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Al-Azhar,,,114.8165959,-3.4721619,POINT
+7415947072,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 3 Banjarbaru,,,114.8423463,-3.4743309,POINT
+9050098029,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMK Negeri 3 Banjarbaru,,,114.8416516,-3.4748316,POINT
+9023130081,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BCA,,BCA,,,114.8516356,-3.4753427,POINT
+3164269982,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,clinic,,,,Puskesmas Sungai Tiung,,,114.8389674,-3.5016287,POINT
+3610366773,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Polsek Sungai Tabuk,,,114.7045377,-3.3368023,POINT
+4943632322,nodes,,,,,,,,,camp_site,,,,,,,,,,,,,,,,,,,,,,,Danau Seran,,,114.791349,-3.489631,POINT
+4554886090,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,Su-Fr 08:00-17:00,,,,,,,PT. EAGLE HIGH PLANTATIONS,,,114.7245818,-3.4430786,POINT
+4555402189,nodes,,,,,,,,,artwork,,,,,,,,,,,,,,,,,,,,,,,KCG cluster Jasmine,,,114.7049205,-3.4303811,POINT
+4580625589,nodes,,,,,,,,,motel,,,,,,,,,,,,,,,,,,,,,,,Rumah feri,,,114.7242408,-3.4283697,POINT
+4586974189,nodes,,,,,,,,,attraction,,,,,,,,,,,,,,,,,,,,,,,Londry sukamara,,,114.7228533,-3.4381817,POINT
+4643105396,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Al Manshur,,,114.825237,-3.4463029,POINT
+4849142921,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Rindam Secata,,,114.7527829,-3.4433825,POINT
+5075749526,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Warung Pak Jo,,,114.7871589,-3.448819,POINT
+6070919393,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,BAKSO UNYIL,,,114.7421417,-3.4523177,POINT
+6071013085,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,hospital,,,,RS. TNI AU Syamsudin Noor,,,114.7443104,-3.4447362,POINT
+6071013485,nodes,,,,,,,,,,,,,,,,,estate_agent,,,,,,,,,,,,,,,komplek GRIYA ULIN PERMAI,,,114.7410631,-3.4536566,POINT
+6072177985,nodes,,,,,,,,,apartment,,,,,,,,,,,,,,,,,,,,,,,Rumah NINDHI,,,114.737914,-3.4555823,POINT
+7171600285,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,electronics,,,rumah mas dar,,,114.8187579,-3.420952,POINT
+6070919389,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,PT. SINAR NUSANTARA INDUSTRIES,,,114.7274702,-3.5406257,POINT
+6070919394,nodes,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,PT. INDOFOOD SUKSES MAKMUR Tbk,,,114.7305636,-3.5494396,POINT
+4866037822,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,cafe,,,,,,,114.8495451,-3.4017244,POINT
+7438282555,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,bakery,,,,,,114.8480345,-3.4040207,POINT
+3022357663,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Camat Martapura Timur,,,114.8469567,-3.3977205,POINT
+9065308241,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8489123,-3.4307011,POINT
+8838729439,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8472789,-3.4355538,POINT
+4104880989,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,"Indomaret A Yani km 37,2",,,114.8481978,-3.4357403,POINT
+4299965331,nodes,,,,,,,,,,,,,,,,,Real_Estate_Company,,,,,,,,,,,,,,,PT. Meranti Griya Nusantara,,,114.8441766,-3.437062,POINT
+2448818869,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,BPN Banjar,,,114.8481774,-3.42559,POINT
+2448818853,nodes,,,,,,,,,hostel,,,,,,,,,,,,,,,,,,,,,,,Sultan Sulaiman,,,114.8491911,-3.4261843,POINT
+7390743718,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 1 Martapura,,,114.8480795,-3.4164772,POINT
+7073796686,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Pemerintah Kabupaten Banjar,,,114.8481808,-3.4089885,POINT
+9023130079,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8494714,-3.4619069,POINT
+9023130077,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8503377,-3.4632366,POINT
+9023130078,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8511964,-3.4654382,POINT
+9013013421,nodes,,,,,,,,,,,,,,,,,,,,,pharmacy,,,,,,,pharmacy,,,,Apotek Alifa Farma,,,114.8482707,-3.4587285,POINT
+9024653711,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 4 Sungai Besar,,,114.8522222,-3.4579445,POINT
+9061237468,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Lapangan Basket Ratu Elok,,,114.8450795,-3.4547143,POINT
+9051967411,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Hotel Ratu Elok,,,114.8467666,-3.4540543,POINT
+5793805654,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,W. M kwitiaw,,,114.8442036,-3.4535094,POINT
+9023149186,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BNI,,,114.8461904,-3.4532712,POINT
+9023149187,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8462941,-3.4532402,POINT
+5791988054,nodes,,,,,,,,,apartment,,,,,,,,,,,,,,,,,,,,,,,Kos lisda,,,114.8507384,-3.4465483,POINT
+7418825936,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8498084,-3.4455509,POINT
+9023149189,nodes,,,,,,,,,,,,,,,,,,,,,clinic,,,,,,,clinic,,,,LMMC,,,114.8443635,-3.4436263,POINT
+4839763537,nodes,,,,,,,,,,,,,,,,,,,,,,,,,24/7,,,atm,,ATM BNI,,,,,114.8479447,-3.443623,POINT
+4119339589,nodes,,,,,,,,,hostel,,,,,,,,,,,,,,,,,,,,,,,Kost,,,114.8494081,-3.443621,POINT
+9023149188,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8446764,-3.4434613,POINT
+7418825937,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Wong Solo,,,114.8469448,-3.4428355,POINT
+9050126079,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,bakery,,,Arsila,,,114.8471656,-3.4427786,POINT
+3941932725,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,indomaret BMS,,Indomaret PM Noor,,,114.8508269,-3.4432758,POINT
+3610260144,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Polsek Martapura Timur,,,114.8410361,-3.3884057,POINT
+4545994405,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Pasta Gio,,,114.812634,-3.4329676,POINT
+10188843879,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,fast_food,,,,Warung Seblak,,,114.8190181,-3.4344558,POINT
+7415962753,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 2 Banjarbaru,,,114.8323202,-3.4349232,POINT
+4300167461,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,,,ATM Center Madani Land,,,114.8138355,-3.4345783,POINT
+4545990698,nodes,,,,,,,,,,,,,,,,,yes,,,,,,,,Sa-Th 09:00-17:00,,,,,,,Madani Land Property,,,114.8136627,-3.434641,POINT
+6207856861,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,MI Negeri 16 Banjar,,,114.828824,-3.4219391,POINT
+7520827026,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8119089,-3.4208376,POINT
+9023161858,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8114119,-3.4617319,POINT
+9023161859,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8114101,-3.4617531,POINT
+9046215292,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8339707,-3.4608464,POINT
+9023161862,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8108989,-3.4571359,POINT
+9023161861,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8109666,-3.4571485,POINT
+9023161860,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Palm Mart,,,114.8107828,-3.4570713,POINT
+8838727833,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Depot Stasiun Soto,,,114.806698,-3.4466595,POINT
+8838727860,nodes,,,,,,,,,,,,,,,,,,,,,clinic,,,,,,,clinic,,,,Klinik Praktama Asri,,,114.8057812,-3.4482413,POINT
+4300590831,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Budi Luhur,,,114.7877405,-3.4485863,POINT
+8838727870,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.792418,-3.4500375,POINT
+4428325296,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,doctors,,,,"dr. Suka Dwi Rahardja, Sp.PA",,,114.8367126,-3.4527694,POINT
+4305889651,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Villa Bunga's,,,114.7854838,-3.4514104,POINT
+8838727847,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8068486,-3.4388687,POINT
+4104820700,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Indomaret Panglima Batur 42,,,114.8385908,-3.4393224,POINT
+9023149191,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8379546,-3.4389581,POINT
+9023149192,nodes,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,RS Mawar,,,114.8380571,-3.4387948,POINT
+4104820699,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,convenience,,,Indomaret Panglima Batur,,,114.8233293,-3.4391789,POINT
+9050193980,nodes,,,,,,,,,,,,,,,,,,,,,laboratory,,,,,,,,,,,Lab Klinik Mitra,,,114.8427279,-3.4398923,POINT
+8838727840,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8055797,-3.4438266,POINT
+9050221498,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,bank,,,,BTN,,,114.8176052,-3.4435617,POINT
+9023161118,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BCA,,BCA,,,114.8262382,-3.4434858,POINT
+9023161117,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,Bank Mandiri,,Bank Mandiri,,,114.8262719,-3.4434875,POINT
+9050193984,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Kehutanan Kalsel,,,114.841383,-3.4434134,POINT
+9050193985,nodes,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Hotel Batung Batulis Banjarbaru,,,114.8403293,-3.4435261,POINT
+9046215290,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8327648,-3.4436345,POINT
+8832196925,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BRI,,BRI,,,114.8141786,-3.4450009,POINT
+8832196828,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,motorcycle,,,KTM Austria,,,114.831877,-3.4450536,POINT
+8832196822,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8307556,-3.4452169,POINT
+9015696944,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,Mining Eng - ULM,,,114.8406009,-3.4448583,POINT
+8832196559,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,restaurant,,,,Wong Solo,,,114.8323898,-3.4431243,POINT
+9054709408,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269354,-3.4430636,POINT
+9050221495,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269353,-3.4430449,POINT
+9054709405,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269349,-3.4429653,POINT
+9054709404,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,atm,,BNI,,BNI,,,114.8269348,-3.4429844,POINT
+8832196865,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mobile_phone,,,,,,114.8252259,-3.4429725,POINT
+8838729455,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8531031,-3.432455,POINT
+8838729515,nodes,,,,mast,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8620477,-3.4428723,POINT
+9840192607,nodes,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dharma Wanita Persatuan Provinsi Kalimantan Selatan,,,114.6191063,-3.3394627,POINT
+9840151104,nodes,,,,,,,,,,,,,,,,,,,,,laboratory,,,,,,,,,,,Laboratorium Kesehatan Kalimantan Selatan,,,114.6151306,-3.3388238,POINT
+4305565940,nodes,,,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,RINDAM,,,114.7534866,-3.4445019,POINT
+4305599518,nodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Pondok Pesantren Al-Falah,,,114.7313582,-3.4435411,POINT
+10158827572,nodes,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114.8816817,-3.4897045,POINT
+2790234721,nodes,,,,,,,,,,,,,,,,,,,,,,,,,"Mo-Fr 16:30-23:00; Sa-Su 16:30-24:00",,,cafe,,Royadin Muslim,,Kedai Madani,,,114.8137153,-3.4346715,POINT
+901523369,ways_poly,,education,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN 2 Guntung Paikat,,,114.837724649272,-3.44692181205764,POLYGON
+1228760901,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Sejumput Gang Penghulu,,,114.857548817716,-3.42820924446481,POLYGON
+1228760902,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Sejumput Gang Ridho,,,114.85760124193,-3.42763742555618,POLYGON
+954932205,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.857175077419,-3.44551273700227,POLYGON
+954932203,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.857793769275,-3.44595559643366,POLYGON
+954932204,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.85794115,-3.4460273,POLYGON
+1178760557,ways_poly,,,recruitment,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,BKN Banjarmasin Kantor Regional VIII,,,114.853814639789,-3.44565408868555,POLYGON
+1031576791,ways_poly,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,Puskesmas Sungai Ulin,,,114.868756317528,-3.44634639371255,POLYGON
+1226898016,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 1 Sungai Ulin,,,114.853605579981,-3.43810228072253,POLYGON
+954932177,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.813682160278,-3.44402660673331,POLYGON
+310528513,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Jawa Laut,,,114.852873989253,-3.41162533317433,POLYGON
+586919354,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tanjung Rema,,,114.852144767984,-3.41463654349612,POLYGON
+1226898014,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,Mo 13:50-17:50,,,marketplace,,,,Pasar Senin,,,114.856036077896,-3.43993528791011,POLYGON
+1367354741,ways_poly,,,,,,,,,,religious,,,,,,,,,,,hospital,,,,,,,hospital,,,,Rumah Sakit Islam Sultan Agung Banjarbaru,,yes,114.699050889194,-3.43114829059255,POLYGON
+561960954,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Mandi Angin Barat,,,114.932900702158,-3.48876706766976,POLYGON
+561960953,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Padang Panjang,,,114.928450062856,-3.47115737198965,POLYGON
+1226898017,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.855779874513,-3.44921462527772,POLYGON
+1226898011,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,kindergarten,,,,,,,114.858990928569,-3.43621494220112,POLYGON
+1204236586,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.9275378,-3.45511125,POLYGON
+1237202182,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Penyambaran,,,114.940553051092,-3.44293928947429,POLYGON
+1360431939,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,SD Negeri Gudang Tengah,,,114.716653888289,-3.33084730997321,POLYGON
+761238173,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Karang Intan,,,114.924995533136,-3.43186324543087,POLYGON
+761238174,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Karang Intan,,,114.925379303321,-3.43515434741393,POLYGON
+761238175,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Lihung,,,114.925884141388,-3.43593013624791,POLYGON
+793371313,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.848284039915,-3.4194809513876,POLYGON
+663178137,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,bakery,,,Roti Gembong Kota Raja Cabang Martapura,,,114.845168746357,-3.4365321975585,POLYGON
+974424109,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,10:10-24:00,,,cafe,,,,Sukacita Kopi & Sukaria,,,114.839243805299,-3.44420153973901,POLYGON
+1369494960,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,general,,,,,,114.839706701883,-3.44712417879193,POLYGON
+297476098,ways_poly,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Sungai Ulin,,,114.8624018,-3.45185465,POLYGON
+561948390,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,fast_food,,,,KFC,,,114.82884506892,-3.44255791435493,POLYGON
+1338747957,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,hardware,,,Toko Pecah Belah Pa Haji Serba Jadi,,,114.828975263515,-3.44459960854093,POLYGON
+561948368,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 1 Banjarbaru,,,114.826112568804,-3.44405206927238,POLYGON
+663166625,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Bangkal,,,114.817289611746,-3.51210678283522,POLYGON
+1031585150,ways_poly,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,Rumah Sakit Umum Syifa Medika,,,114.816932569296,-3.45815675427654,POLYGON
+784687282,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.8256452,-3.43196135,POLYGON
+586919347,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Sipai,,,114.82905855,-3.4219103,POLYGON
+579901240,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Bumi Makmur,,,114.631045931811,-3.5614010608927,POLYGON
+1287581939,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Handil Birayang Atas,,,114.637974635685,-3.54778674753143,POLYGON
+1287581940,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Handil Babirik,,,114.6302446,-3.54124475,POLYGON
+1287581941,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Handil Gayam,,,114.623108519271,-3.54395767099245,POLYGON
+1287581942,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Handil Suruk,,,114.6140107,-3.5453682,POLYGON
+310202171,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 8,,,114.784668371697,-3.47637030700766,POLYGON
+1237202191,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,marketplace,,,,Pasar Mandiangin,,,114.9364150438,-3.49358752769495,POLYGON
+1226898019,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.853191553656,-3.46104586789651,POLYGON
+954932184,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.848955469677,-3.44439241287813,POLYGON
+1189924207,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.8027482,-3.44951355,POLYGON
+1110455797,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.8060362,-3.43620505,POLYGON
+954932180,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.808033854262,-3.44130694688368,POLYGON
+720135226,ways_poly,,,,,,,,,camp_site,,,,,,,,,,,,,,,,,,,,,,,,,,114.791435285548,-3.48947372838531,POLYGON
+310922753,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.838404362715,-3.50254588288964,POLYGON
+663166623,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Cempaka,,,114.838597412445,-3.50168408500005,POLYGON
+561948388,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,kiosk,,,Toko Sumber Jaya Borneo,,,114.82864025,-3.44256445,POLYGON
+954273691,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,STMIK BANJARBARU,,,114.82279126541,-3.44340531888256,POLYGON
+561948299,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,townhall,,,,Balai Kota Banjarbaru,,,114.830946756081,-3.43875598306789,POLYGON
+1002556044,ways_poly,,,public_service,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Perdagangan Kota Banjarbaru,,,114.8301886,-3.4394149,POLYGON
+1191572568,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.825343945541,-3.43778097415211,POLYGON
+954273677,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,kindergarten,,,,PAUD TK KB & TPA Citra Indonesia,,,114.831313602285,-3.44537360697369,POLYGON
+954273695,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMK Negeri 1 Banjarbaru,,,114.814156797379,-3.44732172674331,POLYGON
+1002851571,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,Sa-Th 07:30-15:00,,,restaurant,,,,Nasi Pecel Cap Somo Gambul,,,114.811876658408,-3.43071336986645,POLYGON
+784687285,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.8251738,-3.4324409,POLYGON
+1002556198,ways_poly,,,public_service,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,Kementerian Perindustrian Republik Indonesia,,Balai Standardisasi dan Pelayanan Jasa Industri Kota Banjarbaru,,,114.82957882774,-3.43856918908682,POLYGON
+1226898015,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,wed 14:00-17:50,,,marketplace,,,,Pasar Rabu,,,114.859314914214,-3.43547066238143,POLYGON
+1185488843,ways_poly,,,,,,,,,,,,,,,"3",,,,,,,,,,,,,school,,,,SMA PGRI Martapura,,,114.861813473692,-3.43615320407222,POLYGON
+1185488844,ways_poly,,,,,,,,,,,,,,,"3",,,,,,,,,,,,,school,,,,SMK Negeri 1 Martapura,,,114.861317758827,-3.4354369208913,POLYGON
+901534724,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,Pondokan Galuh Suari,,,114.839600505672,-3.44735707788608,POLYGON
+1002464699,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,cafe,,,,Aeon,,,114.844237413119,-3.44674782509459,POLYGON
+1002464713,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,,,,114.842159591691,-3.4465869292738,POLYGON
+1366730325,ways_poly,,,,,,,,,,government,,,yes,,,,,,,,clinic,,,,"Mo-Th 08:00-11:00; Fr 08:00-10:00; Sa 08:00-11:00",,,clinic,,Ministry of Health,,Puskesmas Banjarbaru Selatan,,,114.829690384989,-3.44423324887565,POLYGON
+974417293,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,09:00,,,,hairdresser,,,Salon & Depot Rudy Hermanto,,,114.838217912219,-3.44382225205027,POLYGON
+711257528,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Beruntung Baru,,,114.62325621098,-3.50107134325395,POLYGON
+434840248,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Keladan Baru,,,114.621453359251,-3.48041780382589,POLYGON
+1029927337,ways_poly,,,,,,,,,,military,,,,,,,,,,,hospital,,,,,,,hospital,,TNI AU Syamsudin Noor,,RS TNI AU Syamsudin Noor,,,114.7447401099,-3.44473782913808,POLYGON
+875179311,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,TK SD Ialam Al-Azhar 37 & SMP Islam Al-Azhar 47,,,114.816602652043,-3.47219780881285,POLYGON
+663166620,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Cempaka,,,114.852300848447,-3.47998116941062,POLYGON
+1191572581,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.824825,-3.43832595,POLYGON
+875176723,ways_poly,,,government,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Governor Office of South Kalimantan Province,,,114.833819893265,-3.48452269115518,POLYGON
+1237202178,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Kiram,,,114.9133631,-3.51474625,POLYGON
+547363626,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.845605137644,-3.4446016923204,POLYGON
+795319272,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,,,,114.854114776571,-3.41756564006682,POLYGON
+1002860314,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,TPA,,,114.8567731,-3.4381863,POLYGON
+1237202184,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Arfat,,,114.912363060926,-3.40458704649116,POLYGON
+625306753,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Baru,,,114.870447797946,-3.39989629269992,POLYGON
+1189931342,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.74343621165,-3.4457680757539,POLYGON
+1189931339,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,,,,114.738842383892,-3.44320856601062,POLYGON
+1237202181,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Landas,,,114.941204540587,-3.45410797072351,POLYGON
+771665070,ways_poly,,,,,,,,,,,,,office,,,,energy_supplier,,,,,,,,,,,,,,,PT. PLN (Persero) ULP Gambut,,,114.708104456823,-3.44460077374429,POLYGON
+702666712,ways_poly,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Q-Hotel Grand Dafam,,,114.84940550912,-3.43943967754753,POLYGON
+635914297,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,police,,,,Polsek Martapura Timur,,,114.847302890541,-3.42015073035261,POLYGON
+344135198,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Loktabat Utara,,,114.817536817401,-3.43116430037751,POLYGON
+431385988,ways_poly,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Asrama Haji Embarkasi Banjarmasin,,,114.778382724911,-3.4506578059397,POLYGON
+979431564,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,,,,,,,114.8452282,-3.45473215,POLYGON
+355026966,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Murung Keraton,,,114.85038265,-3.40673605,POLYGON
+355025825,ways_poly,,,,,,,,,,,,,house,,,,,,,,,,,,,,,kindergarten,,,,PAUD Riyadussholihin,,,114.850550342043,-3.40686743268953,POLYGON
+297476297,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Keraton,,,114.847695228073,-3.42004065708785,POLYGON
+586919359,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pasayangan Selatan,,,114.8453308,-3.4039367,POLYGON
+975209068,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 4 Sungai Besar,,,114.85234925,-3.45794515,POLYGON
+565204089,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.8061623,-3.43623045,POLYGON
+704740061,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,toilets,,,,,,,114.855185766211,-3.42774732378375,POLYGON
+547361451,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,qardhan hasanah,,,114.844352094505,-3.43618727412759,POLYGON
+344652639,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Loktabat Selatan,,,114.820516223457,-3.45300666705046,POLYGON
+1189924212,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.79706425,-3.45097275,POLYGON
+561948382,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Hotel Rahayu,,,114.825798440349,-3.44251422477786,POLYGON
+561948380,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,bank,,,,Bank Kalsel KCP Banjarbaru,,,114.826453525256,-3.44249753541912,POLYGON
+1366734308,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Pagi Jalan Jati,,,114.829065681395,-3.44460775603134,POLYGON
+547365854,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.832488545926,-3.44204692449638,POLYGON
+561948392,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,police,,Kepolisian Negara Republik Indonesia,,Markas Kepolisian Sektor Banjarbaru Kota,,,114.829640087887,-3.44208713166114,POLYGON
+663168810,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,kindergarten,,,,TK Harapan Mulya,,,114.828402571348,-3.44888614306149,POLYGON
+349190479,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Tambak Padi 1,,,114.63674445,-3.52252135,POLYGON
+564950323,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Sirkuit Chandra Kirana,,,114.769211519235,-3.45261671194235,POLYGON
+586919358,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pasayangan Barat,,,114.842871816198,-3.40555457710446,POLYGON
+1315507236,ways_poly,,,statistics,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Badan Pusat Statistik Provinsi Kalimantan Selatan,,,114.815267831539,-3.462614079728,POLYGON
+586919357,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Pasayangan,,,114.844834026021,-3.40197587915483,POLYGON
+349190888,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 2 Gambut,,,114.6518778,-3.47801565,POLYGON
+954932197,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,MA Negeri 2 Martapura,,,114.853914025276,-3.43198098847615,POLYGON
+561948383,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Hotel Anggrek,,,114.826989325407,-3.44244192229725,POLYGON
+561948381,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,stationery,,,Monetta Stationery,,,114.826059224753,-3.44251891326515,POLYGON
+561948302,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 1 Banjarbaru,,,114.827230657875,-3.44490196036931,POLYGON
+1002862227,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Duta Rasa,,,114.8232389,-3.43917555,POLYGON
+1191572572,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.8249658,-3.43871165,POLYGON
+578365583,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,SDN HANDIL SURUK 2,,,114.615039549722,-3.54724401306461,POLYGON
+663166622,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Sungai Tiung,,,114.839443534215,-3.5016099306395,POLYGON
+771665032,ways_poly,,,migration,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Imigrasi Kelas 1 TPI Banjarmasin,,,114.71992118395,-3.44397911208886,POLYGON
+771665047,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Mitsubishi,,,114.718945261473,-3.4422112883798,POLYGON
+310195498,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Camat Landasan Ulin,,,114.743460798494,-3.44083042638177,POLYGON
+344135199,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Mentaos,,,114.836532722895,-3.43366303194489,POLYGON
+1189931933,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.695351977937,-3.44544490938709,POLYGON
+1002464685,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.843900935806,-3.44831411869637,POLYGON
+1002464696,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.844162577615,-3.44722498543068,POLYGON
+1328665495,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,copyshop,,,Afifa Fotocopy,,,114.844462255449,-3.44657890574068,POLYGON
+547363598,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.84233287259,-3.44391757057257,POLYGON
+860583263,ways_poly,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,Rumah Sakit Umum Daerah Idaman Banjarbaru,,yes,114.801152039668,-3.460819037667,POLYGON
+310675342,ways_poly,,,,,,,,,museum,public/government,,,,,,,,,,,,,,,Mo-Su 09:00-12:00,,,,,Museum,,Museum Lambung Mangkurat,,,114.838145039111,-3.44232022922482,POLYGON
+1124238633,ways_poly,,,,,,,,,museum,public/government,,,yes,,,,,,,,,,,,Mo-Fr 08:00-16:00,,,,,Government,,Museum PDAM Intan Banjar,,,114.839815427168,-3.43084813685137,POLYGON
+1226898001,ways_poly,,,,,,,,,,,,,school,,,,,,,,,,,,,,,school,,,,SD Negeri 5 Sungai Ulin,,,114.854112609927,-3.44258500586454,POLYGON
+839296690,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,UPTD SD Negeri 1 Nusa Indah,,,114.739457255664,-3.55999490101364,POLYGON
+793408847,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Sekumpul,,,114.848988278232,-3.42215153530559,POLYGON
+586919360,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Tanjung Rema Darat,,,114.85465805756,-3.42300497567775,POLYGON
+860583264,ways_poly,,,,,,,,,theme_park,,,,,,,,,,,,,,,,,,,,,,,Bekantan Park,,,114.777487596464,-3.48233378213568,POLYGON
+578365693,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,clinic,,,,Pustu Handil Suruk,,,114.614830584199,-3.54652297769535,POLYGON
+1157839425,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Sirang Darat,,,114.623235189031,-3.44235562853583,POLYGON
+974402976,ways_poly,,,,,,,,,,,,,yes,,,,insurance,,,,,,,,,,,,,,,BPJS Kesehatan (Badan Penyelenggara Jaminan Sosial Kesehatan),,,114.837667096774,-3.44337295907806,POLYGON
+547363635,ways_poly,,grass,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.840121611777,-3.44651251641265,POLYGON
+875009011,ways_poly,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Hotel Batung Batulis Banjarbaru,,,114.840294389317,-3.44382793716355,POLYGON
+547363620,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.843137764603,-3.44499919044932,POLYGON
+547365844,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.844137486376,-3.44434718189945,POLYGON
+761238178,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pingaran Ulu,,,114.908380023801,-3.39026310437956,POLYGON
+570518196,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,track,,,,,,,,,114.618251661853,-3.34351359459924,POLYGON
+778567418,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Best Western,,,114.618673447148,-3.33862517474116,POLYGON
+581184295,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,G'Sign Hotel,,,114.619163371747,-3.33909278032425,POLYGON
+1002496901,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,post_office,,Pos Indonesia,,Kantor Pos Banjarbaru,,,114.833015653866,-3.43955061032014,POLYGON
+978712580,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.830914054567,-3.44096002522364,POLYGON
+954932195,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.84696808754,-3.43289336755497,POLYGON
+355405746,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Dalam Pagar Ulu,,,114.834741005143,-3.3751224666686,POLYGON
+355393165,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Melayu Ilir,,,114.837225571841,-3.37771841258923,POLYGON
+586919350,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Teluk Selong Ulu,,,114.835474419305,-3.37787700312031,POLYGON
+1237202185,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Loktangga,,,114.9260192,-3.42402885,POLYGON
+625306757,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Baru Ulu,,,114.878979007761,-3.39102631555688,POLYGON
+1237145730,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Astambul Seberang,,,114.897114882361,-3.38073672727843,POLYGON
+581225891,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Antasan Senor Ilir,,,114.84884385956,-3.39921718391412,POLYGON
+405410154,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Keramat Baru,,,114.835124327858,-3.38874484137115,POLYGON
+586919352,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pekauman Dalam,,,114.836484630277,-3.38950589517795,POLYGON
+586919351,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Keramat,,,114.836404713716,-3.38610048504861,POLYGON
+1260462064,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,fashion_accessories,Beni Raharjo,,Ratu Permata Nusantara,,,114.814432303704,-3.42820060898539,POLYGON
+344135197,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Guntung Payung,,,114.791426113895,-3.44711963565561,POLYGON
+1189927301,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,"Mo-Fr 09:00-17:00; Sa 09:00-16:00; Su off; PH off",,,university,,,,STIE Pancasetia,,,114.786303507605,-3.46089657197857,POLYGON
+307092434,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.870278773489,-3.4829020197163,POLYGON
+513753804,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Martapura Timur,,,114.846837650449,-3.39776335478021,POLYGON
+579591907,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,PAUD Ar-Raudah,,,114.842814351555,-3.40569638269915,POLYGON
+580165953,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pasayangan Utara,,,114.844989858009,-3.4060535298519,POLYGON
+625306755,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Baru Ilir,,,114.873749205766,-3.3955412853807,POLYGON
+663165181,ways_poly,,,,,,,,,,,,,yes,,,,company,,,,,,,,,,,,,,,PT Cheiljedang Feed Kalimantan,,,114.795911657346,-3.54104121643565,POLYGON
+355389410,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Banua Anyar ST,,,114.866163143418,-3.3733078298692,POLYGON
+1237145731,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Astambul Kota,,,114.899687554427,-3.3804825044089,POLYGON
+355391298,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Tuan Ilir,,,114.87938795,-3.3725684,POLYGON
+1237145736,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pasar Jati,,,114.915971794503,-3.36341967210899,POLYGON
+355382581,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Kaliukan 2,,,114.896186433778,-3.35533207041695,POLYGON
+720463596,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Wong Solo,,,114.6220797,-3.34320865,POLYGON
+311123422,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Guntung Paikat,,,114.833063960255,-3.44559156531692,POLYGON
+1001687424,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Rumah Makan Swarga,,,114.83139855,-3.4431846,POLYGON
+1329001204,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,,,Toko Hajima,,,114.830598874045,-3.44548004785251,POLYGON
+310193433,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Guntung Manggis,,,114.792056481633,-3.46175579729743,POLYGON
+513753806,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Melayu Ulu,,,114.845073052751,-3.39423745757962,POLYGON
+1002464683,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.843914624791,-3.44807909293959,POLYGON
+1002464682,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.8443123,-3.44821985,POLYGON
+954932185,ways_poly,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,,,114.849004246902,-3.43828317093598,POLYGON
+1002464694,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.843764906529,-3.44720822986405,POLYGON
+547365840,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,FMIPA ULM,,,114.844071906666,-3.44771369448115,POLYGON
+1368675112,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,kindergarten,,,,PAUD Teratai DWP ULM,,,114.838743033328,-3.44519276779919,POLYGON
+1368642383,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.838317623712,-3.44550046469766,POLYGON
+586919353,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pekauman,,,114.841090249775,-3.39385243329555,POLYGON
+586919356,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Mekar,,,114.845932233057,-3.39623272456206,POLYGON
+310523390,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Sungai Paring,,,114.84499445,-3.4372792,POLYGON
+405314818,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Mali-Mali,,,114.9155481,-3.41765505,POLYGON
+784687287,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.825086930868,-3.43737901404314,POLYGON
+663165182,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Bentok Kampung,,,114.776674156498,-3.54426037712675,POLYGON
+547365855,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMK TELKOM,,,114.831948764928,-3.4412336527384,POLYGON
+561948300,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 4 Komet,,,114.8349942,-3.4410013,POLYGON
+561948344,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Komet,,,114.834939995733,-3.44044221853341,POLYGON
+344135196,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Banjarbaru Utara,,,114.83301984158,-3.44024233793715,POLYGON
+663178133,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Sungai Besar,,,114.850046025784,-3.44340698576188,POLYGON
+793408870,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,Politeknik Kesehatan Banjarmasin,,,114.848771479956,-3.44691144598604,POLYGON
+954932186,ways_poly,,,,,,,,,guest_house,,,,,,,,,,,,,,,,,,,,,,,Dayu Guest House Syariah,,,114.849710050575,-3.43864215843036,POLYGON
+1191572573,ways_poly,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,Perusahaan Listrik Negara,,PT. PLN (Persero) UID Kalselteng,,,114.826390912218,-3.43821658349451,POLYGON
+1191572580,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.82497095,-3.4383342,POLYGON
+1228760900,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Sejumput Gang Penghulu,,,114.857408979374,-3.4280274044801,POLYGON
+1228760903,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Sejumput Gang Ridho,,,114.857814878161,-3.42792216638191,POLYGON
+1185488830,ways_poly,,,,,,,,,,,,,,,"1",,,,,,,,,,,,,school,,,,SD Negeri,,,114.858687276364,-3.42465205513678,POLYGON
+1191572544,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.834424746702,-3.43868562550221,POLYGON
+561948316,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 1 Komet,,,114.82786957482,-3.43925765294147,POLYGON
+547366250,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.837433876652,-3.43960072403831,POLYGON
+854149402,ways_poly,,,ministry,,,,,,,,,,yes,,,,government,,,,,,,,Mo-Fr 08:00-16:00,,,,,,,Dinas Komunikasi dan Informatika Kota Banjarbaru,,,114.832312229204,-3.44041065878048,POLYGON
+561948315,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 5 Komet,,,114.8278679,-3.43950455,POLYGON
+310203821,ways_poly,,,,,,,,,,,,,,,"2",,,,,,,,,,,,,school,,,,SMP Negeri 2 Banjarbaru,,,114.835860200417,-3.43873592901102,POLYGON
+1191572545,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.83458585,-3.4386963,POLYGON
+1191572547,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.825943825332,-3.43935778304202,POLYGON
+583104214,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,yes,,,Pasar Bauntung Baru,,,114.819104123832,-3.45468127986892,POLYGON
+1002464638,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,Ibu Novi,,Kost Bunga,,,114.843891882366,-3.44668401725378,POLYGON
+901440802,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Hotel Roditha Banjarbaru,,,114.84572871262,-3.44245076798924,POLYGON
+954273660,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Qmall Mini Soccer,,,114.84911295,-3.4401007,POLYGON
+1010195226,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Pondok Garuda,,,114.839300037952,-3.44141728446852,POLYGON
+405410155,ways_poly,,,,,,,,,,,,,commercial,,,,,,,,,,,,,,,,mall,,,Q-Mall,,,114.849580199424,-3.43936775225022,POLYGON
+625275319,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,kiosk,,,Toko Lisa Pancing,,,114.812034910317,-3.43734782641453,POLYGON
+1002862445,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,cafe,,,,3Belas Kopi,,,114.826037136538,-3.43774252658433,POLYGON
+1426630366,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 1 Martapura,,,114.849595064621,-3.4190963396316,POLYGON
+1427333137,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Kepolisian Resor Banjar,,,114.850933050031,-3.42160724174042,POLYGON
+1432095463,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Komando Distrik Militer 1006,,,114.85092874931,-3.41782089570513,POLYGON
+547363590,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Panti Rehabilitasi Sosial Penyandang Disabilitas Netra dan Fisik Fajar Harapan,,,114.847829112528,-3.43512259795749,POLYGON
+547362413,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.844891866152,-3.43698631439431,POLYGON
+1431845680,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,barracks,,,,,,,,,Komplek TNI AU Landasan Ulin,,,114.744879222027,-3.4460802411135,POLYGON
+1431845681,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,base,,,,,,,,,Resimen Induk Kodam VI,,,114.751991322036,-3.44907572708975,POLYGON
+1432095466,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pangkalan Udara TNI AU Sjamsudin Noor,,,114.75559169138,-3.43542719018911,POLYGON
+1525640874,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Mini Mandalika Rally Circuit,,,114.762509203026,-3.43515933887371,POLYGON
+569792944,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor PIP2B Provinsi Kalimantan Selatan,,,114.821909343233,-3.48507933317613,POLYGON
+896501210,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Badan Pengelolaan Keuangan dan Aset Daerah (BPKAD) Provinsi Kalsel,,,114.824837051221,-3.48649224569319,POLYGON
+897435101,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.822442368687,-3.4863590983393,POLYGON
+897435102,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Perindustriaan Provinsi Kalimantan Selatan,,,114.8262953,-3.4877768,POLYGON
+897435105,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Komunikasi dan Informatika Provinsi Kalsel,,,114.825217729475,-3.48957527532585,POLYGON
+897435106,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Komunikasi dan Informatika Provinsi Kalsel,,,114.825192396911,-3.48941425037232,POLYGON
+897435107,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Komunikasi dan Informatika Provinsi Kalsel,,,114.82518225,-3.489247,POLYGON
+897442417,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor BPBD Provinsi Kalsel,,,114.82573875,-3.48482095,POLYGON
+897442420,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,BAPENDA Provinsi Kalsel,,,114.825572245744,-3.48623496745389,POLYGON
+897442422,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor BPBD Provinsi Kalsel,,,114.825618551078,-3.48427894429043,POLYGON
+897442426,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.822476847972,-3.48602048117284,POLYGON
+898203193,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.8174469,-3.47964765,POLYGON
+898208884,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Lingkungan Hidup Provinsi Kalsel,,,114.828123528098,-3.48894262531857,POLYGON
+898209569,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.818021380563,-3.4787580367658,POLYGON
+898209574,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.817786996333,-3.47938021959698,POLYGON
+898209576,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.8178628,-3.47950225,POLYGON
+898209578,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.81766637671,-3.47973525902875,POLYGON
+898209579,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.8177036,-3.4795915,POLYGON
+898209580,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.81759915,-3.47952725,POLYGON
+901422728,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas PMD Provinsi Kalsel,,,114.8269007,-3.4842393,POLYGON
+901422731,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Inspektorat Daerah Provinsi Kalsel,,,114.826733366494,-3.48394637801642,POLYGON
+901422732,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas PMD Provinsi Kalsel,,,114.826896862465,-3.4844928813119,POLYGON
+901422733,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Pemberdayaan Perempuan & PA Provinsi Kalsel,,,114.82824642624,-3.48540286857725,POLYGON
+901422740,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Badan Perencanaan dan Pembangunan Daerah Provinsi Kalimantan Selatan,,,114.829989701059,-3.48413971519148,POLYGON
+901422742,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Badan Perencanaan dan Pembangunan Daerah Provinsi Kalimantan Selatan,,,114.829629995253,-3.48420565262097,POLYGON
+901422743,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Badan Perencanaan dan Pembangunan Daerah Provinsi Kalimantan Selatan,,,114.829471266935,-3.48371812681946,POLYGON
+901482139,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,BPOM Provinsi Kalsel,,,114.827142742511,-3.48195200747548,POLYGON
+1464504640,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.82218977528,-3.48594009057133,POLYGON
+1464504641,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,,,,114.822760668626,-3.48346260493602,POLYGON
+1226898018,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.852240933323,-3.46137634005418,POLYGON
+907654462,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,Universitas Islam Negeri Antasari Banjarmasin Kampus 2,,,114.751144448338,-3.47341388716406,POLYGON
+561948301,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 2 Komet,,,114.834773924777,-3.44174410495843,POLYGON
+561948387,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,fabric,,,Toko Toba Raya Kain,,,114.827900675228,-3.44264103985547,POLYGON
+547365849,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,,,,Lapangan KS Tubun,,,114.829819675466,-3.4425301969084,POLYGON
+954273704,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,Universitas Ahmad Yani Banjarmasin,,,114.811370915385,-3.44632479441255,POLYGON
+720933340,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Hyundai,,,114.627994940869,-3.35262106710829,POLYGON
+288118109,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,Citra Grha Driving Range,,,114.704624095585,-3.42567128030907,POLYGON
+771665064,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Kompi Senapan A Yonif 623,,,114.710174094078,-3.44307183672322,POLYGON
+771665065,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Asrama Rindam VI,,,114.706864482616,-3.44538663544322,POLYGON
+1432095427,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.726747471624,-3.44996435495193,POLYGON
+1432095428,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.7281204,-3.4501233,POLYGON
+1432095464,ways_poly,,,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,,,,114.708672933638,-3.44253143861559,POLYGON
+771665056,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.713777764338,-3.44353956886152,POLYGON
+582463740,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,OYO 819 Bumi Mas Guest House Banjarmasin,,,114.616099620426,-3.33868029090995,POLYGON
+708005370,ways_poly,,,,,,,,,hotel,,,,yes,"185",,,,,,,,,,,,,,,,,,Grand Tan Hotel and Convention Center,,,114.654150335822,-3.39083523537582,POLYGON
+705084865,ways_poly,,,,,,,,,,university,,,,,,,,,,,,,,,,,,university,,,,Universitas Islam Negeri Antasari,,,114.617588077873,-3.33264701239637,POLYGON
+1182414546,ways_poly,,industrial,,,,,,,,,,,,,,,energy_supplier,,,,,,,,,,,,,PLN,,PT. PLN (Persero) ULP Ahmad Yani,,,114.618577751273,-3.33768570722506,POLYGON
+1189922264,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,Universitas Achmad Yani,,,114.614729726258,-3.34632764604795,POLYGON
+860583266,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,barracks,,,,,,,,,Asrama Detasemen Zeni Tempur 8,,,114.79779322795,-3.45280629475303,POLYGON
+860583268,ways_poly,,police,,,,,,,,,,,,,,,,,,,,,,,,,,police,,Kepolisian Negara Republik Indonesia,,Satuan Brimob Daerah Kalimantan Selatan,,,114.80311521345,-3.4504021568368,POLYGON
+954953778,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,Satuan Brimob Batalyon A,,,114.80223796361,-3.44793896563028,POLYGON
+975200170,ways_poly,,,,,,,,,guest_house,,,,yes,,,,,,,,,,,,,,,,,,,Arama Guest House,,,114.798889786286,-3.43026830592415,POLYGON
+1432095465,ways_poly,,,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,,,,114.797481443092,-3.45492503076606,POLYGON
+1446657700,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 9 Banjarbaru,,,114.796351443035,-3.43289598042571,POLYGON
+1189924209,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,Kolam Renang Antasari,,,114.805088579003,-3.44676310297404,POLYGON
+771665077,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Komando Rayon Militer 1006-12,,,114.698527289908,-3.44333490257435,POLYGON
+860583265,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,base,,,,,,,,,Detasemen Zeni Tempur 8,,,114.798218499762,-3.44814464400007,POLYGON
+1431845682,ways_poly,,government,,,,,,,,,,,,,,,,,,,,,,,,,,townhall,,,,Kantor Kelurahan Landasan Ulin Timur,,,114.748948160708,-3.45412879364689,POLYGON
+1432095425,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,,,,114.728291955951,-3.45023275484618,POLYGON
+1432095426,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,Laros Mini Soccer,,,114.7267570629,-3.44980984321753,POLYGON
+582229310,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.76777951783,-3.4456433880263,POLYGON
+771665076,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,PT. Indomarco Prismatama,,Indomaret,,,114.699371382337,-3.44426064678071,POLYGON
+1427350762,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,24/7,,,,convenience,,,"Indomaret A. Yani Km 13,8",,,114.667004886489,-3.40354259570277,POLYGON
+1432095446,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri Banua Kalsel,,,114.689665787979,-3.4279135833308,POLYGON
+663165180,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Banyu Irang,,,114.800180853147,-3.53758734544263,POLYGON
+920010716,ways_poly,,,,,,,,,theme_park,,,,,,,,,,,,,,,,,,,,,Amanah Borneo Group,,Amanah Borneo Park,,,114.809107154799,-3.49719761748454,POLYGON
+1503813222,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Kampoeng Senja,,,114.808339425973,-3.49588958986208,POLYGON
+1189924213,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.796495453665,-3.4531300299076,POLYGON
+1432095456,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dodiklatpur Rindam VI,,,114.869450465267,-3.48210249230014,POLYGON
+1432095457,ways_poly,,,,,,,,,theme_park,,,,,,,,,,,,,,,,,,,,,,,Alaska Park Banjarbaru,,,114.891936372571,-3.53042543969677,POLYGON
+1432095459,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN 2 Sungai Ulin,,,114.891075191797,-3.45539009628428,POLYGON
+1432095460,ways_poly,,,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,,,,114.887413543408,-3.45964291486522,POLYGON
+1432095461,ways_poly,,,,,,,,,,,,,,,,,,,,,,,range,,,,,,,,,,,,114.886652435256,-3.45928446454731,POLYGON
+1432095462,ways_poly,,military,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Batalyon Infanteri 623,,,114.890395973424,-3.45865688673064,POLYGON
+823071198,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.876807624218,-3.43656538712917,POLYGON
+663178132,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.863714885687,-3.43483363664011,POLYGON
+792067360,ways_poly,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Novotel,,,114.764846396236,-3.44600303701255,POLYGON
+569792945,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas PUPR Provinsi Kalsel,,,114.821855636321,-3.4870499026344,POLYGON
+583104159,ways_poly,,,,,,,,,,,,,yes,,,,,,,,laboratory,,,,,,,,,,,Laboratorium Parasitologi Balai Veteriner Banjarbaru,,,114.819351809153,-3.45673437076728,POLYGON
+897435099,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.8225298,-3.48618775,POLYGON
+897435100,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.8223164,-3.4862521,POLYGON
+897435103,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Perindustriaan Provinsi Kalimantan Selatan,,,114.826025582119,-3.48779506809357,POLYGON
+897435104,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Komunikasi dan Informatika Provinsi Kalsel,,,114.82532694689,-3.48981627155634,POLYGON
+897435108,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Pendidikan dan Kebudayaan Provinsi Kalsel,,,114.825114683224,-3.48888555584455,POLYGON
+897442427,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.8222221,-3.4861249,POLYGON
+898208893,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Depo Arsip Provinsi Kalsel,,,114.8295858,-3.48757405,POLYGON
+898209568,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Persemaian BPTH Pemprov Kalimantan Selatan,,,114.82184372115,-3.4787445106074,POLYGON
+898209570,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.818260045876,-3.47883712901587,POLYGON
+898209571,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.81786305,-3.4789691,POLYGON
+898209572,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.81784955,-3.47918875,POLYGON
+898209573,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.817742730306,-3.47920428639557,POLYGON
+898209575,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.817671606215,-3.47934407924919,POLYGON
+898209577,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,UPT BBTPH Kota Banjarbaru,,,114.817846929978,-3.47970214374984,POLYGON
+901422734,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Badan Kesatuan Bangsa dan Politik Provinsi Kalimantan Selatan,,,114.827640137586,-3.48563476379775,POLYGON
+901513418,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas PUPR Provinsi Kalsel,,,114.821567450986,-3.48711623511881,POLYGON
+901533098,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,Pondok Putri Srikandi Sumber Sari,,,114.839385723155,-3.44708809219576,POLYGON
+1002464711,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,Kos Putri Gaia,,,114.8421968,-3.44672875,POLYGON
+1460742101,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kanwil ATR / BPN Provinsi Kalsel,,,114.823030942218,-3.48369099289641,POLYGON
+1460742102,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas PUPR Provinsi Kalsel,,,114.822130850986,-3.48694943511881,POLYGON
+1464504639,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Balai Pengawasan dan Sertifikasi Perbenihan Perkebunan Provinsi Kalsel,,,114.822213035369,-3.48604472959891,POLYGON
+1464504642,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor BPBD Provinsi Kalsel,,,114.825584390373,-3.4841402836882,POLYGON
+312016254,ways_poly,,,,,"252",,,,,,,,,,,,,,,,hospital,,,,24/7,,,hospital,,,,RSUD Ratu Zalecha,,yes,114.845933582416,-3.41920439035056,POLYGON
+635914294,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,"PT Sumber Alfaria Trijaya,Tbk",,Alfamart,,,114.846910330713,-3.42051890231663,POLYGON
+901468054,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Tahu Sumedang,,,114.812962196873,-3.44544827922242,POLYGON
+954273697,ways_poly,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,BPKP,,,114.814105808166,-3.44569732049502,POLYGON
+954273696,ways_poly,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,PLN UPDL Banjarbaru,,,114.813719473351,-3.44579637893492,POLYGON
+954273700,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMK Garuda Mahadhika,,,114.812720621565,-3.44596047674779,POLYGON
+547363633,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.845944364915,-3.44653162845547,POLYGON
+1001637298,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,,,,114.839727926927,-3.44722148731113,POLYGON
+1002464684,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.8437673,-3.4483389,POLYGON
+1002464697,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.844413223859,-3.4472039493587,POLYGON
+1002464698,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.84442285,-3.44731135,POLYGON
+1368642384,ways_poly,,,,,,,,,camp_pitch,,,,,,,,,,,,,,,,,,,,,,,,,,114.838822156493,-3.44608666234024,POLYGON
+547363609,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.842980202979,-3.44592329562296,POLYGON
+547363613,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.839802269058,-3.44526739304544,POLYGON
+954273663,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,UNISKA Banjarbaru,,,114.833823270132,-3.4459377810709,POLYGON
+311123420,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Lapangan Tenis Idaman,,,114.832973,-3.44529055,POLYGON
+954273703,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.811734229946,-3.44679016825309,POLYGON
+954273702,ways_poly,,,yes,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Badan Pemeriksa Keuangan Republik Indonesia Kantor Perwakilan Kalimantan Selatan,,,114.811708346366,-3.44622644609737,POLYGON
+954273701,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,Wira Megah,,Wira Toyota Banjarbaru,,,114.812072098987,-3.4460734202374,POLYGON
+311123415,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Lapangan Porgala,,,114.82775916237,-3.44922930883281,POLYGON
+344135200,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Syamsudin Noor,,,114.749420838892,-3.43525011764161,POLYGON
+1189931340,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.74066099733,-3.44293210361198,POLYGON
+288313495,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Hotel Banjarmasin International,,,114.616058955494,-3.33673585530733,POLYGON
+311123418,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Kemuning,,,114.82885229136,-3.44998156099758,POLYGON
+954932181,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Negeri 1 Guntung Manggis,,,114.801289263131,-3.4500342095476,POLYGON
+586919348,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tungkaran,,,114.821949856716,-3.40307636290352,POLYGON
+1237145738,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Anyar Ulu,,,114.88068605,-3.3877843,POLYGON
+355412090,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Akar Bagantung,,,114.848462759309,-3.36755011857233,POLYGON
+421921304,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Kertak Hanyar I,,,114.629843247996,-3.35504404836743,POLYGON
+344140026,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Manarap Lama,,,114.638359065682,-3.36237155777019,POLYGON
+771668875,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Kia,,,114.629895123284,-3.35225029313978,POLYGON
+1030080433,ways_poly,,,,,,,,,,,,,yes,,,,,,,,clinic,,,,,,,clinic,,Ministry of Health,,Puskesmas Kertak Hanyar,,,114.62943105,-3.35523875,POLYGON
+581298556,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Wisma Bahagia Banjarmasin,,,114.62926765,-3.3537889,POLYGON
+581299134,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,beauty,,,Nest,,,114.627718968168,-3.35222634848726,POLYGON
+344647800,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Kertak Hanyar II,,,114.630942717283,-3.35799133472276,POLYGON
+795319276,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Martapura,,,114.85005080259,-3.40766904410742,POLYGON
+720518034,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.62640185,-3.3475559,POLYGON
+720518033,ways_poly,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Ketenagakerjaan dan Transmigrasi,,,114.625982436801,-3.3478230848819,POLYGON
+581280358,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,doityourself,,,Ace Hardware,,,114.625391568184,-3.34932576423458,POLYGON
+720933364,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.621090011203,-3.35981632025043,POLYGON
+720933363,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.620786651265,-3.36124767096695,POLYGON
+1237202183,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pasar Lama,,,114.927452020485,-3.43157809702947,POLYGON
+1237202179,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Mandi Angin Timur,,,114.936385146193,-3.49376876875702,POLYGON
+901487638,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,chemist,,,Apotek Dirgantara,,,114.744285039468,-3.44412022448037,POLYGON
+1237145739,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Anyar,,,114.873484270772,-3.39239591234175,POLYGON
+720933356,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Mitra Kasih School,,,114.6268577,-3.36480005,POLYGON
+1155678188,ways_poly,,,,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,,,,114.623047414441,-3.34696685089742,POLYGON
+720933353,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.62894355,-3.3583047,POLYGON
+586929129,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SD Negeri Abumbun Jaya,,,114.702669741451,-3.33739692486438,POLYGON
+586929133,ways_poly,,,,,,,,,,government,,,,,,,,,,,,,,,,,,school,,,,SMK Negeri 1 Sungai Tabuk,,,114.701789714804,-3.33837677438395,POLYGON
+933637434,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Ma. Ar-Rahmah,,,114.701890470669,-3.32588189263174,POLYGON
+933634978,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Sungai Tabuk Kota 1,,,114.701555831591,-3.32537991174891,POLYGON
+933638461,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,MTs. Ar-Rahmah Sungai Tabuk,,,114.702016266345,-3.32553172422543,POLYGON
+771665017,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.6279411,-3.3407447,POLYGON
+789009026,ways_poly,,,,,"31",,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,Rumah Sakit Khusus Bedah Siaga,,yes,114.617637887681,-3.33694974794056,POLYGON
+1046064382,ways_poly,,,,,,,,,hotel,,,,yes,,,,,,,,,,,,,,,,,,,Hotel Royal Jelita Banjarmasin,,,114.618418,-3.33987335,POLYGON
+581223964,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Danau Salak,,,114.934938586102,-3.3549961177116,POLYGON
+355405749,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Batang,,,114.816793028207,-3.35521808525485,POLYGON
+355382578,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Kaliukan,,,114.896323483448,-3.35556275147663,POLYGON
+580893610,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,Gedung Futsal,,,114.61932465,-3.3341008,POLYGON
+580893612,ways_poly,,,,,,,,,,,,,Gedung Bulu Tangkis,,,,,,,,,,,,,pitch,,,,,,Gedung Serba Guna,,,114.619745766629,-3.3345164989435,POLYGON
+580893705,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,Rusunawa,,,114.61994125,-3.33389625,POLYGON
+709674106,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.619418604559,-3.34254773564278,POLYGON
+709674107,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.619209264838,-3.3422705388742,POLYGON
+355383809,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Kelampaian Tengah,,,114.86843721822,-3.36002008835235,POLYGON
+355405754,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Kelampaian Ilir 2,,,114.852268369309,-3.36716951067326,POLYGON
+355405756,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Sungai Kitano 2,,,114.824182140963,-3.36202343015477,POLYGON
+355383804,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Kelampaian Tengah,,,114.868387566913,-3.35976945656715,POLYGON
+663186598,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Kitano,,,114.825990799287,-3.36444742756085,POLYGON
+355412093,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tangkas,,,114.821904871226,-3.36011411449971,POLYGON
+1237145737,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Jati Baru,,,114.910431082383,-3.37854407465883,POLYGON
+311119213,ways_poly,,,,,,,,,,,,,,,"2",,,,,,,,,,,,,school,,,,SMP Negeri 1 Astambul,,,114.89730204976,-3.37834673327771,POLYGON
+720463597,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Suzuki,,,114.623009264842,-3.34275925423602,POLYGON
+344140035,ways_poly,,,,,,,,,,public,,,,,,,,,,,,,,,,,,school,,,,SD Negeri Manarap Tengah,,,114.649989585911,-3.36068743107222,POLYGON
+344140022,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Manarap Baru,,,114.6559499,-3.36000765,POLYGON
+349190480,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,SDN Tambak Padi 2,,,114.644552886398,-3.50809820539766,POLYGON
+355383811,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Lokgabang,,,114.890009667842,-3.35469974226936,POLYGON
+771665014,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Pondok Patin ..,,,114.627684433486,-3.330208520672,POLYGON
+295808426,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,Pasar Ahad,,,114.629122107267,-3.35473061706633,POLYGON
+720933330,ways_poly,,,,,,,,,,public,,,,,,,,,,,,,,,,,,school,,,,SMK Negeri 3 Banjarmasin,,,114.635622255211,-3.33148243162063,POLYGON
+355405748,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Batang Ilir,,,114.807089846516,-3.34619768468074,POLYGON
+355383805,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Limamar,,,114.877592766381,-3.35142242674915,POLYGON
+355383806,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Lokgabang,,,114.88445778113,-3.35238844634533,POLYGON
+586929196,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Rangas Ulu,,,114.794811,-3.32983935,POLYGON
+355383810,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Limamar,,,114.877257738214,-3.35154006026998,POLYGON
+355383812,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 2 Astambul,,,114.876388162952,-3.35058809914395,POLYGON
+1237145735,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Surian,,,114.93478491955,-3.34067609773332,POLYGON
+355380856,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pematang Hambawang,,,114.92052115,-3.34627405,POLYGON
+286302191,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,golf_course,,,,,,Lapangan Golf,,,114.619028562138,-3.3428071092515,POLYGON
+286302190,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,stadium,,,,,,Stadion Lambung Mangkurat,,,114.618291013494,-3.34351775594022,POLYGON
+570518195,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.6182507,-3.3434887,POLYGON
+720518054,ways_poly,,,,,,,,,,private,,,,,,,,,,,,,,,,,,university,,,,Universitas Sari Mulia,,,114.628158571719,-3.34107745293467,POLYGON
+1110454556,ways_poly,,,,tower,,,,,,,,,yes,,,,,,,,,,,,,,,,,,,,,,114.75495465,-3.44668025,POLYGON
+1110455438,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.75323520501,-3.44651403738549,POLYGON
+1155678183,ways_poly,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Rattan Inn Banjarmasin,,,114.622376097344,-3.34718639932883,POLYGON
+720933323,ways_poly,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,Duta TV,,,114.629800744113,-3.33046232990489,POLYGON
+720933329,ways_poly,,,,,,,,,,public,,,,,,,,,,,,,,,,,,school,,,,MA Negeri 2 Model Banjarmasin,,,114.631374894222,-3.33121947863573,POLYGON
+344647490,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Mandar Sari,,,114.642611990485,-3.36923101482034,POLYGON
+720933372,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,wiratoyota,,Toyota,,,114.644328991476,-3.37689132874915,POLYGON
+771665127,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Mitsubishi,,,114.648860101394,-3.37722257136627,POLYGON
+582766399,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,motorcycle,,,SUN MOTOR,,,114.6402727,-3.3684266,POLYGON
+1157839423,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Guntung Papuyu,,,114.634515705568,-3.46693487460868,POLYGON
+711257526,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Guntung Papuyu,,,114.635868648195,-3.47817318446455,POLYGON
+355405752,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Dalam Pagar Ulu 2,,,114.832845730598,-3.3712779677281,POLYGON
+586919349,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Teluk Selong,,,114.8322107,-3.37298905,POLYGON
+355389411,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Madrasah Diniyah Awaliyah Tarbiyatul Islamiyah,,,114.864117804742,-3.37153470335148,POLYGON
+355405747,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Dalam Pagar,,,114.8293174,-3.3686661,POLYGON
+355405753,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Dalam Pagar,,,114.828949767945,-3.36872530652718,POLYGON
+1237145732,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Alat,,,114.895829083284,-3.37453271114665,POLYGON
+355391299,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Tuan Ulu,,,114.8852827,-3.3746361,POLYGON
+355393166,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambangan,,,114.851885035168,-3.36796104118656,POLYGON
+355412091,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Akar Baru,,,114.844148773482,-3.36921523508155,POLYGON
+355389413,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Banua Anyar ST,,,114.863631151093,-3.37134263343873,POLYGON
+355389414,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Negeri 3 Astambul,,,114.864506875066,-3.37052815849008,POLYGON
+839296686,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD Negeri Pandahan 2 Bati-Bati,,,114.71479727071,-3.51570680767344,POLYGON
+578365702,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,SDN HANDIL SURUK 1,,,114.614243246334,-3.54659956905838,POLYGON
+295808424,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMK Bina Banua Banjarmasin,,,114.630244920754,-3.34482680971144,POLYGON
+642156963,ways_poly,,,,,,,,,,public,,,,,,,,,,,,,,,,,,school,,,,MI Negeri 8 Banjar,,,114.615367826578,-3.43237375742274,POLYGON
+642156996,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Sirang Laut,,,114.616561119644,-3.43166049048572,POLYGON
+711257530,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Kampung Baru,,,114.623449217037,-3.49796958299837,POLYGON
+1157839436,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,clinic,,,,Puskesmas Beruntung Baru,,,114.623901238655,-3.50100623271327,POLYGON
+771668874,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Daihatsu,,,114.631226383329,-3.35740802114619,POLYGON
+720933352,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.6291077,-3.3580627,POLYGON
+311119837,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Landasan Ulin Utara,,,114.727439468798,-3.4237428350736,POLYGON
+1230096178,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.632993727315,-3.35439162259662,POLYGON
+586929156,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Abumbun Jaya,,,114.703858615778,-3.33529809638851,POLYGON
+355405755,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Sungai Batang Ilir 1,,,114.81321395,-3.3513237,POLYGON
+358586939,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pematang Panjang,,,114.693956126342,-3.34573208492836,POLYGON
+771665121,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,Mitsubishi,,,114.654721084746,-3.38535294628012,POLYGON
+344140023,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Manarap Tengah,,,114.64715575,-3.3608848,POLYGON
+771665085,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,police,,,,,,,114.680332435475,-3.42120812410269,POLYGON
+771665086,ways_poly,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,GUDANG GARAM,,,114.679018577547,-3.42087813802427,POLYGON
+1157839427,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Malintang Baru,,,114.644006405477,-3.42138571880423,POLYGON
+579286986,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Gambut,,,114.6726636,-3.40952225,POLYGON
+587099194,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,motorcycle,,,Wuling Motors,,,114.675996801897,-3.41404196704106,POLYGON
+349183781,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,marketplace,,,,Pasar Kindai Limpuar,,,114.668694013269,-3.4056609379893,POLYGON
+355416591,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Penggalaman,,,114.740354,-3.3331128,POLYGON
+720933355,ways_poly,,,,,"43",,,,,private,,,,,,,,,,,hospital,,,,,,,hospital,,,,RS Umum Ciputra Mitra Hospital,,,114.629829520209,-3.36144602939688,POLYGON
+778567415,ways_poly,,,,,,,,,,public,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 7 Banjarmasin,,,114.620451959651,-3.33974512807968,POLYGON
+709674105,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.621267686382,-3.3383570469413,POLYGON
+1201414649,ways_poly,,,archive,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Dinas Perpustakaan dan Kearsipan Provinsi Kalimantan Selatan,,,114.628123383381,-3.34960763861356,POLYGON
+720933338,ways_poly,,,,,,,,,hotel,,,,,,,,,,,,,,,,,,,,,,,Tree Park Hotel Banjarmasin,,,114.625698025245,-3.35067994811854,POLYGON
+848343442,ways_poly,,,,tower,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yes,,114.62485031756,-3.34620259625551,POLYGON
+773819410,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,car,,,Mercedes-Benz + Ford,,,114.625717829688,-3.34968735150925,POLYGON
+720933377,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,sports_centre,,,,,,,,,114.649920117092,-3.38783859875119,POLYGON
+720933373,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,,,,114.646634054929,-3.37920118664722,POLYGON
+689279384,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,fast_food,,,,Dunkin' Donuts,,,114.6431949,-3.37053315,POLYGON
+587099197,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Banua Hanyar,,,114.636391956358,-3.38829988030068,POLYGON
+587099199,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Sungai Lakum,,,114.638783820647,-3.38128819417025,POLYGON
+344140025,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Kertak Hanyar,,,114.6384715,-3.3648653,POLYGON
+1157839426,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Malintang,,,114.6312573,-3.42914155,POLYGON
+1391770832,ways_poly,,civic_admin,public_service,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,TVRI Kalimantan Selatan,,,114.625142606524,-3.3464136639535,POLYGON
+720933339,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,police,,Polresta Banjarmasin,,POSLANTAS 01,,,114.6255205,-3.34878445,POLYGON
+720933389,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,BULOG Divre Kalsel,,,114.626612807551,-3.34919321792687,POLYGON
+1287595675,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Salat Makmur,,,114.616983316407,-3.51345088164758,POLYGON
+642172820,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Simpang Empat,,,114.624458529179,-3.36575123890122,POLYGON
+839296689,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMA Negeri 1 Bati-Bati,,,114.739283497393,-3.55891909315991,POLYGON
+311122472,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Landasan Ulin Timur,,,114.744420770279,-3.44223022563243,POLYGON
+1038620735,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Mekar Raya,,,114.65934035,-3.3792759,POLYGON
+1038620738,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,MI Nurul Islam,,,114.66853381765,-3.37144598074399,POLYGON
+704729339,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,supermarket,,,Senwell,,,114.6596039,-3.39148475,POLYGON
+586929192,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Gudang Tengah,,,114.7114739,-3.32649125,POLYGON
+771665115,ways_poly,,,,,,,,,,private,,,,,,,,,,,,,,,,,,university,,,,Universitas NU Kalsel,,,114.660815933534,-3.39269049766683,POLYGON
+579286988,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,supermarket,,,Indogrosir,,,114.657466629686,-3.39319744398194,POLYGON
+587099193,ways_poly,,,,,,,,,,,,,yes,,,,religion,,,,,,,,,,,,,,,Gedung Dakwah NU Kalsel,,,114.660305595521,-3.39328418330951,POLYGON
+1038620734,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Pasar Kamis,,,114.628149972627,-3.40003765730591,POLYGON
+579286995,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Gambut Barat,,,114.657149267509,-3.39298828847141,POLYGON
+579286989,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,RM Tenda Biru,,,114.668095147049,-3.40390566533572,POLYGON
+779330189,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,marketplace,,,,,,,114.66826373983,-3.40599003652464,POLYGON
+358585194,ways_poly,,,,,,,,,,public,,,,,,,,,,,,,,,,,,school,,,,SD Negeri Gambut 1,,,114.669563077919,-3.40481327155685,POLYGON
+771665101,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,tractors,,,,,,114.667040326558,-3.40010955057093,POLYGON
+771665102,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,car,,,TRIO MOTOR,,,114.666715655254,-3.39971657022568,POLYGON
+288115736,ways_poly,,,,,,,,,,,,,,,,,estate_agent,,,,,,,,,,,,,,,Marketing Point - Kota Citra Grha,,,114.695557293236,-3.43288522998792,POLYGON
+581184263,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,school,,,,SLB Bc Dharma Wanita,,,114.620645106461,-3.33809963591569,POLYGON
+709674102,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.620833284577,-3.33863476235318,POLYGON
+979371576,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.845585982729,-3.45671538443561,POLYGON
+586929161,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kecamatan Sungai Tabuk,,,114.702908023103,-3.33569183070065,POLYGON
+355380769,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Pematang Danau,,,114.930262223171,-3.33229610805859,POLYGON
+355380766,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.93016935492,-3.33221667142679,POLYGON
+355382013,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Tambak Danau,,,114.910303585803,-3.348647564632,POLYGON
+355380859,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN Surian,,,114.935097558812,-3.34136939990948,POLYGON
+1030286118,ways_poly,,,,,,,,,,,,,,,,,,,,,hospital,,,,,,,hospital,,,,Puskesmas Rawat Inap Cempaka,,,114.839762527217,-3.50284506651313,POLYGON
+292405686,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,kindergarten,,,,Taman Kanak-Kanak Madinatul 'Ilmi,,,114.703169130689,-3.42577452741057,POLYGON
+1157839424,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Guntung Ujung,,,114.64207635,-3.47541745,POLYGON
+292405911,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,Pondok Pesantren Da'watul Musthofa,,,114.701463713157,-3.41799517250618,POLYGON
+319203299,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Landasan Ulin Selatan,,,114.702322346159,-3.45499677617425,POLYGON
+711257522,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Makmur,,,114.613971293904,-3.45612955802351,POLYGON
+579286987,ways_poly,,,administrative,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Gambut,,,114.672779569554,-3.40972769737249,POLYGON
+310198787,ways_poly,,,,,,,,,,,,,yes,,,,yes,,,,,,,,,,,,,,,Radar Banjarmasin,,,114.762534966917,-3.44529482563329,POLYGON
+784687283,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,track,,,,,,,,,114.825646247322,-3.43196469118452,POLYGON
+771665084,ways_poly,,,,,,,,,,,,,,,,,company,,,,,,,,,,,,,,,TRAKINDO CAT,,,114.678443739651,-3.42422558146384,POLYGON
+587099196,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,university,,,,Sekolah Tinggi Ilmu Kesehatan Cahaya Bangsa,,,114.684419955983,-3.4241912018553,POLYGON
+1002862267,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,bank,,BRI,,BRI,,,114.82353195,-3.43879805,POLYGON
+625269322,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Desa Kayu Bawang,,,114.649287502379,-3.41803291786677,POLYGON
+771665087,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP .. Gambut,,,114.677387848856,-3.41789668692906,POLYGON
+898356582,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.7024892,-3.418004,POLYGON
+288118105,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SD & SMP Citra Madinatul Ilmi,,,114.70282885,-3.41795345,POLYGON
+1157839428,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,clinic,,,,Puskesmas Pembantu Malintang,,,114.622733156251,-3.43172857142846,POLYGON
+319203298,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Landasan Ulin Barat,,,114.6970915,-3.44871855,POLYGON
+771665071,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SLB-C NEGERI PEMBINA,,,114.702086390503,-3.44350296339021,POLYGON
+771665063,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,garden_centre,,,,,,114.713130000405,-3.44365770903218,POLYGON
+771665049,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,,,,114.71881485,-3.4444487,POLYGON
+771665067,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,garden_centre,,,,,,114.703963505187,-3.44528169156393,POLYGON
+771665069,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,convenience,,,Indomaret A Yani km 21,,,114.710547718992,-3.44440111321693,POLYGON
+771665044,ways_poly,,,yes,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kementrian Agama Balai Diklat Banjarmasin,,,114.718942883458,-3.4446719006833,POLYGON
+711257529,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,marketplace,,,,Pasar Arba,,,114.623019883131,-3.49808380063112,POLYGON
+561948397,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,art,,,Galeri Dekranasda Banjarbaru,,,114.83060225,-3.44208285,POLYGON
+561948394,ways_poly,,,register_office,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Disdukcapil Banjarbaru,,,114.830278981244,-3.4419815083523,POLYGON
+297476234,ways_poly,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Kantor Kelurahan Sekumpul,,,114.851584745209,-3.42696679638525,POLYGON
+298541245,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,hospital,,,,Rumah Sakit Jiwa Sambang Lihum,,,114.705522862117,-3.40129132080262,POLYGON
+547365853,ways_poly,,,administrative,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,,,,114.831737317,-3.44200900300643,POLYGON
+561948384,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,clinic,,,,Klinik Pratama Banjarbaru,,,114.827181596201,-3.4424471473161,POLYGON
+561948304,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,bank,,,,BNI Banjarbaru,,,114.827185822781,-3.44318394894989,POLYGON
+771665051,ways_poly,,,healthcare,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Kesehatan,,,114.715725570744,-3.44285746037698,POLYGON
+771665052,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Gedung Futsal BKOM,,,114.71598215,-3.4431525,POLYGON
+771665045,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,,hardware,,,Lapan Lapan Bangunan,,,114.717260534107,-3.44313824593447,POLYGON
+430676951,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,Yayasan Cahaya Keluarga Madani,,Komplek Taman Pendidikan Islam Al-Madani,,,114.78945844773,-3.46925661301194,POLYGON
+901534726,ways_poly,,,,,,,,,hostel,,,,yes,,,,,,,,,,,,,,,,,,,Allamanda Kost Putri,,,114.839586840505,-3.44706612146603,POLYGON
+1002464693,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.84307315,-3.44722475,POLYGON
+1002464695,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.843918780676,-3.44721983734291,POLYGON
+547365839,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,university,,,,,,,114.844190826558,-3.44772260302724,POLYGON
+1328665494,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,,,restaurant,,,,Kantin Al Kausar,,,114.844461333499,-3.44664049670354,POLYGON
+954273687,ways_poly,,,yes,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Kantor Pelayanan Pajak Pratama Banjarbaru,,,114.823963946153,-3.44318877430844,POLYGON
+954273689,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMP Muhammadiyah Banjarbaru,,,114.823349437044,-3.44373858130304,POLYGON
+1359789735,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,pitch,,,,,,,,,114.8223961,-3.44393245,POLYGON
+1359789751,ways_poly,,,,,,,,,,,,,yes,,,,,,,,,,,,,pitch,,,,,,,,,114.82342035,-3.4437344,POLYGON
+954273694,ways_poly,,,agriculture,,,,,,,,,,,,,,government,,,,,,,,,,,,,,,Balai Inseminasi Buatan,,,114.815846066911,-3.44522714843921,POLYGON
+1159839049,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,pitch,,,,,,Lapangan Sepak Bola Putra Utama,,,114.808524272093,-3.4415141729842,POLYGON
+1329001205,ways_poly,,,,,,,,,,,,,yes,,,,,,,,pharmacy,,,,,,,pharmacy,,,,Toko Obat Uswan,,,114.830696378105,-3.44453922117417,POLYGON
+1002523707,ways_poly,,,,,,,,,hotel,,,,hotel,,,,,,,,,,,,,,,,,,,Hotel Syariah Montana,,,114.832968298137,-3.44374471515223,POLYGON
+855941434,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SDN 1 Guntung Paikat,,,114.834076778524,-3.44488677389178,POLYGON
+954932176,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,,,,114.813980506413,-3.44457338823386,POLYGON
+954932178,ways_poly,,,,,,,,,,,,,,,,,,,,,,,,,,,,school,,,,SMK PGRI Banjarbaru,,,114.804147525343,-3.44439878871604,POLYGON
+12219626,relations,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas PTSP Provinsi Kalsel,,,114.827891614142,-3.48819578694247,POLYGON
+20375591,relations,,,,,,,,,,,,,,,,,,,,,,,,,,track,,,,,,,,,114.876814174985,-3.43656528450201,POLYGON
+12219625,relations,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Dinas Lingkungan Hidup Provinsi Kalsel,,,114.828236584205,-3.48935767127628,POLYGON
+12219627,relations,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,Badan Riset dan Inovasi Daerah Provinsi Kalsel,,,114.830375324368,-3.48730637070717,POLYGON
+9800077,relations,,,,,,,,,,,,,yes,,,,,,,,clinic,,,,,,,clinic,,,,,,,114.81839422661,-3.43056743820949,POLYGON
+5131050,relations,,,,,,,,,,,,,yes,,,,government,,,,,,,,,,,,,,,,,,114.819703643157,-3.45294110188028,POLYGON

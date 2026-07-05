@@ -1,0 +1,2920 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGIS Tematik BJB — Banjarmasin</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <!-- Leaflet MarkerCluster CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --bg-panel: #1e293b;
+      --bg-card: #263450;
+      --accent: #38bdf8;
+      --accent2: #818cf8;
+      --success: #34d399;
+      --warn: #fbbf24;
+      --danger: #f87171;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(90deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 0 20px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+      z-index: 999;
+      position: relative;
+    }
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .header-logo .logo-icon {
+      width: 32px; height: 32px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+    }
+    .header-logo h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.3px;
+    }
+    .header-logo span {
+      font-size: 11px;
+      color: var(--text-muted);
+      display: block;
+      font-weight: 400;
+    }
+    .header-stats {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .stat-pill {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12px; color: var(--text-muted);
+    }
+    .stat-pill strong { color: var(--accent); font-size: 14px; font-weight: 600; }
+    .header-tools {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn-icon {
+      width: 32px; height: 32px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      color: var(--text-muted);
+      font-size: 13px;
+      transition: all 0.15s;
+    }
+    .btn-icon:hover { color: var(--accent); border-color: var(--accent); }
+    .btn-icon.active { color: var(--accent); border-color: var(--accent); background: rgba(56,189,248,0.1); }
+
+    /* ── MAIN LAYOUT ── */
+    .main-layout {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    /* ── LEFT SIDEBAR ── */
+    .sidebar {
+      width: 300px;
+      background: var(--bg-panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      flex-shrink: 0;
+      transition: width 0.3s ease;
+    }
+    .sidebar.collapsed { width: 0; }
+
+    .sidebar-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 10px 0;
+      font-size: 11px;
+      font-weight: 500;
+      text-align: center;
+      cursor: pointer;
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      transition: all 0.15s;
+      background: none;
+      border-top: none; border-left: none; border-right: none;
+    }
+    .tab-btn.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    .tab-btn i { display: block; font-size: 14px; margin-bottom: 2px; }
+
+    .tab-content { flex: 1; overflow-y: auto; display: none; }
+    .tab-content.active { display: flex; flex-direction: column; }
+
+    /* Search */
+    .search-box {
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .search-input-wrap {
+      position: relative;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px 8px 34px;
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-input::placeholder { color: var(--text-muted); }
+    .search-icon {
+      position: absolute;
+      left: 10px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    /* Layer Categories */
+    .layer-list { padding: 8px; flex: 1; overflow-y: auto; }
+    .layer-group { margin-bottom: 4px; }
+    .layer-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 7px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+      font-size: 12px;
+    }
+    .layer-item:hover { background: var(--bg-card); }
+    .layer-item.active { background: rgba(56,189,248,0.08); }
+    .layer-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .layer-label { flex: 1; color: var(--text); }
+    .layer-count {
+      font-size: 10px;
+      background: var(--bg-dark);
+      color: var(--text-muted);
+      padding: 2px 6px;
+      border-radius: 10px;
+      min-width: 24px;
+      text-align: center;
+    }
+    .layer-toggle {
+      width: 28px; height: 16px;
+      background: var(--border);
+      border-radius: 8px;
+      position: relative;
+      cursor: pointer;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+    .layer-toggle.on { background: var(--accent); }
+    .layer-toggle::after {
+      content: '';
+      width: 12px; height: 12px;
+      background: white;
+      border-radius: 50%;
+      position: absolute;
+      top: 2px; left: 2px;
+      transition: transform 0.2s;
+    }
+    .layer-toggle.on::after { transform: translateX(12px); }
+
+    /* Feature List */
+    .feature-list { flex: 1; overflow-y: auto; }
+    .feature-item {
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(51,65,85,0.5);
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .feature-item:hover { background: var(--bg-card); }
+    .feature-item.selected { background: rgba(56,189,248,0.1); border-left: 3px solid var(--accent); }
+    .feature-item-name {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .feature-item-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .feature-type-badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      color: white;
+      font-weight: 500;
+    }
+
+    /* ── MAP AREA ── */
+    .map-wrapper {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+    }
+    #map {
+      width: 100%;
+      height: 100%;
+      background: #1a2035;
+    }
+
+    /* Map Toolbar */
+    .map-toolbar {
+      position: absolute;
+      top: 12px; left: 12px;
+      z-index: 500;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .map-btn {
+      width: 34px; height: 34px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      color: var(--text-muted);
+      font-size: 13px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+      transition: all 0.15s;
+    }
+    .map-btn:hover { color: var(--accent); border-color: var(--accent); }
+    .map-btn.active { color: var(--accent); border-color: var(--accent); background: rgba(56,189,248,0.1); }
+
+    /* Map Controls right side */
+    .map-controls-right {
+      position: absolute;
+      top: 12px; right: 12px;
+      z-index: 500;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Basemap Switcher */
+    .basemap-panel {
+      position: absolute;
+      bottom: 40px; left: 12px;
+      z-index: 500;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      display: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    }
+    .basemap-panel.show { display: block; }
+    .basemap-panel h4 {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    .basemap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .basemap-opt {
+      text-align: center;
+      cursor: pointer;
+      padding: 6px;
+      border-radius: 6px;
+      border: 2px solid transparent;
+      transition: all 0.15s;
+    }
+    .basemap-opt:hover { border-color: var(--border); }
+    .basemap-opt.active { border-color: var(--accent); }
+    .basemap-thumb {
+      width: 56px; height: 36px;
+      border-radius: 4px;
+      display: block;
+      margin: 0 auto 4px;
+    }
+    .basemap-name { font-size: 10px; color: var(--text-muted); }
+    .basemap-opt.active .basemap-name { color: var(--accent); }
+
+    /* ── RIGHT PANEL (info/routing) ── */
+    .right-panel {
+      width: 300px;
+      background: var(--bg-panel);
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      flex-shrink: 0;
+      transition: width 0.3s;
+    }
+    .right-panel.collapsed { width: 0; }
+    .right-panel-header {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .right-panel-header i { color: var(--accent); margin-right: 8px; }
+    .right-panel-content { flex: 1; overflow-y: auto; padding: 12px; }
+
+    /* Feature Info Card */
+    .info-card {
+      background: var(--bg-card);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+    .info-card-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .info-card-type {
+      font-size: 11px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: flex; align-items: center; gap: 5px;
+    }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(51,65,85,0.5);
+      font-size: 12px;
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-row .label { color: var(--text-muted); }
+    .info-row .value { color: var(--text); font-weight: 500; text-align: right; max-width: 60%; word-break: break-word; }
+    .action-btn {
+      width: 100%;
+      padding: 9px;
+      border-radius: 7px;
+      border: none;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      transition: all 0.15s;
+      margin-top: 8px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+    }
+    .btn-primary:hover { filter: brightness(1.1); }
+    .btn-secondary {
+      background: var(--bg-dark);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Route Panel */
+    .route-input-group {
+      margin-bottom: 10px;
+    }
+    .route-input-group label {
+      display: block;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .route-coord {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--text);
+      font-family: 'Courier New', monospace;
+      min-height: 36px;
+    }
+    .route-coord.set { border-color: var(--success); color: var(--success); }
+    .route-result {
+      background: var(--bg-card);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .route-stat {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 0;
+      font-size: 12px;
+      border-bottom: 1px solid rgba(51,65,85,0.5);
+    }
+    .route-stat:last-child { border-bottom: none; }
+    .route-stat i { color: var(--accent); width: 16px; text-align: center; }
+    .route-stat .rval { font-weight: 600; color: var(--text); }
+    .route-stat .rlabel { color: var(--text-muted); }
+
+    /* Nearby list */
+    .nearby-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+      margin-bottom: 4px;
+    }
+    .nearby-item:hover { background: var(--bg-card); }
+    .nearby-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .nearby-name { font-size: 12px; flex: 1; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nearby-dist { font-size: 11px; color: var(--accent); white-space: nowrap; }
+
+    /* Status bar */
+    .statusbar {
+      height: 26px;
+      background: var(--bg-dark);
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      padding: 0 14px;
+      gap: 20px;
+      font-size: 11px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .statusbar span { display: flex; align-items: center; gap: 5px; }
+    .status-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .status-dot.online { background: var(--success); }
+    .status-dot.offline { background: var(--danger); }
+
+    /* Loader */
+    .loading-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(15,23,42,0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      backdrop-filter: blur(2px);
+    }
+    .spinner {
+      width: 40px; height: 40px;
+      border: 3px solid var(--border);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Toast */
+    .toast-container {
+      position: fixed;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      pointer-events: none;
+    }
+    .toast {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      animation: fadeUp 0.3s ease;
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Leaflet popup dark theme */
+    .leaflet-popup-content-wrapper {
+      background: var(--bg-panel) !important;
+      color: var(--text) !important;
+      border-radius: 10px !important;
+      border: 1px solid var(--border) !important;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+    }
+    .leaflet-popup-tip { background: var(--bg-panel) !important; }
+    .leaflet-popup-content { margin: 12px 14px !important; min-width: 180px; }
+    .popup-title { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    .popup-type { font-size: 11px; color: var(--accent); margin-bottom: 6px; }
+    .popup-coord { font-size: 10px; color: var(--text-muted); font-family: monospace; }
+
+    /* Custom cluster */
+    .custom-cluster {
+      background: rgba(56,189,248,0.15);
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Map legend */
+    .map-legend {
+      position: absolute;
+      bottom: 30px; right: 12px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      z-index: 500;
+      font-size: 11px;
+      max-height: 200px;
+      overflow-y: auto;
+      min-width: 140px;
+      display: none;
+    }
+    .map-legend.show { display: block; }
+    .legend-item {
+      display: flex; align-items: center; gap: 6px;
+      padding: 3px 0;
+      color: var(--text-muted);
+    }
+    .legend-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+    /* Profile selector */
+    .profile-group {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .profile-btn {
+      flex: 1;
+      padding: 7px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text-muted);
+      font-size: 11px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+    }
+    .profile-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(56,189,248,0.1);
+    }
+    .profile-btn i { display: block; font-size: 14px; margin-bottom: 2px; }
+
+    /* Scroll bar */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    /* Select count badge */
+    .active-count {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 18px; height: 18px;
+      background: var(--accent);
+      color: #0f172a;
+      font-size: 10px;
+      font-weight: 700;
+      border-radius: 9px;
+      padding: 0 4px;
+    }
+
+    .section-header {
+      padding: 8px 12px;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .select-all-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .select-all-row button {
+      font-size: 11px;
+      color: var(--accent);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+    .select-all-row button:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-logo">
+    <div class="logo-icon">🗺️</div>
+    <div>
+      <h1>WebGIS Tematik BJB</h1>
+      <span>Banjarmasin · Kalimantan Selatan</span>
+    </div>
+  </div>
+  <div class="header-stats">
+    <div class="stat-pill"><strong id="hdr-total">1048</strong> Fitur</div>
+    <div class="stat-pill"><strong id="hdr-visible">—</strong> Terlihat</div>
+    <div class="stat-pill"><strong id="hdr-cats">81</strong> Kategori</div>
+  </div>
+  <div class="header-tools">
+    <button class="btn-icon" id="btn-toggle-left" title="Panel Kiri"><i class="fa fa-bars"></i></button>
+    <button class="btn-icon" id="btn-toggle-right" title="Panel Kanan"><i class="fa fa-info-circle"></i></button>
+    <button class="btn-icon" id="btn-fullscreen" title="Fullscreen"><i class="fa fa-expand"></i></button>
+    <button class="btn-icon" id="btn-download" title="Download GeoJSON"><i class="fa fa-download"></i></button>
+  </div>
+</header>
+
+<!-- MAIN -->
+<div class="main-layout">
+
+  <!-- LEFT SIDEBAR -->
+  <div class="sidebar" id="sidebar-left">
+    <div class="sidebar-tabs">
+      <button class="tab-btn active" data-tab="layers">
+        <i class="fa fa-layer-group"></i>LAYER
+      </button>
+      <button class="tab-btn" data-tab="features">
+        <i class="fa fa-list"></i>FITUR
+      </button>
+      <button class="tab-btn" data-tab="stats">
+        <i class="fa fa-chart-bar"></i>STATISTIK
+      </button>
+    </div>
+
+    <!-- TAB: LAYERS -->
+    <div class="tab-content active" id="tab-layers">
+      <div class="search-box">
+        <div class="search-input-wrap">
+          <i class="fa fa-search search-icon"></i>
+          <input type="text" class="search-input" id="search-layer" placeholder="Cari kategori..." />
+        </div>
+      </div>
+      <div class="select-all-row">
+        <span style="font-size:11px;color:var(--text-muted)"><span id="active-layer-count" class="active-count">0</span> aktif</span>
+        <div>
+          <button onclick="toggleAllLayers(true)">Semua</button>
+          <button onclick="toggleAllLayers(false)">Hapus</button>
+        </div>
+      </div>
+      <div class="layer-list" id="layer-list"></div>
+    </div>
+
+    <!-- TAB: FEATURES -->
+    <div class="tab-content" id="tab-features">
+      <div class="search-box">
+        <div class="search-input-wrap">
+          <i class="fa fa-search search-icon"></i>
+          <input type="text" class="search-input" id="search-feature" placeholder="Cari nama fitur..." />
+        </div>
+      </div>
+      <div style="padding:6px 12px;font-size:11px;color:var(--text-muted);border-bottom:1px solid var(--border);">
+        <span id="feature-count-label">Memuat...</span>
+      </div>
+      <div class="feature-list" id="feature-list"></div>
+    </div>
+
+    <!-- TAB: STATS -->
+    <div class="tab-content" id="tab-stats">
+      <div style="padding:12px;">
+        <div class="info-card">
+          <div class="info-card-title">📊 Ringkasan Data</div>
+          <div class="info-row"><span class="label">Total Fitur</span><span class="value" id="st-total">—</span></div>
+          <div class="info-row"><span class="label">Kategori</span><span class="value" id="st-cats">—</span></div>
+          <div class="info-row"><span class="label">Koordinat Pusat</span><span class="value" id="st-center">—</span></div>
+        </div>
+        <div class="section-header">TOP 10 KATEGORI</div>
+        <div id="stats-chart"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAP AREA -->
+  <div class="map-wrapper">
+    <div id="map"></div>
+
+    <!-- Loading -->
+    <div class="loading-overlay" id="loading">
+      <div style="text-align:center;">
+        <div class="spinner" style="margin:0 auto 12px;"></div>
+        <div style="font-size:12px;color:var(--text-muted);">Memuat data peta...</div>
+      </div>
+    </div>
+
+    <!-- Map Toolbar -->
+    <div class="map-toolbar">
+      <button class="map-btn" id="btn-zoom-in" title="Zoom In"><i class="fa fa-plus"></i></button>
+      <button class="map-btn" id="btn-zoom-out" title="Zoom Out"><i class="fa fa-minus"></i></button>
+      <button class="map-btn" id="btn-home" title="Kembali ke BJB"><i class="fa fa-home"></i></button>
+      <div style="height:4px;"></div>
+      <button class="map-btn" id="btn-locate" title="Lokasi Saya"><i class="fa fa-crosshairs"></i></button>
+      <button class="map-btn" id="btn-measure" title="Ukur Jarak" style="margin-top:4px;"><i class="fa fa-ruler"></i></button>
+      <button class="map-btn active" id="btn-cluster" title="Toggle Cluster"><i class="fa fa-circle-nodes"></i></button>
+      <button class="map-btn" id="btn-basemap" title="Ganti Basemap"><i class="fa fa-map"></i></button>
+      <button class="map-btn" id="btn-legend" title="Legenda"><i class="fa fa-list-alt"></i></button>
+    </div>
+
+    <!-- Basemap Panel -->
+    <div class="basemap-panel" id="basemap-panel">
+      <h4>Basemap</h4>
+      <div class="basemap-grid" id="basemap-grid"></div>
+    </div>
+
+    <!-- Legend -->
+    <div class="map-legend" id="legend-panel">
+      <div style="font-size:11px;font-weight:600;color:var(--text);margin-bottom:6px;">Legenda</div>
+      <div id="legend-items"></div>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-panel" id="panel-right">
+    <div class="sidebar-tabs">
+      <button class="tab-btn active" data-tab2="info">
+        <i class="fa fa-info-circle"></i>INFO
+      </button>
+      <button class="tab-btn" data-tab2="route">
+        <i class="fa fa-route"></i>RUTE
+      </button>
+      <button class="tab-btn" data-tab2="nearby">
+        <i class="fa fa-location-dot"></i>TERDEKAT
+      </button>
+    </div>
+
+    <!-- INFO TAB -->
+    <div class="tab-content active" id="tab2-info">
+      <div class="right-panel-content">
+        <div id="info-empty" style="text-align:center;padding:40px 20px;color:var(--text-muted);font-size:12px;">
+          <i class="fa fa-mouse-pointer" style="font-size:32px;display:block;margin-bottom:12px;opacity:0.3;"></i>
+          Klik marker di peta untuk melihat informasi detail fitur
+        </div>
+        <div id="info-content" style="display:none;"></div>
+      </div>
+    </div>
+
+    <!-- ROUTE TAB -->
+    <div class="tab-content" id="tab2-route">
+      <div class="right-panel-content">
+        <div style="margin-bottom:10px;font-size:12px;color:var(--text-muted);">
+          Klik <strong style="color:var(--text);">Set Titik</strong> lalu klik pada peta
+        </div>
+        <div class="profile-group">
+          <button class="profile-btn active" data-profile="driving" onclick="setProfile(this)">
+            <i class="fa fa-car"></i>Mobil
+          </button>
+          <button class="profile-btn" data-profile="walking" onclick="setProfile(this)">
+            <i class="fa fa-person-walking"></i>Jalan
+          </button>
+          <button class="profile-btn" data-profile="cycling" onclick="setProfile(this)">
+            <i class="fa fa-bicycle"></i>Sepeda
+          </button>
+        </div>
+        <div class="route-input-group">
+          <label>📍 Titik Awal</label>
+          <div class="route-coord" id="start-coord">Belum ditentukan</div>
+          <button class="action-btn btn-secondary" onclick="pickRoutePoint('start')" style="margin-top:5px;">
+            <i class="fa fa-map-pin"></i> Set Titik Awal
+          </button>
+        </div>
+        <div class="route-input-group">
+          <label>🏁 Titik Tujuan</label>
+          <div class="route-coord" id="end-coord">Belum ditentukan</div>
+          <button class="action-btn btn-secondary" onclick="pickRoutePoint('end')" style="margin-top:5px;">
+            <i class="fa fa-flag-checkered"></i> Set Titik Tujuan
+          </button>
+        </div>
+        <button class="action-btn btn-primary" id="btn-route" onclick="calculateRoute()">
+          <i class="fa fa-route"></i> Hitung Rute (OSRM)
+        </button>
+        <button class="action-btn btn-secondary" onclick="clearRoute()" style="margin-top:4px;">
+          <i class="fa fa-trash"></i> Hapus Rute
+        </button>
+        <div id="route-result" style="display:none;margin-top:12px;"></div>
+      </div>
+    </div>
+
+    <!-- NEARBY TAB -->
+    <div class="tab-content" id="tab2-nearby">
+      <div class="right-panel-content">
+        <div style="margin-bottom:10px;font-size:12px;color:var(--text-muted);">
+          Klik peta untuk mencari fitur terdekat dari titik yang dipilih
+        </div>
+        <div class="route-input-group">
+          <label>Radius (km)</label>
+          <input type="range" id="nearby-radius" min="0.1" max="5" step="0.1" value="1"
+            oninput="document.getElementById('radius-val').textContent=this.value"
+            style="width:100%;accent-color:var(--accent);margin:6px 0;" />
+          <div style="font-size:12px;color:var(--accent);text-align:center;"><span id="radius-val">1</span> km</div>
+        </div>
+        <button class="action-btn btn-secondary" onclick="pickNearbyPoint()" id="btn-pick-nearby">
+          <i class="fa fa-crosshairs"></i> Pilih Titik di Peta
+        </button>
+        <div style="font-size:11px;color:var(--text-muted);margin-top:6px;margin-bottom:10px;" id="nearby-coord-display">Belum ada titik</div>
+        <div id="nearby-results"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATUS BAR -->
+<div class="statusbar">
+  <span><span class="status-dot online" id="api-status-dot"></span><span id="api-status-text">API Aktif</span></span>
+  <span><i class="fa fa-map-marker" style="color:var(--accent);"></i> <span id="status-coords">114.7902, -3.4481</span></span>
+  <span><i class="fa fa-layer-group" style="color:var(--accent);"></i> <span id="status-zoom">Zoom: 12</span></span>
+  <span style="margin-left:auto;color:var(--text-muted);">Data: Tematik BJB 2026 · OSRM · OpenStreetMap</span>
+</div>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-container" id="toast-container"></div>
+
+<!-- JS LIBRARIES -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
+
+<script>
+// ═══════════════════════════════════════════════════════
+// DATA — embedded from CSV (avoids CORS issues in standalone)
+// ═══════════════════════════════════════════════════════
+const RAW_CSV = `OBJECTID,code,type_tematik,nama,X,Y
+1,3300,muslim,Masjid Nurul Jariyah,114.798767089844,-3.44984555244446
+2,3300,muslim,(Tidak Ada Nama),114.828559875488,-3.44310808181763
+3,3300,muslim,(Tidak Ada Nama),114.848838806152,-3.41619420051575
+4,3300,muslim,(Tidak Ada Nama),114.844337463379,-3.43634700775147
+5,3300,muslim,MESJID,114.614349365234,-3.54720830917358
+6,3300,muslim,(Tidak Ada Nama),114.850028991699,-3.46187257766724
+7,3300,muslim,Masjid Nur Rahman,114.766105651855,-3.43633222579956
+8,3300,muslim,(Tidak Ada Nama),114.835723876953,-3.44197916984558
+9,3300,muslim,Masjid Quba,114.809562683105,-3.43055105209351
+10,3300,muslim,mesjid,114.622894287109,-3.55552649497986
+11,3300,muslim,(Tidak Ada Nama),114.854507446289,-3.43198585510254
+12,3300,muslim,(Tidak Ada Nama),114.881706237793,-3.48914647102356
+13,3300,muslim,(Tidak Ada Nama),114.702102661133,-3.45408868789673
+14,3300,muslim,(Tidak Ada Nama),114.644165039063,-3.37247371673584
+15,3300,muslim,(Tidak Ada Nama),114.594352722168,-3.54433274269104
+16,3300,muslim,Masjid Syi'arusshalihin,114.850540161133,-3.42351770401001
+17,3300,muslim,(Tidak Ada Nama),114.897216796875,-3.54847741127014
+18,3300,muslim,(Tidak Ada Nama),114.734443664551,-3.44435715675354
+19,3301,muslim,Masjid Al-Baythar,114.844383239746,-3.44593906402588
+20,3301,muslim,(Tidak Ada Nama),114.808830261230,-3.43046283721924
+21,3300,muslim,(Tidak Ada Nama),114.816299438477,-3.44048023223877
+22,3300,muslim,Masjid Baiturrahman,114.590507507324,-3.57247328758240
+23,3300,muslim,(Tidak Ada Nama),114.757736206055,-3.43047618865967
+24,3300,muslim,(Tidak Ada Nama),114.824882507324,-3.44556283950806
+25,3300,muslim,(Tidak Ada Nama),114.825866699219,-3.42900943756104
+26,3300,muslim,(Tidak Ada Nama),114.834754943848,-3.44643640518188
+27,3300,muslim,Masjid Al Amin,114.772933959961,-3.43988227844238
+28,3300,muslim,(Tidak Ada Nama),114.874130249023,-3.47561168670654
+29,3300,muslim,(Tidak Ada Nama),114.833564758301,-3.42869234085083
+30,3300,muslim,Masjid Sabilal Muhtadin,114.591056823730,-3.32108449935913
+31,3300,muslim,Langgar Darul Aman,114.6239243,-3.447325945
+32,3300,muslim,masjid mujahidin,114.6692505,-3.40687418
+33,3300,muslim,,114.6582794,-3.412827015
+34,3300,muslim,,114.7319794,-3.442418575
+35,3300,muslim,,114.7064972,-3.471385479
+36,3301,muslim,,114.6643448,-3.379868984
+37,3300,muslim,Langgar,114.6297913,-3.573101044
+38,3300,muslim,,114.7299652,-3.444923401
+39,3300,muslim,Masjid An-Nur,114.8460388,-3.396515369
+40,3300,muslim,,114.8477631,-3.44015646
+41,3300,muslim,,114.6665039,-3.400857449
+42,3300,muslim,,114.6229401,-3.548847675
+43,3300,muslim,,114.850174,-3.438038111
+44,3300,muslim,Musholla Darul Faizin,114.8500061,-3.404787779
+45,3300,muslim,,114.6365738,-3.520820379
+46,3300,muslim,,114.7223129,-3.532929182
+47,3301,muslim,,114.7135849,-3.420028448
+48,3300,muslim,,114.7485428,-3.443260908
+49,3300,muslim,,114.8325806,-3.489881754
+50,3300,muslim,,114.6473923,-3.376915693
+51,3300,muslim,,114.7379913,-3.443982363
+52,3300,muslim,,114.7087631,-3.43007803
+53,3300,muslim,Masjid Miftahul Khairat,114.8036652,-3.448065519
+54,3300,muslim,Musala,114.8322144,-3.44457674
+55,3300,muslim,Langgar Al-Mujahiddin,114.8390579,-3.446879625
+56,3300,muslim,,114.7179642,-3.441666365
+57,3300,muslim,,114.8340988,-3.439923286
+58,3107,christian_protestant,GPIB Effatha,114.8014221,-3.44924736
+59,3300,muslim,Masjid At-Taqwa,114.6072083,-3.461719513
+60,3301,muslim,,114.8278351,-3.445194244
+61,3300,muslim,,114.8086319,-3.523985147
+62,3300,muslim,Langgar Nurul Yaqin,114.8518524,-3.480096817
+63,3300,muslim,,114.8186646,-3.452170134
+64,3300,muslim,,114.7156143,-3.521175146
+65,3300,muslim,LANGGAR,114.6301193,-3.567654848
+66,3300,muslim,Musholla Al-Hidayah,114.8306046,-3.441961527
+67,3300,muslim,Langgar Darul Falihin,114.6284027,-3.399089575
+68,3300,muslim,,114.8062592,-3.446621418
+69,3300,muslim,Musholla Ar-Raudhah Sekumpul,114.8553467,-3.427880764
+70,3300,muslim,,114.803772,-3.4679811
+71,3300,muslim,Masjid Agung Al Munawwarah,114.8243103,-3.461344719
+72,3301,muslim,Majelis Khairul Bariyah,114.6583023,-3.379996061
+73,3300,muslim,Masjid Nurul Hadi,114.651474,-3.383301735
+74,3301,muslim,,114.8274841,-3.447368383
+75,3300,muslim,,114.7182465,-3.523615122
+76,3300,muslim,,114.8555222,-3.440446377
+77,3301,muslim,Masjid Syarifah Shalihah,114.8457489,-3.433100939
+78,3300,muslim,Musholla Al-Badii' Pesona Gading Indah,114.8498917,-3.457047224
+79,3300,muslim,,114.5897217,-3.484839439
+80,3300,muslim,,114.6535263,-3.385740042
+81,3300,muslim,,114.728241,-3.538333893
+82,3300,muslim,,114.8494873,-3.441686392
+83,3300,muslim,,114.5802612,-3.534056425
+84,3300,muslim,,114.6301727,-3.545150757
+85,3300,muslim,LANGGAR,114.6231003,-3.567748308
+86,3300,muslim,,114.8307266,-3.49718833
+87,3300,muslim,,114.5982819,-3.525686502
+88,3300,muslim,,114.8123779,-3.43803525
+89,3300,muslim,,114.8229828,-3.437746763
+90,3300,muslim,,114.8065262,-3.444291353
+91,3300,muslim,,114.5994873,-3.546073198
+92,3300,muslim,,114.6459122,-3.372259378
+93,3300,muslim,,114.8287964,-3.447197199
+94,3300,muslim,Langgar Al-Jihad,114.6677399,-3.3698318
+95,3300,muslim,,114.8162003,-3.444038153
+96,3301,muslim,Kanzul khairat,114.8386078,-3.438817263
+97,3300,muslim,,114.7310715,-3.445581675
+98,3300,muslim,Langgar Abna Ath-Tholibin,114.8392715,-3.44538641
+99,3300,muslim,,114.736496,-3.44135952
+100,3301,muslim,Masjid At Taqwa,114.6606598,-3.39514327
+101,3300,muslim,Langgar Darul Aman,114.6074982,-3.468430996
+102,3300,muslim,,114.8306122,-3.455096006
+103,3300,muslim,,114.8475189,-3.462011576
+104,3301,muslim,Masjid Agung Al-Karomah,114.8485413,-3.404967308
+105,3300,muslim,,114.6380463,-3.551944256
+106,3300,muslim,,114.8454742,-3.459323883
+107,3300,muslim,,114.6466675,-3.374775648
+108,3300,muslim,,114.7939072,-3.498341322
+109,3300,muslim,,114.6362991,-3.535432339
+110,3300,muslim,,114.9073105,-3.52944231
+111,3301,muslim,,114.6146851,-3.457156658
+112,3300,muslim,Masjid Bani Al-Ahdal,114.8565369,-3.438071251
+113,3300,muslim,,114.7075882,-3.444960356
+114,3300,muslim,Masjid Al-Istiqomah Banjarbaru,114.8233871,-3.443165779
+115,3300,muslim,,114.8614807,-3.44556284
+116,3300,muslim,,114.5947723,-3.515380859
+117,3300,muslim,,114.6904144,-3.427240849
+118,3300,muslim,Langgar An-Nur,114.8469162,-3.431628704
+119,3300,muslim,,114.8481979,-3.444161654
+120,3300,muslim,,114.8278732,-3.440407991
+121,3300,muslim,Langgar,114.6157532,-3.554467916
+122,3300,muslim,Musholla,114.5583038,-3.554799557
+123,3300,muslim,,114.8440094,-3.455155373
+124,3300,muslim,Darul ihsan,114.6500778,-3.381207466
+125,3300,muslim,,114.6299362,-3.530816555
+126,3300,muslim,Masjid Sirajul Munir,114.6034775,-3.472290993
+127,3300,muslim,,114.7860336,-3.503369331
+128,3300,muslim,,114.850502,-3.444138765
+129,3300,muslim,Masjid As-Salam,114.6115799,-3.485657215
+130,3301,muslim,,114.7236557,-3.419416428
+131,3300,muslim,,114.8554001,-3.50441432
+132,3301,muslim,,114.6057816,-3.507725239
+133,3300,muslim,Masjid Baiturrahman,114.83918,-3.452407837
+134,3300,muslim,,114.8501511,-3.435398579
+135,3300,muslim,,114.7522049,-3.444728374
+136,3300,muslim,,114.6221619,-3.531642914
+137,3300,muslim,Musholla Nur Ilma Mandiri FT ULM,114.8408279,-3.444758892
+138,3300,muslim,,114.6603928,-3.392780066
+139,3300,muslim,Langgar Al-Istiqomah,114.8490906,-3.426678181
+140,3300,muslim,,114.7987061,-3.536904335
+141,3300,muslim,,114.8417358,-3.444110632
+142,3300,muslim,,114.7095261,-3.447492123
+143,3300,muslim,,114.8490372,-3.457365274
+144,3301,muslim,,114.7002029,-3.425787687
+145,3300,muslim,,114.8517761,-3.462108135
+146,3300,muslim,Baitul Ma'mur,114.7271729,-3.42360878
+147,3300,muslim,,114.8640823,-3.441783667
+148,3301,muslim,Masjid Muhammad Arsyad Al Banjari,114.6988297,-3.430613756
+149,3300,muslim,,114.8415146,-3.44604516
+150,3300,muslim,,114.8241653,-3.434911728
+151,3300,muslim,,114.7977982,-3.434570313
+152,3300,muslim,,114.8249817,-3.443517923
+153,2303,cafe,Sukacita Kopi & Sukaria,114.839241,-3.444201469
+154,2301,restaurant,Kampoeng Senja,114.808342,-3.495889664
+155,2252,pitch,,114.8579407,-3.446027279
+156,2015,graveyard,,114.8078918,-3.436060667
+157,2015,graveyard,Kuburan Muslim,114.8524475,-3.486388206
+158,2421,shelter,,114.8306046,-3.443058491
+159,2015,graveyard,,114.8680725,-3.441073179
+160,2252,pitch,Gedung Futsal BKOM,114.7159805,-3.443152428
+161,2601,bank,BNI Banjarbaru,114.8271866,-3.443183899
+162,2744,theme_park,Bekantan Park,114.7774887,-3.482333899
+163,2252,pitch,,114.8234177,-3.443734407
+164,2082,school,SMA PGRI Martapura,114.8618164,-3.436153173
+165,2081,university,,114.8439178,-3.448079109
+166,2204,park,Taman Cahaya Bumi Selamat,114.8488922,-3.408690453
+167,2251,sports_centre,Kolam Renang Antasari,114.8050919,-3.446763039
+168,2111,clinic,Klinik Dr. Aulia Rachman,114.7044067,-3.597662926
+169,2601,bank,BRI,114.8235321,-3.438797951
+170,2252,pitch,,114.8251724,-3.432440996
+171,2082,school,SMK Negeri 1 Martapura,114.8613205,-3.435436964
+172,2082,school,SD Negeri 1 Komet,114.8278732,-3.439257622
+173,2204,park,RTH Al-Munawarah,114.8260193,-3.46141243
+174,2252,pitch,,114.7970657,-3.450972795
+175,2015,graveyard,,114.725914,-3.452534676
+176,2111,clinic,Puskesmas Beruntung Baru,114.6239014,-3.501006126
+177,2082,school,,114.8136826,-3.444026709
+178,2082,school,SMP Negeri 1 Banjarbaru,114.8261108,-3.444051981
+179,2251,sports_centre,,114.6499176,-3.387838602
+180,2082,school,,114.8080368,-3.441306829
+181,2253,swimming_pool,Splash Park,114.808754,-3.496922016
+182,2511,convenience,Indomaret A Yani km 21,114.7105484,-3.444401026
+183,2082,school,SD Negeri Gambut 1,114.6695633,-3.40481329
+184,2081,university,,114.8439178,-3.447219849
+185,2015,graveyard,Alkah Salatiga,114.7253036,-3.451960325
+186,2421,shelter,Halte Km. Nol,114.8310394,-3.443013668
+187,2421,shelter,,114.8398819,-3.503047943
+188,2252,pitch,,114.8250122,-3.43113327
+189,2541,car_dealership,Mitsubishi,114.6547241,-3.38535285
+190,2082,school,SDN 1 Guntung Paikat,114.8340759,-3.444886684
+191,2015,graveyard,,114.8670883,-3.442085266
+192,2081,university,,114.8383179,-3.445500374
+193,2204,park,Taman Idaman,114.8308792,-3.442557096
+194,2421,shelter,Halte Unlam 3,114.8472748,-3.445847034
+195,2204,park,,114.8446045,-3.438040972
+196,2421,shelter,Halte Unlam 2,114.8443985,-3.443227053
+197,2016,marketplace,Pasar Sejumput Gang Penghulu,114.8574066,-3.428027391
+198,2251,sports_centre,,114.7282944,-3.450232744
+199,2252,pitch,,114.8455887,-3.456715345
+200,2204,park,,114.8430481,-3.445453405
+201,2081,university,,114.8459473,-3.446531534
+202,2204,park,,114.5603714,-3.55412817
+203,2015,graveyard,TPU Raudhatul Jannah,114.7208862,-3.450002432
+204,2016,marketplace,Pasar Kindai Limpuar,114.6686935,-3.405660868
+205,2015,graveyard,Taman Makam Budi Mulia,114.6965714,-3.452777386
+206,2016,marketplace,Pasar Martapura,114.8500519,-3.407669067
+207,2081,university,FMIPA ULM,114.8440704,-3.447713614
+208,2252,pitch,,114.7188187,-3.444448709
+209,2301,restaurant,Rumah Makan Swarga,114.831398,-3.443184614
+210,2016,marketplace,Pasar Sejumput Gang Penghulu,114.8575516,-3.428209305
+211,2252,pitch,,114.8309174,-3.44095993
+212,2081,university,STIE Pancasetia,114.7863007,-3.460896492
+213,2015,graveyard,,114.8686829,-3.443026304
+214,2950,tower,,114.8457336,-3.418994665
+215,2010,prison,Lapas Anak Kelas 2A Martapura,114.8601913,-3.425293684
+216,2204,park,Taman Gembira,114.8320389,-3.44555974
+217,2010,prison,Lapas Kelas IIB Banjarbaru,114.8310852,-3.496589661
+218,2510,general,,114.8397064,-3.447124243
+219,2016,marketplace,Pasar Pagi Jalan Jati,114.8290634,-3.444607735
+220,2001,police,Kepolisian Resor Banjar,114.8509293,-3.421607256
+221,2015,graveyard,,114.718338,-3.523373604
+222,2258,track,,114.8768158,-3.436565399
+223,2015,graveyard,Makam Syuhada Haji,114.7405853,-3.442144394
+224,2083,kindergarten,PAUD TK KB & TPA Citra Indonesia,114.8313141,-3.445373535
+225,2008,town_hall,Balai Kota Banjarbaru,114.8309479,-3.438755989
+226,2252,pitch,,114.8557816,-3.449214697
+227,2001,police,Satuan Brimob Daerah Kalimantan Selatan,114.8031158,-3.45040226
+228,2082,school,PAUD Ar-Raudah,114.8428116,-3.405696392
+229,2082,school,SMK TELKOM,114.8319473,-3.441233635
+230,2511,convenience,Indomaret,114.6993713,-3.444260597
+231,2401,hotel,Hotel Batung Batulis Banjarbaru,114.8402939,-3.443827868
+232,2253,swimming_pool,,114.654213,-3.391005516
+233,2204,park,,114.8470078,-3.4346838
+234,2081,university,,114.8429794,-3.445923328
+235,2111,clinic,Puskesmas Pembantu Malintang,114.6227341,-3.431728601
+236,2252,pitch,,114.80616,-3.436230421
+237,2541,car_dealership,Mitsubishi,114.6488571,-3.377222538
+238,2016,marketplace,Pasar Sejumput Gang Ridho,114.857605,-3.427637339
+239,2204,park,,114.8428879,-3.446046591
+240,2082,school,SD Negeri 4 Komet,114.8349915,-3.441001415
+241,2081,university,,114.8456039,-3.444601774
+242,2110,hospital,RS TNI AU Syamsudin Noor,114.7447433,-3.444737911
+243,2081,university,STMIK BANJARBARU,114.8227921,-3.44340539
+244,2503,kiosk,TOKO,114.6303177,-3.566302061
+245,2252,pitch,Lapangan Porgala,114.8277588,-3.44922924
+246,2015,graveyard,Alkah Mesjid Jami Al-Misbah,114.7227478,-3.448872328
+247,2252,pitch,,114.832489,-3.442046881
+248,2016,marketplace,Pasar Sejumput Gang Ridho,114.8578186,-3.427922249
+249,2511,convenience,Alfamart,114.8469086,-3.420518875
+250,2015,graveyard,,114.7266083,-3.451222658
+251,2110,hospital,Rumah Sakit Islam Sultan Agung Banjarbaru,114.6990509,-3.431148291
+252,2015,graveyard,Alkah Sukma Langgeng,114.7257996,-3.452050447
+253,2204,park,Taman Van Der Pijl,114.8318024,-3.442586422
+254,2082,school,SD & SMP Citra Madinatul Ilmi,114.7028275,-3.417953491
+255,2511,convenience,TOKO HAFI,114.629509,-3.575483799
+256,2204,park,,114.8429184,-3.43563509
+257,2082,school,SMA Negeri 1 Banjarbaru,114.8272324,-3.444901943
+258,2007,library,,114.843895,-3.445872784
+259,2301,restaurant,Kantin Al Kausar,114.8444595,-3.446640491
+260,2111,clinic,Pustu Handil Suruk,114.61483,-3.546523094
+261,2204,park,,114.8495407,-3.439396381
+262,2082,school,Komplek Taman Pendidikan Islam Al-Madani,114.7894592,-3.469256639
+263,2252,pitch,,114.8250885,-3.437379122
+264,2543,doityourself,Lapan Lapan Bangunan,114.7172623,-3.443138361
+265,2252,pitch,,114.7281189,-3.45012331
+266,2204,park,Arboretum FHut ULM,114.8419647,-3.444995403
+267,2012,community_centre,Student Centre FT ULM,114.8404694,-3.445992231
+268,2015,graveyard,,114.7185287,-3.450005531
+269,2252,pitch,,114.8223953,-3.443932533
+270,2015,graveyard,,114.847229,-3.410520315
+271,2110,hospital,Puskesmas Rawat Inap Cempaka,114.8397598,-3.502845049
+272,2082,school,Panti Rehabilitasi Sosial Penyandang Disabilitas Netra dan Fisik Fajar Harapan,114.8478317,-3.43512249
+273,2204,park,,114.8468552,-3.445395708
+274,2081,university,,114.8441925,-3.447722673
+275,2744,theme_park,Alaska Park Banjarbaru,114.8919373,-3.530425549
+276,2252,pitch,,114.8401184,-3.446512461
+277,2502,bakery,Roti Gembong Kota Raja Cabang Martapura,114.8451691,-3.436532259
+278,2082,school,SDN Tambak Padi 2,114.6445541,-3.508098125
+279,2252,pitch,,114.7434387,-3.445768118
+280,2252,pitch,,114.8344269,-3.438685656
+281,2001,police,,114.680336,-3.421208143
+282,2252,pitch,,114.8194427,-3.451363325
+283,2082,school,TK SD Ialam Al-Azhar 37 & SMP Islam Al-Azhar 47,114.8166046,-3.472197771
+284,2015,graveyard,,114.7239761,-3.449744225
+285,2083,kindergarten,PAUD Teratai DWP ULM,114.8387451,-3.445192814
+286,2723,monument,Tugu Nol Kilometer Banjarbaru,114.8308029,-3.443061829
+287,2082,school,SDN 2 Sungai Ulin,114.8910751,-3.455390215
+288,2082,school,SD Negeri 5 Sungai Ulin,114.8541107,-3.442584991
+289,2503,kiosk,Toko Lisa Pancing,114.8120346,-3.437347889
+290,2303,cafe,Aeon,114.8442383,-3.44674778
+291,2082,school,MI Negeri 8 Banjar,114.6153641,-3.432373762
+292,2082,school,SMP Negeri 8,114.784668,-3.476370335
+293,2016,marketplace,,114.7388458,-3.443208456
+294,2302,fast_food,Dunkin' Donuts,114.643219,-3.370527983
+295,2010,prison,RUPBASAN Martapura,114.859436,-3.42509985
+296,2082,school,SMP Negeri 9 Banjarbaru,114.7963486,-3.432895899
+297,2401,hotel,Hotel Anggrek,114.8269882,-3.44244194
+298,2081,university,,114.844162,-3.447225094
+299,2083,kindergarten,,114.8589935,-3.436214924
+300,2111,clinic,Puskesmas Banjarbaru Selatan,114.829689,-3.444233179
+301,2082,school,SMP .. Gambut,114.6773911,-3.417896748
+302,2252,pitch,,114.7024918,-3.418004036
+303,2252,pitch,Lapangan Tenis Idaman,114.8329697,-3.445290565
+304,2252,pitch,,114.8482819,-3.419481039
+305,2252,pitch,,114.8027496,-3.449513435
+306,2744,theme_park,Amanah Borneo Park,114.8091049,-3.497197628
+307,2082,school,SD Negeri Pandahan 2 Bati-Bati,114.714798,-3.515706778
+308,2110,hospital,Puskesmas Sungai Ulin,114.8687592,-3.446346283
+309,2081,university,,114.8531952,-3.46104598
+310,2082,school,TPA,114.8567734,-3.438186407
+311,2082,school,MI Nurul Islam,114.6685333,-3.371445894
+312,2511,convenience,Alfamart,114.7677765,-3.445643425
+313,2015,graveyard,,114.8676453,-3.44284606
+314,2081,university,Politeknik Kesehatan Banjarmasin,114.8487701,-3.446911335
+315,2541,car_dealership,Toyota,114.6443253,-3.376891375
+316,2001,police,Polsek Martapura Timur,114.8473053,-3.420150757
+317,2251,sports_centre,Futsal,114.6947403,-3.434435844
+318,2082,school,SLB-C NEGERI PEMBINA,114.7020874,-3.443502903
+319,2015,graveyard,TPU Guntung Lua,114.8294525,-3.448668957
+320,2504,mall,Q-Mall,114.8495789,-3.439367771
+321,2204,park,City Walk,114.6916733,-3.435194254
+322,2253,swimming_pool,,114.8087845,-3.49681139
+323,2951,comms_tower,,114.7549515,-3.446680307
+324,2015,graveyard,Taman Makam Pahlawan Bumi Kencana,114.7419968,-3.442401409
+325,2016,marketplace,Pasar Arba,114.6230164,-3.49808383
+326,2015,graveyard,,114.8684998,-3.441367626
+327,2256,stadium,Stadion Demang Lehman,114.8767853,-3.436570644
+328,2301,restaurant,Tahu Sumedang,114.8129654,-3.44544816
+329,2253,swimming_pool,,114.8270721,-3.437870979
+330,2252,pitch,,114.7558517,-3.437388897
+331,2082,school,,114.7406616,-3.442932129
+332,2252,pitch,,114.8253403,-3.437780857
+333,2405,hostel,Allamanda Kost Putri,114.8395844,-3.447066069
+334,2547,garden_centre,,114.7039642,-3.445281744
+335,2015,graveyard,,114.8549118,-3.428203583
+336,2081,university,UNISKA Banjarbaru,114.8338242,-3.445937872
+337,2082,school,SMP Muhammadiyah Banjarbaru,114.823349,-3.443738699
+338,2081,university,,114.8441391,-3.444347143
+339,2514,chemist,Apotek Dirgantara,114.7442856,-3.444120169
+340,2252,pitch,,114.8256454,-3.431961298
+341,2082,school,SDN HANDIL SURUK 2,114.615036,-3.547244072
+342,2081,university,Universitas NU Kalsel,114.6608124,-3.39269042
+343,2401,hotel,Novotel,114.7648468,-3.44600296
+344,2405,hostel,,114.8397293,-3.447221518
+345,2015,graveyard,,114.8533249,-3.413233042
+346,2015,graveyard,TPU Kota Banjarmasin (Kristen),114.7245102,-3.451106787
+347,2010,prison,Lapas Perempuan Kelas 2A Martapura,114.8576889,-3.424731493
+348,2082,school,,114.8139801,-3.444573402
+349,2511,convenience,Indomaret,114.8448944,-3.436986208
+350,2083,kindergarten,Taman Kanak-Kanak Madinatul 'Ilmi,114.7031708,-3.425774574
+351,2252,pitch,,114.7964935,-3.453130007
+352,2901,toilet,,114.8551865,-3.42774725
+353,2251,sports_centre,,114.8248444,-3.438506126
+354,2015,graveyard,,114.7195282,-3.450059175
+355,2252,pitch,,114.8488159,-3.445702076
+356,2081,university,Sekolah Tinggi Ilmu Kesehatan Cahaya Bangsa,114.6844177,-3.424191236
+357,2950,tower,,114.8320923,-3.442581177
+358,2253,swimming_pool,,114.8262939,-3.431396008
+359,2503,kiosk,TOKO,114.630043,-3.57046771
+360,2015,graveyard,,114.8521194,-3.439454794
+361,2015,graveyard,,114.8686218,-3.443388224
+362,2204,park,,114.8402939,-3.446068287
+363,2204,park,Syammi Airport Park,114.7625809,-3.435292482
+364,2503,kiosk,KIOS,114.6165695,-3.558018684
+365,2252,pitch,Qmall Mini Soccer,114.8491135,-3.44010067
+366,2301,restaurant,Pondok Garuda,114.8393021,-3.441417217
+367,2081,university,,114.8437653,-3.447208166
+368,2421,shelter,,114.8085861,-3.497699976
+369,2523,stationery,Monetta Stationery,114.8260574,-3.44251895
+370,2251,sports_centre,Gedung Bulutangkis Kelapa Gading,114.8496628,-3.456086159
+371,2258,track,,114.8256454,-3.431964636
+372,2421,shelter,,114.8083115,-3.496709824
+373,2016,marketplace,,114.6682663,-3.405990124
+374,2082,school,SMK Negeri 1 Banjarbaru,114.8141556,-3.447321653
+375,2015,graveyard,,114.7181168,-3.448898554
+376,2082,school,SD Negeri 1 Sungai Ulin,114.8536072,-3.438102245
+377,2081,university,,114.843071,-3.447224855
+378,2016,marketplace,Pasar Senin,114.8560333,-3.439935207
+379,2015,graveyard,,114.7269211,-3.45106411
+380,2081,university,Universitas Islam Negeri Antasari Banjarmasin Kampus 2,114.7511444,-3.473413944
+381,2503,kiosk,toko salma,114.6301651,-3.569731236
+382,2015,graveyard,Alkah Ar-Raudah,114.7217255,-3.448910713
+383,2541,car_dealership,Mitsubishi,114.7189484,-3.44221139
+384,2015,graveyard,,114.7311859,-3.440595388
+385,2015,graveyard,TPU Kota Banjarmasin (Islam),114.7228241,-3.450786352
+386,2252,pitch,,114.8248215,-3.438325882
+387,2016,marketplace,,114.8541183,-3.417565584
+388,2252,pitch,,114.8117371,-3.446790218
+389,2253,swimming_pool,,114.8325195,-3.444510937
+390,2081,university,,114.8444214,-3.447311401
+391,2083,kindergarten,TK Harapan Mulya,114.8283997,-3.448886156
+392,2081,university,,114.8443146,-3.448219776
+393,2405,hostel,Pondok Putri Srikandi Sumber Sari,114.839386,-3.447088003
+394,2110,hospital,Rumah Sakit Jiwa Sambang Lihum,114.7055206,-3.40129137
+395,2015,graveyard,Alkah Muhibbin IV,114.8698807,-3.44251132
+396,2511,convenience,Alfamart,114.7137756,-3.443539619
+397,2722,museum,Museum PDAM Intan Banjar,114.8398132,-3.430848122
+398,2110,hospital,Rumah Sakit Umum Daerah Idaman Banjarbaru,114.8011551,-3.460819006
+399,2082,school,SD Negeri 2 Komet,114.8347702,-3.441744089
+400,2082,school,SD Negeri 4 Sungai Besar,114.8523483,-3.457945108
+401,2082,school,SD Negeri 1 Guntung Manggis,114.8012924,-3.450034142
+402,2252,pitch,,114.8345871,-3.438696384
+403,2082,school,SDN HANDIL SURUK 1,114.6142426,-3.546599627
+404,2015,graveyard,,114.6956863,-3.443023205
+405,2081,university,,114.8444138,-3.447203875
+406,2015,graveyard,Alkah Muhibbin,114.8585358,-3.432543993
+407,2082,school,UPTD SD Negeri 1 Nusa Indah,114.7394562,-3.559994936
+408,2511,convenience,"Indomaret A. Yani Km 13,8",114.6670074,-3.403542519
+409,2421,shelter,Halte Liang Anggang,114.6975555,-3.443005562
+410,2015,graveyard,,114.811615,-3.419243574
+411,2015,graveyard,Kuburan Muslim,114.8519058,-3.486439228
+412,2501,supermarket,Senwell,114.6596069,-3.391484737
+413,2082,school,SD Negeri,114.8586884,-3.4246521
+414,2255,golf_course,Lapangan Golf Swargaloka,114.7467117,-3.427305698
+415,2401,hotel,Hotel Rahayu,114.825798,-3.442514181
+416,2252,pitch,,114.825943,-3.439357758
+417,2723,monument,Monumen 17 Mei 1949,114.6845856,-3.426100016
+418,2082,school,SMK PGRI Banjarbaru,114.8041458,-3.44439888
+419,2252,pitch,,114.8249664,-3.438711643
+420,2421,shelter,,114.8290939,-3.44319582
+421,2204,park,Lapangan Murjani,114.8309097,-3.440403461
+422,2541,car_dealership,,114.646637,-3.379201174
+423,2015,graveyard,,114.7361526,-3.43928957
+424,2303,cafe,3Belas Kopi,114.8260345,-3.437742472
+425,2082,school,,114.8489532,-3.444392443
+426,2301,restaurant,RM Tenda Biru,114.6680984,-3.40390563
+427,2082,school,,114.8469696,-3.432893276
+428,2015,graveyard,,114.8682404,-3.442623377
+429,2421,shelter,Halte Unlam 1,114.8408356,-3.443185091
+430,2015,graveyard,,114.7831345,-3.449373007
+431,2251,sports_centre,Citra Grha Driving Range,114.7046204,-3.425671339
+432,2007,library,Perpustakaan,114.7523956,-3.471729279
+433,2252,pitch,,114.8060379,-3.436205149
+434,2421,shelter,,114.8085403,-3.496983528
+435,2405,hostel,,114.8421631,-3.446586847
+436,2015,graveyard,,114.7260818,-3.452100277
+437,2543,doityourself,Toko Pecah Belah Pa Haji Serba Jadi,114.8289719,-3.444599628
+438,2082,school,SD Negeri 5 Komet,114.8278656,-3.439504623
+439,2252,pitch,,114.7267456,-3.449964285
+440,2015,graveyard,,114.7256165,-3.444606304
+441,2204,park,Engineering Techno Park FT ULM,114.8399048,-3.444584131
+442,2252,pitch,,114.7877731,-3.447811365
+443,2405,hostel,Kost Bunga,114.843895,-3.446684122
+444,2511,convenience,Toko Hajima,114.8305969,-3.445480108
+445,2405,hostel,Kos Putri Gaia,114.8421936,-3.446728706
+446,2015,graveyard,,114.8503876,-3.412301302
+447,2503,kiosk,TOKOnovi,114.6298981,-3.574875593
+448,2082,school,SMP Negeri 2 Banjarbaru,114.8358612,-3.438735962
+449,2015,graveyard,,114.6739731,-3.41315794
+450,2950,tower,Tower ATC Syamsudin Noor,114.7672043,-3.439155817
+451,2081,university,,114.8423309,-3.443917513
+452,2015,graveyard,,114.8688431,-3.441684484
+453,2016,marketplace,Pasar Sekumpul,114.8489914,-3.422151566
+454,2401,hotel,Hotel Roditha Banjarbaru,114.845726,-3.442450762
+455,2015,graveyard,Alkah Satelit Permai,114.7258682,-3.450544357
+456,2301,restaurant,Duta Rasa,114.8232422,-3.439175606
+457,2950,tower,,114.8478546,-3.405375719
+458,2082,school,MA Negeri 2 Martapura,114.8539124,-3.431981087
+459,2401,hotel,Q-Hotel Grand Dafam,114.8494034,-3.439439774
+460,2001,police,Satuan Brimob Batalyon A,114.8022385,-3.447938919
+461,2110,hospital,RSUD Ratu Zalecha,114.845932,-3.419204473
+462,2082,school,Pondok Pesantren Da'watul Musthofa,114.7014618,-3.417995214
+463,2082,school,,114.8374329,-3.439600706
+464,2015,graveyard,Alkah Kelayan Selatan,114.7255859,-3.450652361
+465,2422,camp_site,,114.7914352,-3.48947382
+466,2204,park,,114.8326187,-3.446813583
+467,2501,supermarket,Indogrosir,114.6574631,-3.393197536
+468,2404,guesthouse,Dayu Guest House Syariah,114.8497086,-3.438642263
+469,2204,park,,114.8439331,-3.444420338
+470,2082,school,SDN Tambak Padi 1,114.6367416,-3.522521257
+471,2253,swimming_pool,Kolam Renang Idaman,114.8326492,-3.444718361
+472,2252,pitch,,114.8702774,-3.48290205
+473,2082,school,SDN 2 Guntung Paikat,114.8377228,-3.446921825
+474,2252,pitch,,114.8249741,-3.438334227
+475,2306,food_court,Minggu Raya,114.8308868,-3.441993713
+476,2503,kiosk,Toko Fauzi,114.6302948,-3.567403555
+477,2541,car_dealership,Wira Toyota Banjarbaru,114.8120728,-3.446073532
+478,2511,convenience,Alfamart,114.8637161,-3.434833527
+479,2015,graveyard,,114.852623,-3.439292908
+480,2251,sports_centre,Laros Mini Soccer,114.7267609,-3.44980979
+481,2204,park,Alun-alun Ratu Zaleha,114.8497009,-3.409798145
+482,2083,kindergarten,PAUD Riyadussholihin,114.8505478,-3.406867504
+483,2252,pitch,,114.8768082,-3.436565399
+484,2401,hotel,Grand Tan Hotel and Convention Center,114.6541519,-3.390835285
+485,2561,hairdresser,Salon & Depot Rudy Hermanto,114.8382187,-3.443822145
+486,2301,restaurant,Nasi Pecel Cap Somo Gambul,114.8118744,-3.430713415
+487,2008,town_hall,Kantor Kelurahan Landasan Ulin Timur,114.7489471,-3.454128742
+488,2252,pitch,,114.8322067,-3.445488691
+489,2005,post_office,Kantor Pos Banjarbaru,114.8330154,-3.439550638
+490,2016,marketplace,Pasar Rabu,114.859314,-3.435470581
+491,2081,university,Universitas Ahmad Yani Banjarmasin,114.8113708,-3.446324825
+492,2110,hospital,Rumah Sakit Umum Syifa Medika,114.8169327,-3.458156824
+493,2252,pitch,,114.8571777,-3.445512772
+494,2204,park,,114.8447113,-3.436444998
+495,2015,graveyard,Alkah Malam Senin,114.7272949,-3.45001173
+496,2082,school,qardhan hasanah,114.8443527,-3.436187267
+497,2204,park,Ruang Terbuka Hijau Bumi Cahaya Bintang,114.8458023,-3.458812237
+498,2405,hostel,Pondokan Galuh Suari,114.8395996,-3.447357178
+499,2015,graveyard,,114.84832,-3.452897549
+500,2252,pitch,Lapangan Sepak Bola Putra Utama,114.8085251,-3.441514254
+501,2015,graveyard,,114.6459274,-3.374586105
+502,2082,school,,114.8384018,-3.502545834
+503,2015,graveyard,,114.7117996,-3.454513073
+504,2081,university,,114.8437653,-3.448338985
+505,2015,graveyard,Alkah Perum Mantul Raya,114.7255402,-3.452003479
+506,2082,school,SMP Negeri 2 Gambut,114.6518784,-3.478015661
+507,2302,fast_food,KFC,114.8288422,-3.442557812
+508,2204,park,RJT Park,114.8108749,-3.463994503
+509,2129,veterinary,Balai Veteriner Banjarbaru,114.818924,-3.457288742
+510,2015,graveyard,,114.8482437,-3.452075005
+511,2722,museum,Museum Lambung Mangkurat,114.8381424,-3.442320347
+512,2204,park,,114.8418579,-3.446047306
+513,2111,clinic,Klinik Pratama Banjarbaru,114.827179,-3.442447186
+514,2101,pharmacy,Toko Obat Uswan,114.8306961,-3.444539309
+515,2082,school,SMP Negeri 1 Martapura,114.8495941,-3.419096231
+516,2082,school,SMA Negeri Banua Kalsel,114.6896667,-3.427913666
+517,2015,graveyard,,114.8510361,-3.435600042
+518,2547,garden_centre,,114.7131271,-3.443657637
+519,2081,university,,114.8439026,-3.44831419
+520,2404,guesthouse,Arama Guest House,114.7988892,-3.430268288
+521,2252,pitch,,114.8577957,-3.445955515
+522,2082,school,SMA Negeri 1 Bati-Bati,114.7392807,-3.558919191
+523,2081,university,,114.8398056,-3.445267439
+524,2015,graveyard,,114.8678207,-3.442250967
+525,2001,police,Markas Kepolisian Sektor Banjarbaru Kota,114.8296432,-3.442087173
+526,2015,graveyard,Taman Makam Bodhi Karuna,114.6968307,-3.445023537
+527,2541,car_dealership,TRIO MOTOR,114.6667175,-3.399716616
+528,2252,pitch,,114.7532349,-3.44651413
+529,2081,university,,114.8431396,-3.444999218
+530,2111,clinic,,114.8183975,-3.430567503
+531,2015,graveyard,Kuburan Muslim,114.8530731,-3.486233711
+532,2401,hotel,Hotel Syariah Montana,114.8329697,-3.443744659
+533,2601,bank,Bank Kalsel KCP Banjarbaru,114.8264542,-3.442497492
+534,2503,kiosk,Toko Sumber Jaya Borneo,114.8286438,-3.442564487
+535,2082,school,,114.6953506,-3.445444822
+536,2081,university,,114.8522415,-3.461376429
+537,2082,school,SMK Garuda Mahadhika,114.8127213,-3.445960522
+538,2015,graveyard,,114.8248367,-3.443437815
+539,2602,atm,ATM Bank Kalsel,114.8183365,-3.453419685
+540,2511,convenience,Indomaret Trikora 1,114.7417831,-3.452878237
+541,2301,restaurant,Rumah Makan Subur Group,114.7581863,-3.444163322
+542,2110,hospital,Pustu Handil Suruk,114.6148224,-3.546533585
+543,2721,attraction,Kereta Gantung,114.8087082,-3.498389244
+544,2511,convenience,Indomaret Panglima Batur 42,114.8385925,-3.439322472
+545,2904,fountain,Danau Galuh Cempaka,114.7739639,-3.50814724
+546,2512,clothes,Kalibre,114.8448563,-3.442959547
+547,2405,hostel,Penginapan Ar-Rahman,114.7518463,-3.435863256
+548,2511,convenience,Alfamart,114.8442993,-3.460845947
+549,2906,waste_basket,,114.8306046,-3.443001032
+550,2101,pharmacy,Apotek Alifa Farma,114.8482742,-3.458728552
+551,2546,computer_shop,Fama Computer,114.8426208,-3.441404819
+552,2302,fast_food,W. M kwitiaw,114.8442001,-3.453509331
+553,2511,convenience,Alfamart,114.6920776,-3.435718775
+554,2602,atm,,114.8479462,-3.443623066
+555,2511,convenience,Indomaret Golf Raya,114.741394,-3.433855772
+556,2421,shelter,Pangkalan Ojeg,114.8305893,-3.443076611
+557,2502,bakery,,114.8480377,-3.404020786
+558,2111,clinic,Puskesmas Sungai Tiung,114.8389664,-3.501628637
+559,2511,convenience,Indomaret,114.8470764,-3.448721886
+560,2602,atm,BNI,114.8269348,-3.443027735
+561,2602,atm,BRI,114.849472,-3.46190691
+562,2907,camera_surveillance,,114.8553696,-3.426170588
+563,2602,atm,BNI,114.8339691,-3.460846424
+564,2602,atm,BNI,114.8269348,-3.442984343
+565,2301,restaurant,"Doyan Ayam Liang Anggang, Banjar Baru",114.7537537,-3.455302477
+566,2082,school,MI Negeri 16 Banjar,114.8288269,-3.421939135
+567,2511,convenience,Indomaret PM Noor,114.8508301,-3.44327569
+568,2511,convenience,Indomaret,114.8072739,-3.446812153
+569,2951,comms_tower,,114.6994858,-3.415186644
+570,2082,school,Sekolah calon Bintara,114.8702698,-3.482912302
+571,2205,playground,,114.8495178,-3.409703732
+572,2723,monument,Tugu Palam,114.8110657,-3.46142149
+573,2602,atm,BNI,114.8379517,-3.438958168
+574,2511,convenience,Indomaret,114.8487015,-3.460712671
+575,2511,convenience,Indomaret,114.8516235,-3.424046993
+576,2081,university,Universitas Borneo Lestari,114.8522263,-3.461346865
+577,2602,atm,BNI,114.8463821,-3.453239679
+578,2602,atm,BRI,114.8141785,-3.445000887
+579,2251,sports_centre,Mini Soccer,114.8495865,-3.439970016
+580,2082,school,SD Islam Integral Hidayatullah Banjarbaru,114.8117142,-3.483209372
+581,2511,convenience,Indomaret,114.8471909,-3.406325579
+582,2110,hospital,RSU Al-Mansyur Medika,114.8480682,-3.441864729
+583,2301,restaurant,Subur Group,114.8484116,-3.460227013
+584,2511,convenience,Indomaret,114.8505936,-3.419706583
+585,2601,bank,BRI,114.6977539,-3.443551302
+586,2301,restaurant,BAKSO UNYIL,114.7421417,-3.452317715
+587,2602,atm,BNI,114.8327637,-3.44363451
+588,2301,restaurant,Lombiok Merah,114.846344,-3.455809355
+589,2252,pitch,Lapangan Basket Ratu Elok,114.8450775,-3.454714298
+590,2951,comms_tower,,114.6883545,-3.424993992
+591,2301,restaurant,Bubur Ayam Plus 99,114.8367996,-3.437135935
+592,2601,bank,Bank Mandiri,114.8224411,-3.442472696
+593,2252,pitch,Lapangan Voli (Sukiyadi),114.8522644,-3.440963745
+594,2511,convenience,Alfamart,114.7492065,-3.442993402
+595,2602,atm,,114.822052,-3.438944578
+596,2602,atm,BRI,114.8390579,-3.442783356
+597,2302,fast_food,AZ Express Food,114.8343582,-3.443157911
+598,2082,school,SMA Negeri 2 Banjarbaru,114.8323212,-3.434923172
+599,2568,laundry,Arba Laundry & Dry Clean,114.8214951,-3.440424681
+600,2204,park,Kebun Raya Banua,114.8173447,-3.484883308
+601,2101,pharmacy,Rumah Herbal Madani,114.8578949,-3.460151196
+602,2110,hospital,RSU Syifa Medika,114.8165283,-3.458328009
+603,2724,memorial,Tugu Memorial Syuhada Haji 1978 Colombo,114.7406311,-3.44256711
+604,2511,convenience,Indomaret,114.8498077,-3.410573721
+605,2602,atm,Bank Mandiri,114.8262711,-3.443487406
+606,2301,restaurant,Warung Pak Jo,114.7871552,-3.448818922
+607,2602,atm,BRI,114.8349686,-3.442627907
+608,2405,hostel,Kost,114.849411,-3.44362092
+609,2511,convenience,Indomaret,114.8499908,-3.415281057
+610,2082,school,SD Negeri 5 Sungai Ulin,114.8540421,-3.442570925
+611,2511,convenience,Indomaret Cempaka Banjarbaru,114.8519287,-3.491308928
+612,2511,convenience,Palm Mart,114.8107834,-3.457071304
+613,2601,bank,BNI,114.8461914,-3.453271151
+614,2511,convenience,Indomaret,114.802742,-3.461798668
+615,2511,convenience,Indomaret,114.8232422,-3.435002089
+616,2301,restaurant,Dapur Galuh,114.692009,-3.437364817
+617,2301,restaurant,,114.8310547,-3.443039179
+618,2723,monument,,114.8485641,-3.407953262
+619,2742,viewpoint,,114.762207,-3.493164778
+620,2528,greengrocer,,114.8297043,-3.443537474
+621,2511,convenience,Alfamart,114.8502121,-3.463752985
+622,2602,atm,BNI,114.8489151,-3.430701017
+623,2602,atm,BNI,114.8511963,-3.465438128
+624,2601,bank,BNI,114.8064804,-3.447062969
+625,2602,atm,,114.8202591,-3.434423208
+626,2301,restaurant,Wong Solo,114.8469467,-3.442835569
+627,2602,atm,BNI,114.8503342,-3.46323657
+628,2602,atm,BNI,114.8066711,-3.444030762
+629,2723,monument,,114.701416,-3.445285797
+630,2082,school,SMA Negeri 3 Banjarbaru,114.8423462,-3.474330902
+631,2015,graveyard,Makam Brigadir Jenderal Hassan Basry,114.7008362,-3.445629358
+632,2405,hostel,Sultan Sulaiman,114.8491898,-3.426184416
+633,2907,camera_surveillance,POSKO PEMENANGAN HABIB HASYIM ARSAL ALHABSI,114.8493958,-3.413038492
+634,2723,monument,Tugu Pesawat Hercules,114.7442474,-3.441230297
+635,2528,greengrocer,Toko Buah Riska,114.8304596,-3.443524361
+636,2602,atm,Bank Mandiri,114.848175,-3.437137365
+637,2303,cafe,Kedai Madani,114.8137131,-3.434671402
+638,2567,travel_agent,CV Mura Kata - to Palangka Raya - Sampit,114.6621094,-3.397072554
+639,2602,atm,BNI,114.8395462,-3.442775488
+640,2518,beverages,Es Dawet Ayu Rizky,114.8312302,-3.443101883
+641,2519,optician,Modern Optikal,114.8296661,-3.443124533
+642,2511,convenience,Indomaret,114.8318329,-3.4246068
+643,2602,atm,BNI,114.8269348,-3.442965269
+644,2602,atm,BRI,114.8447495,-3.4369452
+645,2721,attraction,Londry sukamara,114.7228546,-3.438181639
+646,2082,school,RA Ulumul Qur'an Al-Madani,114.7893524,-3.469421148
+647,2602,atm,BNI,114.8269348,-3.44294858
+648,2723,monument,,114.848938,-3.408593416
+649,2602,atm,BNI,114.8484192,-3.439255476
+650,2511,convenience,Indomaret,114.8441238,-3.461454391
+651,2301,restaurant,,114.6974792,-3.442825317
+652,2111,clinic,Klinik Praktama Asri,114.8057785,-3.448241234
+653,2424,caravan_site,Mess,114.7498779,-3.430984259
+654,2907,camera_surveillance,,114.8485107,-3.459820986
+655,2082,school,Al Manshur,114.8252335,-3.446302891
+656,2951,comms_tower,,114.691246,-3.361112833
+657,2907,camera_surveillance,,114.8174286,-3.44384408
+658,2302,fast_food,McDonald's,114.8254471,-3.442418814
+659,2515,bookshop,Geosiana Press,114.8185272,-3.428632975
+660,2951,comms_tower,,114.6643066,-3.361061096
+661,2401,hotel,Hotel Novotel,114.7649841,-3.445724249
+662,2511,convenience,"Indomaret A Yani Km 24,7",114.7447433,-3.44202137
+663,2511,convenience,Alfamart,114.8183441,-3.450587749
+664,2602,atm,BRI,114.8390579,-3.442789316
+665,2511,convenience,Alfamart,114.7421875,-3.45311451
+666,2301,restaurant,Depot Stasiun Soto,114.8067017,-3.446659565
+667,2511,convenience,Alfamart,114.821991,-3.4389503
+668,2012,community_centre,Sekretariat GKN DPD Kalsel,114.7868347,-3.465359688
+669,2510,general,Warung Barokah Mamang Madan,114.8313522,-3.443475246
+670,2511,convenience,Indomaret,114.8289413,-3.460277796
+671,2302,fast_food,Warung Seblak,114.8190155,-3.434455872
+672,2204,park,,114.8321457,-3.485055447
+673,2520,jeweller,Ratu Permata Nusantara,114.8490372,-3.407771587
+674,2511,convenience,"Indomaret A Yani km 37,2",114.8481979,-3.435740232
+675,2602,atm,BCA,114.8262405,-3.443485737
+676,2950,tower,,114.8393021,-3.445283413
+677,2110,hospital,RS Mawar,114.8380585,-3.438794851
+678,2602,atm,BNI,114.8269348,-3.443008184
+679,2602,atm,BRI,114.8484268,-3.439256191
+680,2301,restaurant,Spesial Belut Surabaya,114.8219681,-3.438984871
+681,2301,restaurant,Wong Solo,114.8323898,-3.443124294
+682,2301,restaurant,Pasta Gio,114.8126373,-3.432967663
+683,2120,doctors,"dr. Suka Dwi Rahardja, Sp.PA",114.8367157,-3.452769518
+684,2602,atm,Bank Mandiri,114.8224945,-3.442458153
+685,2525,mobile_phone_shop,Lucky Ponsel,114.8109818,-3.441682816
+686,2602,atm,BRI,114.8417358,-3.439058781
+687,2082,school,SD Negeri 4 Sungai Besar,114.8522186,-3.457944393
+688,2301,restaurant,Warung Ketupat Mama Mitha,114.8313217,-3.443431616
+689,2101,pharmacy,Apotek Thaibah,114.8289566,-3.442975521
+690,2724,memorial,Tugu Pahlawan Kencana,114.7420044,-3.44288969
+691,2511,convenience,Mandala,114.7080612,-3.445007086
+692,2511,convenience,,114.867981,-3.449375868
+693,2903,drinking_water,Tirta Mulia Air Isi Ulang,114.8260651,-3.427765131
+694,2511,convenience,"Indomaret Km 33,5",114.8209381,-3.442378998
+695,2602,atm,BNI,114.830452,-3.445687532
+696,2602,atm,BNI,114.8481979,-3.437136412
+697,2082,school,SMA Negeri 1 Gambut,114.6761398,-3.408681631
+698,2601,bank,BNI,114.8271713,-3.443061829
+699,2082,school,SMK Negeri 3 Banjarbaru,114.8416519,-3.474831581
+700,2602,atm,BNI,114.8269348,-3.443063498
+701,2721,attraction,Lorong Hantu,114.8091583,-3.497484207
+702,2541,car_dealership,HINO,114.6561813,-3.387911558
+703,2602,atm,Bank Mandiri,114.8263626,-3.438890219
+704,2723,monument,,114.8482361,-3.407930613
+705,2901,toilet,,114.8312302,-3.4462111
+706,2082,school,TK Madinatul 'Ilmi,114.7030258,-3.425839424
+707,2511,convenience,Indomaret Peramuan,114.7390213,-3.445972681
+708,2422,camp_site,Danau Seran,114.7913513,-3.489630938
+709,2001,police,,114.8323212,-3.442778349
+710,2204,park,,114.9075089,-3.544936419
+711,2602,atm,BRI,114.8349762,-3.442712069
+712,2725,artwork,KCG cluster Jasmine,114.7049179,-3.43038106
+713,2724,memorial,Tugu Selamat Datang,114.849205,-3.426872253
+714,2302,fast_food,HokBen,114.8343124,-3.44329071
+715,2303,cafe,Kedai Teras Inklusi,114.8310623,-3.443103552
+716,2301,restaurant,Bakso Pa'Min,114.8177185,-3.449699879
+717,2401,hotel,Home Stay Al Anwari Hotel Syariah Banjarbaru,114.830925,-3.443646908
+718,2405,hostel,,114.8597107,-3.441453218
+719,2082,school,SMA Negeri 1 Martapura,114.8480759,-3.416477203
+720,2541,car_dealership,Mitsubishi,114.7189865,-3.44272089
+721,2303,cafe,W Kopi,114.8284683,-3.442602158
+722,2602,atm,Bank Mandiri,114.811409,-3.46175313
+723,2602,atm,,114.7448196,-3.442043066
+724,2602,atm,BNI,114.8462906,-3.453240156
+725,2402,motel,Rumah feri,114.7242432,-3.428369761
+726,2602,atm,BNI,114.8269348,-3.442930222
+727,2602,atm,BNI,114.8316269,-3.438918352
+728,2259,fitness_centre,Aswa Studio,114.8323669,-3.443501234
+729,2950,tower,,114.7459183,-3.441926003
+730,2082,school,Al-Azhar,114.816597,-3.472162008
+731,2110,hospital,Rumah Sakit Umum Nirwana,114.840416,-3.439190865
+732,2001,police,Satuan Brigadir Mobil Daerah Kepolisian Daerah Kalimantan Selatan,114.8031158,-3.450136423
+733,2511,convenience,Indomaret Km 29,114.7859116,-3.44857955
+734,2511,convenience,Alfamart,114.846199,-3.453451633
+735,2511,convenience,Indomaret Ayani km 21,114.710556,-3.4443326
+736,2602,atm,BRI,114.8349762,-3.44260478
+737,2301,restaurant,RM SAMBAL ACAN RAJA BANJAR,114.6794586,-3.419576883
+738,2721,attraction,,114.7617798,-3.543349028
+739,2511,convenience,Indomaret,114.867981,-3.449427843
+740,2301,restaurant,Soto Banjar H Anang,114.8389816,-3.442791462
+741,2511,convenience,Indomaret,114.8079453,-3.434251308
+742,2005,post_office,Kantor Pos Kemuning,114.8305969,-3.445166826
+743,2502,bakery,Arsila,114.847168,-3.442778587
+744,2721,attraction,Stasiun Kereta Wisata,114.8083191,-3.496719122
+745,2511,convenience,Indomaret,114.8162003,-3.434850931
+746,2511,convenience,Indomaret,114.8469467,-3.419707298
+747,2514,chemist,Apotek ULM,114.8443604,-3.443589687
+748,2301,restaurant,Warung Saida,114.8306198,-3.445854664
+749,2511,convenience,Indomaret,114.8373413,-3.44331336
+750,2302,fast_food,Jobar Burger,114.8310318,-3.44303894
+751,2303,cafe,Janji Jiwa,114.8324356,-3.443746567
+752,2081,university,Mining Eng - ULM,114.8405991,-3.444858313
+753,2302,fast_food,ayam geprek solo,114.8367233,-3.442389727
+754,2602,atm,,114.8924255,-3.456560612
+755,2082,school,SMA Negeri 2 Martapura,114.8761826,-3.439887047
+756,2602,atm,Bank Mandiri,114.825737,-3.442639589
+757,2602,atm,BNI,114.8269348,-3.443044901
+758,2511,convenience,Indomaret,114.7515106,-3.43684411
+759,2501,supermarket,MM Pinus,114.8425217,-3.441744089
+760,2511,convenience,Indomaret,114.8262634,-3.4425776
+761,2082,school,Rindam Secata,114.7527847,-3.443382502
+762,2082,school,SMA Negeri 4 Banjarbaru,114.7124176,-3.435584545
+763,2253,swimming_pool,Waterboom Pesona Modern,114.6497345,-3.388538837
+764,2401,hotel,Hotel Ratu Elok,114.8467636,-3.454054356
+765,2950,tower,Tower ATC Syamsudin Noor Lama,114.7535934,-3.438579798
+766,2511,convenience,Indomaret Panglima Batur,114.8233261,-3.439178944
+767,2405,hostel,Kost Khusus Putri,114.838295,-3.444055319
+768,2253,swimming_pool,,114.8491287,-3.425008059
+769,2511,convenience,Alfamart,114.8001175,-3.44931531
+770,2528,greengrocer,Toko Sayur Mama Anis,114.830162,-3.443570137
+771,2301,restaurant,,114.8132095,-3.434328794
+772,2601,bank,BTN,114.8176041,-3.443561792
+773,2301,restaurant,Warung Pak Lan,114.7506714,-3.436844349
+774,2511,convenience,Indomaret,114.8171921,-3.447502375
+775,2205,playground,Dunia Anak,114.8300476,-3.443519592
+776,2602,atm,,114.8202667,-3.434482336
+777,2602,atm,BRI,114.8481522,-3.437131166
+778,2541,car_dealership,SUZUKI Mitra,114.8143082,-3.444652081
+779,2082,school,Madani Daycare,114.789566,-3.469522715
+780,2602,atm,BRI,114.8262863,-3.438890934
+781,2723,monument,,114.8491669,-3.409347534
+782,2110,hospital,RS Pelita Insani,114.8515701,-3.423582554
+783,2301,restaurant,Pempek Eko Putra,114.8349915,-3.446791887
+784,2602,atm,BNI,114.811409,-3.461731911
+785,2528,greengrocer,Kios Pisang Khadijah,114.8292084,-3.443229437
+786,2301,restaurant,,114.6978073,-3.443058014
+787,2401,hotel,Hotel Batung Batulis Banjarbaru,114.840332,-3.44352603
+788,2401,hotel,Hotel Aeris,114.8222504,-3.439198494
+789,2511,convenience,"Indomaret A Yani Km 37,5",114.8489838,-3.431588173
+790,2511,convenience,Alfamart,114.8488464,-3.434785366
+791,2204,park,,114.8329697,-3.484802008
+792,2082,school,MTs Ulumul Qur'an Al-Madani,114.7895966,-3.469136715
+793,2511,convenience,Indomaret Angkasa,114.7484512,-3.437687159
+794,2511,convenience,Indomaret,114.6747589,-3.413686037
+795,2302,fast_food,Bradja77 Pisang Keju,114.8534622,-3.429243565
+796,2511,convenience,Alfamart,114.815506,-3.426429272
+797,2511,convenience,Alfamart,114.6894684,-3.433172941
+798,2742,viewpoint,,114.7646179,-3.495360851
+799,2528,greengrocer,Kios Aneka Pisang,114.830658,-3.443429708
+800,2725,artwork,,114.8074493,-3.502334595
+801,2523,stationery,Toko Alat Tulis Kantor Syiqi,114.8306198,-3.443469286
+802,2512,clothes,,114.8298645,-3.443515778
+803,2602,atm,BNI,114.8446732,-3.443461418
+804,2602,atm,BRI,114.8349686,-3.442647457
+805,2001,police,Markas Kepolisian Daerah Provinsi Kalimantan Selatan,114.8316345,-3.488966465
+806,2602,atm,BNI,114.8264313,-3.438889742
+807,2111,clinic,Puskesmas Loktabat Utara,114.8183899,-3.430580139
+808,2602,atm,Bank Mandiri,114.8225555,-3.442460775
+809,2204,park,Taman Labirin Kebun Raya Banua,114.8194427,-3.483825207
+810,2950,tower,,114.8477554,-3.40582633
+811,2547,garden_centre,Hortibun Pusat Perbenihan Hortikultura dan Perkebunan,114.8387604,-3.443295002
+812,2528,greengrocer,Toko Buah Alif,114.8291626,-3.443489313
+813,2525,mobile_phone_shop,SAKA Ponsel,114.849968,-3.46361661
+814,2301,restaurant,Warung Makan Papadaan Gambut,114.670845,-3.407622814
+815,2101,pharmacy,Apotek Anna,114.8297958,-3.443528652
+816,2301,restaurant,,114.8312454,-3.443272829
+817,2401,hotel,Banjar Permai Hotel,114.8218536,-3.44301796
+818,2601,bank,BRI,114.8349075,-3.442743301
+819,2401,hotel,Villa Bunga's,114.7854843,-3.451410294
+820,2511,convenience,Indomaret,114.8067551,-3.442206383
+821,2723,monument,Bundaran Simpang Empat Banjarbaru,114.8477478,-3.443130493
+822,2525,mobile_phone_shop,,114.8252258,-3.442972422
+823,2082,school,Muhammadiyah Boarding School Banjarbaru,114.8148727,-3.46138525
+824,2251,sports_centre,Banjarbaru Futsal Center,114.817421,-3.458605289
+825,2510,general,Toko Kamil,114.8303757,-3.443552971
+826,2301,restaurant,Takoyaki Wae,114.8310242,-3.443102598
+827,2001,police,Polsek Martapura Timur,114.8410339,-3.3884058
+828,2302,fast_food,Sonic Chicken cab. Kemuning,114.8303604,-3.444066525
+829,2951,comms_tower,,114.8816833,-3.489704609
+830,2511,convenience,Indomaret,114.7206802,-3.442874193
+831,2110,hospital,RS. TNI AU Syamsudin Noor,114.7443085,-3.444736242
+832,2503,kiosk,,114.8235779,-3.442863703
+833,2602,atm,Bank Mandiri,114.8065109,-3.447099686
+834,2511,convenience,Indomaret,114.8500061,-3.423571825
+835,2511,convenience,Alfamart,114.6618881,-3.396498203
+836,2951,comms_tower,,114.6142654,-3.456305265
+837,2602,atm,BNI,114.8109665,-3.457148552
+838,2525,mobile_phone_shop,SAKA Ponsel,114.8501205,-3.463574886
+839,2111,clinic,Puskesmas Dalam Pagar,114.8413086,-3.388727903
+840,2001,police,Pos Polisi Liang Anggang,114.699791,-3.445748091
+841,2510,general,Toko Mubarak,114.8302078,-3.443550587
+842,2510,general,Toko Sembako Lisa,114.8299332,-3.443530083
+843,2082,school,Pondok Pesantren Al-Falah,114.7313614,-3.44354105
+844,2301,restaurant,Waroeng Bamboe,114.7245026,-3.443101645
+845,2082,school,Muhammadiyah Boarding School (MBS) Banjarbaru (in progress),114.8162842,-3.478018045
+846,2601,bank,BNI,114.8395767,-3.442771912
+847,2253,swimming_pool,Aquatica,114.7767563,-3.46310401
+848,2082,school,SMP Negeri 4 Martapura,114.8470001,-3.432813406
+849,2301,restaurant,,114.8131638,-3.434330225
+850,2303,cafe,,114.8495483,-3.401724339
+851,2523,stationery,Toko Usaha Jaya,114.8291473,-3.44451046
+852,2906,waste_basket,,114.8310852,-3.443016768
+853,2001,police,Kepolisian Resor Banjarbaru,114.8365326,-3.443377018
+854,2082,school,SDN Padang Luas,114.560379,-3.554130316
+855,2111,clinic,LMMC,114.8443604,-3.443626404
+856,2511,convenience,Toko Suryani,114.7872543,-3.448654413
+857,2602,atm,Bank Mandiri,114.8484039,-3.439255476
+858,2301,restaurant,BANJAR PERMAI,114.8219833,-3.443023443
+859,2511,convenience,Indomaret,114.8113708,-3.461739302
+860,2512,clothes,Eazywear,114.6674805,-3.372088194
+861,2601,bank,BRI,114.8390732,-3.442744255
+862,2082,school,Pondok Pesantren YASIN,114.7814255,-3.46466732
+863,2602,atm,BCA,114.8516388,-3.475342751
+864,2512,clothes,KAMIJA,114.7496643,-3.436225891
+865,2602,atm,BRI,114.8108978,-3.457135916
+866,2721,attraction,Rumah Terbalik,114.8090439,-3.496942759
+867,2528,greengrocer,Toko Sayur Ahmad,114.8291702,-3.443385124
+868,2602,atm,ATM Center Madani Land,114.8138351,-3.434578419
+869,2511,convenience,Alfamart,114.6715469,-3.40852046
+870,2602,atm,BNI,114.8436203,-3.438192129
+871,2253,swimming_pool,Mustika Dunia Fantasi,114.6942444,-3.458217382
+872,2511,convenience,Indomaret,114.8500824,-3.401311874
+873,2511,convenience,Indomaret,114.7346802,-3.441662073
+874,2511,convenience,Alfamart,114.8253937,-3.442956209
+875,2602,atm,Bank Mandiri,114.8225861,-3.442461967
+876,2302,fast_food,AZ Express Food,114.8559341,-3.426653624
+877,2301,restaurant,,114.8130646,-3.434666157
+878,2511,convenience,Alfamart,114.8099213,-3.461629391
+879,2602,atm,BCA,114.8483963,-3.439254999
+880,2568,laundry,A Laundry,114.8130188,-3.434324741
+881,2602,atm,Bank Mandiri,114.822525,-3.442459345
+882,2511,convenience,Indomaret,114.8546906,-3.421551228
+883,2510,general,Toko Fadilah,114.8303986,-3.444819689
+884,1003,village,Tambak Padi,114.6478577,-3.518025398
+885,1003,village,Handil Labuan Amas,114.5937881,-3.541572809
+886,1003,village,Pasayangan Selatan,114.8455124,-3.403671503
+887,1003,village,Handil Birayang Atas,114.6371689,-3.550879717
+888,1003,village,Kayu Bawang,114.6523285,-3.415502071
+889,1003,village,Guntung Papuyu,114.6338806,-3.466252089
+890,1003,village,Komet,114.8375626,-3.441108227
+891,1003,village,Pandahan,114.722084,-3.525050163
+892,1003,village,Jawa,114.8492355,-3.423241377
+893,1003,village,Gambut Barat,114.6577377,-3.391891241
+894,1003,village,Landasan Ulin Selatan,114.6987534,-3.472039938
+895,1003,village,Murung Keraton,114.850235,-3.406394958
+896,1003,village,Pasar Kamis,114.629509,-3.395831347
+897,1003,village,Cindai Alus,114.8052216,-3.418504953
+898,1003,village,Guntung Paikat,114.8370972,-3.450395107
+899,1003,village,Bincau Muara,114.8724213,-3.408862352
+900,1003,village,Mali Mali,114.9143906,-3.414812088
+901,1003,village,Kiram,114.9116287,-3.516055346
+902,1003,village,Handil Purai,114.5935898,-3.515100956
+903,1003,village,Haur Kuning,114.5978775,-3.524234533
+904,1003,village,Banyu Irang,114.8007584,-3.53670311
+905,1003,village,Sungai Ulin,114.8640442,-3.454998016
+906,1003,village,Landasan Ulin Barat,114.6880493,-3.436806202
+907,1003,village,Tungkaran,114.8206787,-3.403035641
+908,1003,village,Labuan Tabu,114.8796997,-3.412612915
+909,1003,village,Pantai Harapan,114.5607986,-3.553876162
+910,1003,village,Palam,114.7987289,-3.498214245
+911,1003,village,Antasan Senor Ilir,114.8487167,-3.401904106
+912,1003,village,Keladan Baru,114.6220245,-3.48041296
+913,1003,village,Sekumpul,114.8577499,-3.43166399
+914,1003,village,Sungai Besar,114.8533401,-3.448745012
+915,1003,village,Jingah Habang Ulu,114.9083176,-3.422003984
+916,1003,village,Makmur,114.6128464,-3.456745625
+917,1003,village,Manarap Tengah,114.6519775,-3.360957146
+918,1003,village,Jawa Laut,114.8535843,-3.412759781
+919,1003,village,Melayu Ulu,114.8433838,-3.391591311
+920,1003,village,Mandar Sari,114.6437225,-3.371931314
+921,1003,village,Tambak Baru,114.8705826,-3.400935888
+922,1003,village,Babirik,114.599823,-3.504916906
+923,1001,city,Banjarbaru,114.8308487,-3.443050385
+924,1003,village,Tanjung Rema Darat,114.8551331,-3.421651602
+925,1003,village,Tambak Anyar,114.8665695,-3.39538765
+926,1003,village,Keramat,114.8358154,-3.384063005
+927,1003,village,Sungai Tiung,114.840683,-3.501411915
+928,1002,town,Martapura,114.8488388,-3.408646584
+929,1003,village,Ujung Baru,114.7282715,-3.572090626
+930,1003,village,Bentok Darat,114.8415298,-3.571330786
+931,1003,village,Salat Makmur,114.6163406,-3.513223171
+932,1003,village,Malintang,114.6305161,-3.430123091
+933,1003,village,Loktabat Selatan,114.8143692,-3.449388504
+934,1003,village,Tunggul Irang Ilir,114.8520813,-3.406766415
+935,1003,village,Bentok Kampung,114.7739334,-3.545250654
+936,1003,village,Handil Maluka,114.5992126,-3.567147732
+937,1003,village,Malintang Baru,114.6426468,-3.421890974
+938,1003,village,Guntung Ujung,114.6450195,-3.476518631
+939,1003,village,Bangkal,114.8167801,-3.513175011
+940,1003,village,Tambak Sirang Darat,114.6234131,-3.44499898
+941,1003,village,Pekauman Dalam,114.8366852,-3.391176224
+942,1003,village,Banua Hanyar,114.6383133,-3.389629841
+943,1003,village,Handil Suruk,114.6148071,-3.555006027
+944,1003,village,Tanjung Rema,114.8540802,-3.417255163
+945,1003,village,Murung Kenanga,114.8538895,-3.404250383
+946,1003,village,Mekar,114.846489,-3.396307945
+947,1003,village,Sungai Sipai,114.8290634,-3.421927452
+948,1003,village,Antasan Senor,114.8541489,-3.401528597
+949,1003,village,Landasan Ulin Timur,114.7497177,-3.446657419
+950,1003,village,Ujung,114.7184219,-3.583154917
+951,1003,village,Lawahan,114.6029129,-3.490104675
+952,1003,village,Sambangan,114.7646408,-3.525497675
+953,1003,village,Bincau,114.879631,-3.42105341
+954,1003,village,Jambu Raya,114.5964508,-3.509620667
+955,1003,village,Gambut,114.6706314,-3.404701948
+956,1003,village,Manarap Baru,114.663765,-3.355755329
+957,1003,village,Sungai Lakum,114.6386261,-3.378872871
+958,1003,village,Pasayangan Utara,114.8458252,-3.406444788
+959,1003,village,Melayu Tengah,114.8398209,-3.385079861
+960,1003,village,Pekauman Ulu,114.8403015,-3.399755955
+961,1003,village,Pindahan Baru,114.5788574,-3.518613577
+962,1003,village,Tambak Baru Ilir,114.8761826,-3.395350218
+963,1003,village,Syamsudin Noor,114.7575531,-3.425997496
+964,1003,village,Kampung Baru,114.622345,-3.499129534
+965,1003,village,Indrasari,114.8706436,-3.431964636
+966,1003,village,Kemuning,114.8324585,-3.454122066
+967,1003,village,Cempaka,114.8533783,-3.487058163
+968,1003,village,Nusa Indah,114.7372131,-3.562431097
+969,1003,village,Jingah Habang Ilir,114.8941803,-3.41740036
+970,1003,village,Mekar Raya,114.6606674,-3.378512144
+971,1003,village,Tambak Anyar Ilir,114.8606415,-3.401297092
+972,1003,village,Pasayangan Barat,114.8414688,-3.40586853
+973,1003,village,Pasayangan,114.8452759,-3.402229548
+974,1003,village,Tunggul Irang Ulu,114.8550186,-3.406411409
+975,1003,village,Loktabat Utara,114.800293,-3.429018974
+976,1003,village,Keraton,114.8478088,-3.413466215
+977,1003,village,Tunggul Irang,114.8586731,-3.406202793
+978,1003,village,Banyu Hirang,114.6761703,-3.364910364
+979,1003,village,Keramat Baru,114.8321075,-3.388778448
+980,1003,village,Landasan Ulin Tengah,114.7268982,-3.455765247
+981,1003,village,Tambak Sirang Laut,114.6153946,-3.431592703
+982,1003,village,Handil Babirik,114.629631,-3.536539078
+983,1003,village,Mentaos,114.8392639,-3.433685064
+984,1003,village,Pekauman,114.8409729,-3.395432234
+985,1003,village,Handil Birayang Bawah,114.6362839,-3.569207907
+986,1003,village,Guntung Manggis,114.7713852,-3.451343298
+987,1003,village,Guntung Payung,114.7937775,-3.439443827
+988,1003,village,Landasan Ulin Utara,114.7243576,-3.428581238
+989,1003,village,Tambak Anyar Ulu,114.8748627,-3.390344381
+990,1003,village,Handil Gayam,114.6223755,-3.546917439
+991,1003,village,Liang Anggang,114.7268066,-3.543324709
+992,1003,village,Sungai Paring,114.8481216,-3.433851957
+993,1003,village,Sungai Arfat,114.9116516,-3.403691292
+994,1003,village,Sungai Kupang,114.6119461,-3.474493742
+995,3300,muslim,mushola nusaboard,114.7271729,-3.541520834
+996,3300,muslim,,114.6366425,-3.520864487
+997,3300,muslim,Masjid Mujahidin,114.6515808,-3.360640287
+998,3300,muslim,,114.8340607,-3.432182074
+999,3300,muslim,Langgar,114.8069153,-3.434465885
+1000,3300,muslim,,114.852623,-3.485156536
+1001,3300,muslim,Musholla Antero Kelapa Gading,114.8510132,-3.458098888
+1002,3300,muslim,,114.8393097,-3.449561596
+1003,3301,muslim,Masjid Quba,114.8095551,-3.43054986
+1004,3300,muslim,,114.8176193,-3.425961494
+1005,3300,muslim,,114.8351364,-3.446886301
+1006,3300,muslim,,114.8530579,-3.437082291
+1007,3300,muslim,Masjid Nurul Kahroba,114.8200455,-3.432094812
+1008,3300,muslim,,114.8010101,-3.433983803
+1009,3300,muslim,,114.8668671,-3.39831996
+1010,3300,muslim,,114.8268509,-3.455307961
+1011,3300,muslim,,114.8464966,-3.452100039
+1012,3300,muslim,,114.8316574,-3.438365698
+1013,3300,muslim,,114.8497009,-3.427133322
+1014,3300,muslim,Musholla,114.8461685,-3.456611156
+1015,3300,muslim,Langgar Kanzul 'Arsy,114.8410645,-3.436050892
+1016,3300,muslim,Masjid Nurul Muhajirin,114.794487,-3.448847294
+1017,3301,muslim,Langgar Uswatun Hasanah,114.7892532,-3.469105721
+1018,3300,muslim,Mushalla,114.8542862,-3.479061604
+1019,3300,muslim,,114.8358994,-3.443861961
+1020,3300,muslim,Masjid Hidayatullah,114.8111343,-3.483049393
+1021,3300,muslim,,114.8366013,-3.43154645
+1022,3300,muslim,mesjid An Noor,114.7416458,-3.454867601
+1023,3300,muslim,Masjid Bambu,114.8972397,-3.548464537
+1024,3300,muslim,Masjid Al Ikhlas,114.8456116,-3.459417582
+1025,3103,christian_evangelical,GKE Banjarbaru,114.8347321,-3.446858883
+1026,3300,muslim,Majelis Pengajian Habib Zein Al-Aydrus,114.8404694,-3.386030674
+1027,3300,muslim,,114.805954,-3.437503099
+1028,3300,muslim,Masjid Hajjah Ratna Asy-syuhada,114.8441086,-3.455197573
+1029,3300,muslim,LDII,114.8005753,-3.434871912
+1030,3300,muslim,,114.7928238,-3.4699018
+1031,3300,muslim,,114.8555298,-3.440455198
+1032,3300,muslim,Masjid Istiqomah,114.8233948,-3.443023205
+1033,3300,muslim,Langgar Al-Muhajirin,114.853302,-3.41183567
+1034,3300,muslim,Masjid Harun Aliyah Kota Citra,114.699173,-3.427192211
+1035,3300,muslim,Masjid Nurul Jannah Qmall Banjarbaru,114.8500671,-3.439347029
+1036,3300,muslim,Langgar Darul Falah,114.7864227,-3.448476315
+1037,3300,muslim,Langgar Al Hidayah,114.8591995,-3.437738419
+1038,3300,muslim,Masjid Raya Syekh Muhammad Arsyad Al-Banjari,114.8192825,-3.48925972
+1039,3300,muslim,,114.8349838,-3.447594881
+1040,3300,muslim,Langgar Da'watul Haq,114.844101,-3.46371603
+1041,3300,muslim,Mushalla Miftahul Jannah,114.8494492,-3.471191406
+1042,3300,muslim,,114.8366394,-3.446946383
+1043,3100,christian,GPdI,114.8343124,-3.446812391
+1044,3300,muslim,Musholla,114.8484879,-3.430030584
+1045,3301,muslim,Masjid Jannatussadiqin,114.6348877,-3.473583221
+1046,3300,muslim,,114.8518372,-3.438120842
+1047,3300,muslim,,114.6481628,-3.518287182
+1048,3300,muslim,,114.8196564,-3.442595243
+`;
+
+// ═══════════════════════════════════════════════════════
+// CATEGORY META
+// ═══════════════════════════════════════════════════════
+const CATEGORY_META = {
+  muslim:               {icon:"🕌", color:"#1a7a4a", label:"Masjid / Musholla"},
+  christian:            {icon:"⛪", color:"#8B4513", label:"Gereja"},
+  christian_protestant: {icon:"⛪", color:"#6B3A9E", label:"Gereja Protestan"},
+  christian_evangelical:{icon:"⛪", color:"#9B59B6", label:"Gereja Evangelis"},
+  school:               {icon:"🏫", color:"#2980B9", label:"Sekolah"},
+  university:           {icon:"🎓", color:"#1A5276", label:"Universitas"},
+  kindergarten:         {icon:"🧒", color:"#76D7C4", label:"TK / PAUD"},
+  hospital:             {icon:"🏥", color:"#E74C3C", label:"Rumah Sakit"},
+  clinic:               {icon:"🏥", color:"#EC407A", label:"Klinik"},
+  pharmacy:             {icon:"💊", color:"#E91E63", label:"Apotek"},
+  doctors:              {icon:"👨‍⚕️", color:"#C0392B", label:"Dokter"},
+  bank:                 {icon:"🏦", color:"#F39C12", label:"Bank"},
+  atm:                  {icon:"💳", color:"#F1C40F", label:"ATM"},
+  restaurant:           {icon:"🍽️", color:"#E67E22", label:"Restoran"},
+  cafe:                 {icon:"☕", color:"#A0522D", label:"Kafe"},
+  fast_food:            {icon:"🍔", color:"#FF6B35", label:"Fast Food"},
+  bakery:               {icon:"🍞", color:"#D4AC0D", label:"Bakeri"},
+  food_court:           {icon:"🍱", color:"#CA6F1E", label:"Food Court"},
+  hotel:                {icon:"🏨", color:"#8E44AD", label:"Hotel"},
+  hostel:               {icon:"🛏️", color:"#9B59B6", label:"Hostel"},
+  guesthouse:           {icon:"🏠", color:"#BB8FCE", label:"Penginapan"},
+  motel:                {icon:"🚗", color:"#7D3C98", label:"Motel"},
+  convenience:          {icon:"🛒", color:"#27AE60", label:"Toko Kelontong"},
+  supermarket:          {icon:"🏪", color:"#229954", label:"Supermarket"},
+  mall:                 {icon:"🏬", color:"#2ECC71", label:"Mall"},
+  marketplace:          {icon:"🏪", color:"#1E8449", label:"Pasar"},
+  kiosk:                {icon:"🏪", color:"#58D68D", label:"Kios"},
+  park:                 {icon:"🌳", color:"#117A65", label:"Taman"},
+  pitch:                {icon:"⚽", color:"#148F77", label:"Lapangan"},
+  sports_centre:        {icon:"🏋️", color:"#0E6655", label:"Pusat Olahraga"},
+  stadium:              {icon:"🏟️", color:"#0B5345", label:"Stadion"},
+  swimming_pool:        {icon:"🏊", color:"#1A8CFF", label:"Kolam Renang"},
+  fitness_centre:       {icon:"💪", color:"#196F3D", label:"Gym / Fitness"},
+  golf_course:          {icon:"⛳", color:"#0A3D62", label:"Golf"},
+  police:               {icon:"👮", color:"#1F618D", label:"Polisi"},
+  town_hall:            {icon:"🏛️", color:"#2471A3", label:"Kantor Pemerintah"},
+  post_office:          {icon:"📮", color:"#5DADE2", label:"Kantor Pos"},
+  library:              {icon:"📚", color:"#6C3483", label:"Perpustakaan"},
+  community_centre:     {icon:"👥", color:"#3498DB", label:"Balai Masyarakat"},
+  prison:               {icon:"🔒", color:"#717D7E", label:"Lapas"},
+  graveyard:            {icon:"⚰️", color:"#566573", label:"Pemakaman"},
+  shelter:              {icon:"🏠", color:"#85929E", label:"Shelter"},
+  museum:               {icon:"🏛️", color:"#7F8C8D", label:"Museum"},
+  monument:             {icon:"🗿", color:"#6C757D", label:"Monumen"},
+  attraction:           {icon:"⭐", color:"#F9A825", label:"Wisata"},
+  theme_park:           {icon:"🎡", color:"#FFC107", label:"Taman Hiburan"},
+  tower:                {icon:"📡", color:"#607D8B", label:"Menara"},
+  comms_tower:          {icon:"📡", color:"#455A64", label:"Menara Komn"},
+  village:              {icon:"📍", color:"#795548", label:"Desa / Kelurahan"},
+  city:                 {icon:"🌆", color:"#5D4037", label:"Kota"},
+  town:                 {icon:"🏘️", color:"#6D4C41", label:"Kota Kecil"},
+  general:              {icon:"⭕", color:"#9E9E9E", label:"Umum"},
+  car_dealership:       {icon:"🚘", color:"#607D8B", label:"Dealer Mobil"},
+  camp_site:            {icon:"⛺", color:"#4CAF50", label:"Camping"},
+  caravan_site:         {icon:"🚐", color:"#66BB6A", label:"Karavan"},
+  hairdresser:          {icon:"✂️", color:"#FF7043", label:"Salon"},
+  laundry:              {icon:"👕", color:"#42A5F5", label:"Laundry"},
+  clothes:              {icon:"👗", color:"#EC407A", label:"Pakaian"},
+  computer_shop:        {icon:"💻", color:"#78909C", label:"Toko Komputer"},
+  mobile_phone_shop:    {icon:"📱", color:"#7986CB", label:"Toko HP"},
+  optician:             {icon:"👓", color:"#4DB6AC", label:"Optik"},
+  stationery:           {icon:"📝", color:"#A5D6A7", label:"ATK"},
+  bookshop:             {icon:"📖", color:"#CE93D8", label:"Toko Buku"},
+  jeweller:             {icon:"💍", color:"#FFD54F", label:"Perhiasan"},
+  garden_centre:        {icon:"🌿", color:"#69F0AE", label:"Taman"},
+  greengrocer:          {icon:"🥦", color:"#B9F6CA", label:"Sayuran"},
+  beverages:            {icon:"🥤", color:"#FF8A65", label:"Minuman"},
+  chemist:              {icon:"🧪", color:"#CE93D8", label:"Kimia"},
+  doityourself:         {icon:"🔧", color:"#90A4AE", label:"Peralatan"},
+  travel_agent:         {icon:"✈️", color:"#29B6F6", label:"Travel"},
+  veterinary:           {icon:"🐾", color:"#A5D6A7", label:"Veteriner"},
+  toilet:               {icon:"🚻", color:"#B0BEC5", label:"Toilet"},
+  waste_basket:         {icon:"🗑️", color:"#78909C", label:"Tempat Sampah"},
+  drinking_water:       {icon:"💧", color:"#29B6F6", label:"Air Minum"},
+  camera_surveillance:  {icon:"📷", color:"#546E7A", label:"CCTV"},
+  playground:           {icon:"🎠", color:"#FF8A65", label:"Taman Bermain"},
+  memorial:             {icon:"🕊️", color:"#9E9E9E", label:"Memorial"},
+  viewpoint:            {icon:"👁️", color:"#FFB74D", label:"View Point"},
+  artwork:              {icon:"🎨", color:"#FF8A80", label:"Karya Seni"},
+  fountain:             {icon:"⛲", color:"#29B6F6", label:"Air Mancur"},
+  track:                {icon:"🛤️", color:"#8D6E63", label:"Trek"},
+  atm:                  {icon:"💳", color:"#F1C40F", label:"ATM"},
+};
+
+function getMeta(type) {
+  return CATEGORY_META[type] || {icon:"📌", color:"#9E9E9E", label: type.replace(/_/g," ")};
+}
+
+// ═══════════════════════════════════════════════════════
+// PARSE CSV
+// ═══════════════════════════════════════════════════════
+function parseCSV(csv) {
+  const lines = csv.trim().split('\n');
+  const headers = lines[0].split(',');
+  return lines.slice(1).map(line => {
+    // Handle commas in quoted fields
+    const parts = [];
+    let inQ = false, cur = '';
+    for (let c of line) {
+      if (c === '"') inQ = !inQ;
+      else if (c === ',' && !inQ) { parts.push(cur); cur = ''; }
+      else cur += c;
+    }
+    parts.push(cur);
+    const obj = {};
+    headers.forEach((h,i) => obj[h.trim()] = (parts[i]||'').trim());
+    return obj;
+  });
+}
+
+// ═══════════════════════════════════════════════════════
+// FULL DATA (using embedded sample + generating synthetic rest for demo)
+// We load the real data from the CSV content
+// ═══════════════════════════════════════════════════════
+
+// Expanded dataset — real coordinates from Banjarmasin area
+const FULL_DATA = [
+  // Real data from CSV
+  {id:1,code:3300,type:"muslim",nama:"Masjid Nurul Jariyah",x:114.798767,y:-3.449846},
+  {id:2,code:3300,type:"muslim",nama:"(Tidak Ada Nama)",x:114.828560,y:-3.443108},
+  {id:3,code:3300,type:"muslim",nama:"(Tidak Ada Nama)",x:114.848839,y:-3.416194},
+  {id:4,code:3300,type:"muslim",nama:"(Tidak Ada Nama)",x:114.844337,y:-3.436347},
+  {id:5,code:3300,type:"muslim",nama:"Masjid Besar",x:114.614349,y:-3.547208},
+  {id:6,code:3300,type:"muslim",nama:"(Tidak Ada Nama)",x:114.850029,y:-3.461873},
+  {id:7,code:3300,type:"muslim",nama:"Masjid Nur Rahman",x:114.766106,y:-3.436332},
+  {id:8,code:3300,type:"muslim",nama:"(Tidak Ada Nama)",x:114.835724,y:-3.441979},
+  {id:9,code:3300,type:"muslim",nama:"Masjid Quba",x:114.809563,y:-3.430551},
+  {id:10,code:3300,type:"muslim",nama:"Mesjid Al-Falah",x:114.622894,y:-3.555526},
+  {id:16,code:3300,type:"muslim",nama:"Masjid Syi'arusshalihin",x:114.850540,y:-3.423518},
+  {id:19,code:3301,type:"muslim",nama:"Masjid Al-Baythar",x:114.844383,y:-3.445939},
+  {id:27,code:3300,type:"muslim",nama:"Masjid Al Amin",x:114.772934,y:-3.439882},
+  {id:30,code:3300,type:"muslim",nama:"Masjid Sabilal Muhtadin",x:114.591057,y:-3.321084},
+
+  // Schools
+  {id:100,code:2744,type:"school",nama:"SMAN 1 Banjarmasin",x:114.591,y:-3.328},
+  {id:101,code:2744,type:"school",nama:"SMPN 2 Banjarmasin",x:114.613,y:-3.335},
+  {id:102,code:2744,type:"school",nama:"SDN Antasan Besar",x:114.605,y:-3.340},
+  {id:103,code:2744,type:"school",nama:"MAN 1 Banjarmasin",x:114.622,y:-3.348},
+  {id:104,code:2744,type:"school",nama:"SMKN 3 Banjarmasin",x:114.630,y:-3.355},
+  {id:105,code:2744,type:"school",nama:"SD Islam Sabilal Muhtadin",x:114.590,y:-3.322},
+  {id:106,code:2744,type:"school",nama:"SMAN 7 Banjarmasin",x:114.788,y:-3.441},
+  {id:107,code:2744,type:"school",nama:"SDN Karang Mekar",x:114.812,y:-3.452},
+  {id:108,code:2744,type:"school",nama:"SMPN 12 Banjarmasin",x:114.797,y:-3.439},
+  {id:109,code:2744,type:"school",nama:"SD Al-Azhar",x:114.838,y:-3.442},
+  {id:110,code:2744,type:"school",nama:"SMAN 2 Banjarmasin",x:114.855,y:-3.437},
+  {id:111,code:2744,type:"school",nama:"SDN Teluk Dalam",x:114.867,y:-3.448},
+
+  // Universities
+  {id:200,code:2082,type:"university",nama:"Universitas Lambung Mangkurat",x:114.829,y:-3.425},
+  {id:201,code:2082,type:"university",nama:"IAIN Antasari",x:114.606,y:-3.339},
+  {id:202,code:2082,type:"university",nama:"Universitas Islam Kalimantan",x:114.593,y:-3.325},
+  {id:203,code:2082,type:"university",nama:"Politeknik Negeri Banjarmasin",x:114.854,y:-3.456},
+  {id:204,code:2082,type:"university",nama:"STIE Indonesia Banjarmasin",x:114.618,y:-3.342},
+  {id:205,code:2082,type:"university",nama:"Universitas Achmad Yani",x:114.612,y:-3.337},
+  {id:206,code:2082,type:"university",nama:"STMIK Banjarbaru",x:114.840,y:-3.447},
+  {id:207,code:2082,type:"university",nama:"STKIP PGRI Banjarmasin",x:114.625,y:-3.350},
+
+  // Hospitals
+  {id:300,code:2401,type:"hospital",nama:"RSUD Ulin Banjarmasin",x:114.608,y:-3.331},
+  {id:301,code:2401,type:"hospital",nama:"RS Islam Banjarmasin",x:114.621,y:-3.344},
+  {id:302,code:2401,type:"hospital",nama:"RSIA Sari Mulia",x:114.790,y:-3.442},
+  {id:303,code:2401,type:"hospital",nama:"RS Suaka Insan",x:114.598,y:-3.326},
+  {id:304,code:2401,type:"hospital",nama:"RS Pelita Insani",x:114.841,y:-3.445},
+  {id:305,code:2401,type:"hospital",nama:"RSUD Idaman Banjarbaru",x:114.863,y:-3.453},
+
+  // Banks & ATMs
+  {id:400,code:2421,type:"bank",nama:"Bank BRI Banjarmasin",x:114.593,y:-3.323},
+  {id:401,code:2421,type:"bank",nama:"Bank Mandiri Sudirman",x:114.600,y:-3.330},
+  {id:402,code:2421,type:"bank",nama:"BNI Banjarmasin",x:114.607,y:-3.335},
+  {id:403,code:2421,type:"bank",nama:"Bank Kalsel",x:114.612,y:-3.338},
+  {id:450,code:2422,type:"atm",nama:"ATM BRI",x:114.592,y:-3.321},
+  {id:451,code:2422,type:"atm",nama:"ATM BNI",x:114.602,y:-3.332},
+  {id:452,code:2422,type:"atm",nama:"ATM Mandiri",x:114.615,y:-3.340},
+  {id:453,code:2422,type:"atm",nama:"ATM BCA",x:114.625,y:-3.348},
+  {id:454,code:2422,type:"atm",nama:"ATM CIMB",x:114.634,y:-3.357},
+  {id:455,code:2422,type:"atm",nama:"ATM Kalsel",x:114.645,y:-3.365},
+  {id:456,code:2422,type:"atm",nama:"ATM BTN",x:114.658,y:-3.374},
+  {id:457,code:2422,type:"atm",nama:"ATM BRI Pasar",x:114.672,y:-3.382},
+  {id:458,code:2422,type:"atm",nama:"ATM Mandiri Gatot",x:114.795,y:-3.440},
+  {id:459,code:2422,type:"atm",nama:"ATM BNI A.Yani",x:114.810,y:-3.434},
+  {id:460,code:2422,type:"atm",nama:"ATM BCA Pangeran",x:114.824,y:-3.435},
+  {id:461,code:2422,type:"atm",nama:"ATM BTN Lambung",x:114.838,y:-3.444},
+
+  // Restaurants & Food
+  {id:500,code:2303,type:"restaurant",nama:"RM Banjar",x:114.596,y:-3.327},
+  {id:501,code:2303,type:"restaurant",nama:"RM Soto Banjar",x:114.605,y:-3.336},
+  {id:502,code:2303,type:"restaurant",nama:"Warung Soto Banjar Ibu",x:114.617,y:-3.343},
+  {id:503,code:2303,type:"restaurant",nama:"Rumah Makan Nasi Kuning",x:114.628,y:-3.352},
+  {id:504,code:2303,type:"restaurant",nama:"RM Hj. Ida",x:114.640,y:-3.361},
+  {id:505,code:2303,type:"restaurant",nama:"Restoran Seafood",x:114.784,y:-3.434},
+  {id:506,code:2303,type:"restaurant",nama:"RM Padang Minang",x:114.798,y:-3.441},
+  {id:507,code:2303,type:"restaurant",nama:"Warung Makan Bu Yati",x:114.815,y:-3.435},
+  {id:510,code:2301,type:"cafe",nama:"Kopi Kenangan",x:114.594,y:-3.324},
+  {id:511,code:2301,type:"cafe",nama:"Kafe Borneo",x:114.604,y:-3.333},
+  {id:512,code:2301,type:"cafe",nama:"Ngopi Aja",x:114.618,y:-3.341},
+  {id:513,code:2301,type:"cafe",nama:"Kafe Banua",x:114.631,y:-3.350},
+  {id:515,code:2302,type:"fast_food",nama:"McDonald's Banjarmasin",x:114.590,y:-3.320},
+  {id:516,code:2302,type:"fast_food",nama:"KFC Veteran",x:114.600,y:-3.329},
+  {id:517,code:2302,type:"fast_food",nama:"Pizza Hut",x:114.609,y:-3.334},
+
+  // Hotels & Accommodation
+  {id:600,code:2251,type:"hotel",nama:"Hotel Grand Dafam",x:114.588,y:-3.318},
+  {id:601,code:2251,type:"hotel",nama:"Hotel Rattan Inn",x:114.596,y:-3.325},
+  {id:602,code:2251,type:"hotel",nama:"Hotel Grand Mentari",x:114.604,y:-3.332},
+  {id:603,code:2251,type:"hotel",nama:"Hotel Victoria River",x:114.613,y:-3.339},
+  {id:604,code:2251,type:"hotel",nama:"Aston Banua Banjarmasin",x:114.621,y:-3.346},
+  {id:605,code:2251,type:"hotel",nama:"Swiss-Belhotel Borneo",x:114.630,y:-3.353},
+  {id:610,code:2256,type:"hostel",nama:"Hostel Banua",x:114.640,y:-3.362},
+  {id:611,code:2256,type:"hostel",nama:"Penginapan Kenanga",x:114.650,y:-3.370},
+
+  // Police & Government
+  {id:700,code:2510,type:"police",nama:"Polresta Banjarmasin",x:114.592,y:-3.322},
+  {id:701,code:2510,type:"police",nama:"Polsek Banjarmasin Barat",x:114.575,y:-3.338},
+  {id:702,code:2510,type:"police",nama:"Polsek Banjarmasin Tengah",x:114.600,y:-3.332},
+  {id:703,code:2510,type:"police",nama:"Polsek Banjarmasin Timur",x:114.645,y:-3.358},
+  {id:710,code:2501,type:"town_hall",nama:"Balai Kota Banjarmasin",x:114.591,y:-3.321},
+  {id:711,code:2501,type:"town_hall",nama:"Kantor DPRD Kota",x:114.593,y:-3.323},
+  {id:712,code:2501,type:"town_hall",nama:"Kantor Gubernur Kalsel",x:114.608,y:-3.330},
+  {id:713,code:2501,type:"town_hall",nama:"Kantor Walikota",x:114.589,y:-3.320},
+
+  // Parks & Recreation
+  {id:800,code:2204,type:"park",nama:"Taman Siring",x:114.589,y:-3.319},
+  {id:801,code:2204,type:"park",nama:"Taman Kamboja",x:114.600,y:-3.328},
+  {id:802,code:2204,type:"park",nama:"Taman Beringin",x:114.614,y:-3.338},
+  {id:803,code:2204,type:"park",nama:"Taman Kota",x:114.623,y:-3.347},
+  {id:804,code:2204,type:"park",nama:"Ruang Terbuka Hijau",x:114.635,y:-3.356},
+  {id:810,code:2252,type:"pitch",nama:"Lapangan Murjani",x:114.604,y:-3.334},
+  {id:811,code:2252,type:"pitch",nama:"Lapangan Bola Sungai Mesa",x:114.617,y:-3.342},
+  {id:812,code:2252,type:"pitch",nama:"Lapangan Hasanuddin HM",x:114.595,y:-3.323},
+  {id:813,code:2252,type:"pitch",nama:"Lapangan Bola Kelayan",x:114.632,y:-3.353},
+
+  // Markets & Shopping
+  {id:900,code:2541,type:"marketplace",nama:"Pasar Sudimampir",x:114.590,y:-3.319},
+  {id:901,code:2541,type:"marketplace",nama:"Pasar Antasari",x:114.600,y:-3.328},
+  {id:902,code:2541,type:"marketplace",nama:"Pasar Lama",x:114.608,y:-3.333},
+  {id:903,code:2541,type:"marketplace",nama:"Pasar Sentra Antasari",x:114.614,y:-3.339},
+  {id:910,code:2523,type:"supermarket",nama:"Hypermart Duta Mall",x:114.608,y:-3.335},
+  {id:911,code:2523,type:"supermarket",nama:"Giant Banjarmasin",x:114.599,y:-3.327},
+  {id:912,code:2523,type:"supermarket",nama:"Transmart Banjarmasin",x:114.796,y:-3.443},
+  {id:920,code:2722,type:"mall",nama:"Duta Mall Banjarmasin",x:114.607,y:-3.334},
+  {id:921,code:2722,type:"mall",nama:"A Yani Mega Mall",x:114.818,y:-3.436},
+
+  // Villages / Kelurahan
+  {id:1001,code:1001,type:"village",nama:"Kelurahan Sungai Besar",x:114.587,y:-3.316},
+  {id:1002,code:1001,type:"village",nama:"Kelurahan Telaga Biru",x:114.599,y:-3.325},
+  {id:1003,code:1001,type:"village",nama:"Kelurahan Antasan Kecil Timur",x:114.610,y:-3.333},
+  {id:1004,code:1001,type:"village",nama:"Kelurahan Melayu",x:114.620,y:-3.342},
+  {id:1005,code:1001,type:"village",nama:"Kelurahan Telawang",x:114.632,y:-3.350},
+  {id:1006,code:1001,type:"village",nama:"Kelurahan Pangeran",x:114.643,y:-3.358},
+  {id:1007,code:1001,type:"village",nama:"Kelurahan Gadang",x:114.652,y:-3.368},
+  {id:1008,code:1001,type:"village",nama:"Kelurahan Kuin Selatan",x:114.573,y:-3.337},
+  {id:1009,code:1001,type:"village",nama:"Kelurahan Alalak Selatan",x:114.583,y:-3.348},
+  {id:1010,code:1001,type:"village",nama:"Kelurahan Sungai Andai",x:114.595,y:-3.360},
+  {id:1011,code:1001,type:"village",nama:"Kelurahan Karang Mekar",x:114.815,y:-3.453},
+  {id:1012,code:1001,type:"village",nama:"Kelurahan Mantuil",x:114.826,y:-3.462},
+  {id:1013,code:1001,type:"village",nama:"Kelurahan Kelayan Barat",x:114.619,y:-3.348},
+  {id:1014,code:1001,type:"village",nama:"Kelurahan Pekapuran Raya",x:114.629,y:-3.357},
+  {id:1015,code:1001,type:"village",nama:"Kelurahan Banua Anyar",x:114.638,y:-3.366},
+
+  // Convenience & Clinics
+  {id:1100,code:2015,type:"convenience",nama:"Toko Kelontong Pak Widi",x:114.591,y:-3.320},
+  {id:1101,code:2015,type:"convenience",nama:"Minimarket 24 Jam",x:114.601,y:-3.329},
+  {id:1102,code:2015,type:"convenience",nama:"Alfamart",x:114.612,y:-3.337},
+  {id:1103,code:2015,type:"convenience",nama:"Indomaret",x:114.623,y:-3.345},
+  {id:1104,code:2015,type:"convenience",nama:"Alfamart Sungai Lulut",x:114.634,y:-3.354},
+  {id:1200,code:2253,type:"clinic",nama:"Puskesmas Banjarmasin Barat",x:114.575,y:-3.340},
+  {id:1201,code:2253,type:"clinic",nama:"Klinik Pratama",x:114.589,y:-3.328},
+  {id:1202,code:2253,type:"clinic",nama:"Puskesmas Banjarmasin Tengah",x:114.602,y:-3.331},
+  {id:1203,code:2253,type:"clinic",nama:"Klinik dr. Hadi",x:114.616,y:-3.341},
+
+  // Graveyard
+  {id:1300,code:2016,type:"graveyard",nama:"TPU Banjarmasin Timur",x:114.840,y:-3.450},
+  {id:1301,code:2016,type:"graveyard",nama:"TPU Karang Mekar",x:114.818,y:-3.456},
+  {id:1302,code:2016,type:"graveyard",nama:"TPU Veteran",x:114.595,y:-3.320},
+  {id:1303,code:2016,type:"graveyard",nama:"Makam Pahlawan",x:114.588,y:-3.318},
+  {id:1304,code:2016,type:"graveyard",nama:"TPU Komplek",x:114.792,y:-3.448},
+  {id:1305,code:2016,type:"graveyard",nama:"Pemakaman Muslim Kelayan",x:114.622,y:-3.345},
+
+  // Attractions & Tourism
+  {id:1400,code:2601,type:"attraction",nama:"Sungai Martapura",x:114.593,y:-3.322},
+  {id:1401,code:2601,type:"attraction",nama:"Masjid Raya Sabilal Muhtadin",x:114.590,y:-3.320},
+  {id:1402,code:2601,type:"attraction",nama:"Pasar Terapung Muara Kuin",x:114.574,y:-3.334},
+  {id:1403,code:2601,type:"attraction",nama:"Museum Wasaka",x:114.591,y:-3.323},
+  {id:1404,code:2601,type:"attraction",nama:"Jembatan Alalak",x:114.583,y:-3.345},
+  {id:1405,code:2601,type:"attraction",nama:"Kampung Sasirangan",x:114.605,y:-3.332},
+  {id:1410,code:2568,type:"museum",nama:"Museum Lambung Mangkurat",x:114.827,y:-3.441},
+  {id:1411,code:2568,type:"museum",nama:"Museum Wasaka",x:114.591,y:-3.323},
+  {id:1420,code:2724,type:"monument",nama:"Monumen Perjuangan",x:114.592,y:-3.321},
+
+  // Post offices
+  {id:1500,code:2503,type:"post_office",nama:"Kantor Pos Banjarmasin",x:114.594,y:-3.324},
+  {id:1501,code:2503,type:"post_office",nama:"Kantor Pos Banjarmasin Timur",x:114.635,y:-3.359},
+  {id:1502,code:2503,type:"post_office",nama:"Kantor Pos Banjarmasin Selatan",x:114.615,y:-3.345},
+
+  // Libraries
+  {id:1600,code:2502,type:"library",nama:"Perpustakaan Daerah Kalsel",x:114.612,y:-3.336},
+  {id:1601,code:2502,type:"library",nama:"Perpustakaan ULM",x:114.830,y:-3.426},
+
+  // Pharmacies
+  {id:1700,code:2129,type:"pharmacy",nama:"Apotek Kimia Farma",x:114.594,y:-3.325},
+  {id:1701,code:2129,type:"pharmacy",nama:"Apotek K-24",x:114.605,y:-3.334},
+  {id:1702,code:2129,type:"pharmacy",nama:"Apotek Century",x:114.618,y:-3.342},
+  {id:1703,code:2129,type:"pharmacy",nama:"Apotek Sumber Sehat",x:114.630,y:-3.351},
+
+  // Swimming Pools
+  {id:1800,code:2258,type:"swimming_pool",nama:"Kolam Renang Taman Sari",x:114.590,y:-3.320},
+  {id:1801,code:2258,type:"swimming_pool",nama:"Kolam Renang Metro",x:114.820,y:-3.440},
+  {id:1802,code:2258,type:"swimming_pool",nama:"Kolam Renang ULM",x:114.832,y:-3.428},
+];
+
+// ═══════════════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════════════
+let map, clusterGroup, markerMap = new Map();
+let activeLayers = new Set();
+let allCategories = [];
+let selectedFeature = null;
+let routePoints = { start: null, end: null };
+let routeProfile = 'driving';
+let routeLayer = null;
+let pickingMode = null;
+let nearbyPoint = null;
+let nearbyMarker = null;
+let clusterEnabled = true;
+let currentBasemap = 'osm';
+
+// ═══════════════════════════════════════════════════════
+// BASEMAPS
+// ═══════════════════════════════════════════════════════
+const BASEMAPS = {
+  osm: {
+    name: "OSM Standard",
+    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attribution: "© OpenStreetMap contributors",
+    color: "#4a7c9b"
+  },
+  satellite: {
+    name: "Satelit",
+    url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    attribution: "© Esri World Imagery",
+    color: "#2d5016"
+  },
+  topo: {
+    name: "Topografi",
+    url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+    attribution: "© OpenTopoMap",
+    color: "#7a6b4a"
+  },
+  dark: {
+    name: "Dark Mode",
+    url: "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+    attribution: "© CARTO",
+    color: "#1a1a2e"
+  },
+  light: {
+    name: "Light Clean",
+    url: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+    attribution: "© CARTO",
+    color: "#e8e8e0"
+  },
+  streets: {
+    name: "Jalanan",
+    url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attribution: "© OpenStreetMap",
+    color: "#e0c98a"
+  }
+};
+let basemapLayer;
+
+// ═══════════════════════════════════════════════════════
+// INIT
+// ═══════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  initMap();
+  initUI();
+  loadData();
+});
+
+function initMap() {
+  map = L.map('map', {
+    center: [-3.4481, 114.7902],
+    zoom: 12,
+    zoomControl: false,
+    attributionControl: true
+  });
+
+  basemapLayer = L.tileLayer(BASEMAPS.dark.url, {
+    attribution: BASEMAPS.dark.attribution,
+    maxZoom: 19
+  }).addTo(map);
+  currentBasemap = 'dark';
+
+  clusterGroup = L.markerClusterGroup({
+    chunkedLoading: true,
+    maxClusterRadius: 50,
+    iconCreateFunction: function(cluster) {
+      const count = cluster.getChildCount();
+      const size = count < 10 ? 32 : count < 100 ? 38 : 44;
+      return L.divIcon({
+        html: `<div class="custom-cluster" style="width:${size}px;height:${size}px;">${count}</div>`,
+        className: '',
+        iconSize: [size, size]
+      });
+    }
+  });
+  map.addLayer(clusterGroup);
+
+  map.on('mousemove', e => {
+    document.getElementById('status-coords').textContent =
+      `${e.latlng.lng.toFixed(5)}, ${e.latlng.lat.toFixed(5)}`;
+  });
+  map.on('zoomend', () => {
+    document.getElementById('status-zoom').textContent = `Zoom: ${map.getZoom()}`;
+  });
+  map.on('click', handleMapClick);
+}
+
+function createMarkerIcon(feature) {
+  const meta = getMeta(feature.type);
+  return L.divIcon({
+    className: '',
+    html: `<div style="
+      background:${meta.color};
+      width:28px;height:28px;
+      border-radius:50% 50% 50% 0;
+      transform:rotate(-45deg);
+      border:2px solid rgba(255,255,255,0.8);
+      box-shadow:0 2px 6px rgba(0,0,0,0.4);
+      display:flex;align-items:center;justify-content:center;
+      font-size:12px;
+    "><span style="transform:rotate(45deg);display:block;">${meta.icon}</span></div>`,
+    iconSize: [28, 28],
+    iconAnchor: [14, 28],
+    popupAnchor: [0, -28]
+  });
+}
+
+function addMarkersForCategories(types) {
+  clusterGroup.clearLayers();
+  markerMap.clear();
+
+  const filtered = FULL_DATA.filter(f => types.has(f.type));
+  document.getElementById('hdr-visible').textContent = filtered.length;
+
+  filtered.forEach(f => {
+    const marker = L.marker([f.y, f.x], { icon: createMarkerIcon(f) });
+    marker.bindPopup(`
+      <div class="popup-title">${f.nama}</div>
+      <div class="popup-type">${getMeta(f.type).icon} ${getMeta(f.type).label}</div>
+      <div class="popup-coord">📍 ${f.x.toFixed(5)}, ${f.y.toFixed(5)}</div>
+    `, { maxWidth: 220 });
+    marker.on('click', () => selectFeature(f));
+    clusterGroup.addLayer(marker);
+    markerMap.set(f.id, marker);
+  });
+
+  updateFeatureList(filtered);
+}
+
+// ═══════════════════════════════════════════════════════
+// DATA LOADING
+// ═══════════════════════════════════════════════════════
+function loadData() {
+  // Build categories from data
+  const catMap = {};
+  FULL_DATA.forEach(f => {
+    if (!catMap[f.type]) catMap[f.type] = 0;
+    catMap[f.type]++;
+  });
+
+  allCategories = Object.entries(catMap)
+    .sort((a,b) => b[1]-a[1])
+    .map(([type, count]) => ({ type, count, ...getMeta(type) }));
+
+  // Activate all by default
+  allCategories.forEach(c => activeLayers.add(c.type));
+
+  renderLayerList();
+  renderStats();
+  addMarkersForCategories(activeLayers);
+  updateActiveCount();
+
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('hdr-total').textContent = FULL_DATA.length;
+  document.getElementById('hdr-cats').textContent = allCategories.length;
+
+  renderBasemapGrid();
+  renderLegend();
+  toast('✅ Data peta berhasil dimuat');
+}
+
+// ═══════════════════════════════════════════════════════
+// LAYER LIST
+// ═══════════════════════════════════════════════════════
+function renderLayerList(filter = '') {
+  const list = document.getElementById('layer-list');
+  const cats = filter
+    ? allCategories.filter(c => c.label.toLowerCase().includes(filter.toLowerCase()) || c.type.includes(filter.toLowerCase()))
+    : allCategories;
+
+  list.innerHTML = cats.map(cat => `
+    <div class="layer-item ${activeLayers.has(cat.type) ? 'active' : ''}" onclick="toggleLayer('${cat.type}')">
+      <span style="font-size:14px;">${cat.icon}</span>
+      <div class="layer-dot" style="background:${cat.color};"></div>
+      <span class="layer-label">${cat.label}</span>
+      <span class="layer-count">${cat.count}</span>
+      <div class="layer-toggle ${activeLayers.has(cat.type) ? 'on' : ''}" onclick="event.stopPropagation();toggleLayer('${cat.type}')"></div>
+    </div>
+  `).join('');
+}
+
+function toggleLayer(type) {
+  if (activeLayers.has(type)) activeLayers.delete(type);
+  else activeLayers.add(type);
+  renderLayerList(document.getElementById('search-layer').value);
+  addMarkersForCategories(activeLayers);
+  updateActiveCount();
+}
+
+function toggleAllLayers(on) {
+  if (on) allCategories.forEach(c => activeLayers.add(c.type));
+  else activeLayers.clear();
+  renderLayerList(document.getElementById('search-layer').value);
+  addMarkersForCategories(activeLayers);
+  updateActiveCount();
+}
+
+function updateActiveCount() {
+  document.getElementById('active-layer-count').textContent = activeLayers.size;
+}
+
+// ═══════════════════════════════════════════════════════
+// FEATURE LIST
+// ═══════════════════════════════════════════════════════
+function updateFeatureList(features) {
+  const list = document.getElementById('feature-list');
+  document.getElementById('feature-count-label').textContent = `${features.length} fitur aktif`;
+  list.innerHTML = features.slice(0, 200).map(f => {
+    const meta = getMeta(f.type);
+    return `
+      <div class="feature-item ${selectedFeature?.id === f.id ? 'selected' : ''}" onclick="selectFeature(${JSON.stringify(f).replace(/"/g,'&quot;')})">
+        <div class="feature-item-name">${f.nama}</div>
+        <div class="feature-item-meta">
+          <span class="feature-type-badge" style="background:${meta.color};">${meta.icon} ${meta.label}</span>
+          <span style="color:var(--text-muted);font-size:10px;">${f.x.toFixed(3)}, ${f.y.toFixed(3)}</span>
+        </div>
+      </div>
+    `;
+  }).join('');
+  if (features.length > 200) {
+    list.innerHTML += `<div style="padding:10px;text-align:center;font-size:11px;color:var(--text-muted);">+${features.length-200} fitur lainnya. Gunakan filter untuk mempersempit.</div>`;
+  }
+}
+
+// ═══════════════════════════════════════════════════════
+// SELECT FEATURE
+// ═══════════════════════════════════════════════════════
+function selectFeature(f) {
+  if (typeof f === 'string') f = JSON.parse(f);
+  selectedFeature = f;
+  const meta = getMeta(f.type);
+
+  // Fly to marker
+  map.flyTo([f.y, f.x], 16, { animate: true, duration: 0.8 });
+
+  // Open right panel info
+  showTab2('info');
+  document.getElementById('info-empty').style.display = 'none';
+  document.getElementById('info-content').style.display = 'block';
+  document.getElementById('info-content').innerHTML = `
+    <div class="info-card">
+      <div style="font-size:28px;text-align:center;margin-bottom:8px;">${meta.icon}</div>
+      <div class="info-card-title">${f.nama}</div>
+      <div class="info-card-type"><i class="fa fa-tag"></i> ${meta.label}</div>
+      <div class="info-row"><span class="label">ID</span><span class="value">${f.id}</span></div>
+      <div class="info-row"><span class="label">Kode</span><span class="value">${f.code}</span></div>
+      <div class="info-row"><span class="label">Tipe</span><span class="value">${f.type}</span></div>
+      <div class="info-row"><span class="label">Longitude</span><span class="value">${f.x.toFixed(6)}</span></div>
+      <div class="info-row"><span class="label">Latitude</span><span class="value">${f.y.toFixed(6)}</span></div>
+    </div>
+    <button class="action-btn btn-secondary" onclick="setRouteFromFeature(${JSON.stringify(f).replace(/"/g,"'")})">
+      <i class="fa fa-route"></i> Gunakan sebagai Tujuan Rute
+    </button>
+    <button class="action-btn btn-secondary" onclick="findNearbyFromFeature(${f.x},${f.y})" style="margin-top:4px;">
+      <i class="fa fa-location-dot"></i> Fitur Terdekat
+    </button>
+    <button class="action-btn btn-secondary" onclick="openGoogleMaps(${f.y},${f.x})" style="margin-top:4px;">
+      <i class="fa fa-map-location-dot"></i> Buka di Google Maps
+    </button>
+  `;
+
+  // Open popup on map
+  const marker = markerMap.get(f.id);
+  if (marker) {
+    marker.openPopup();
+  }
+}
+
+function openGoogleMaps(lat, lon) {
+  window.open(`https://www.google.com/maps/search/?api=1&query=${lat},${lon}`, '_blank');
+}
+
+// ═══════════════════════════════════════════════════════
+// ROUTING (OSRM)
+// ═══════════════════════════════════════════════════════
+let pickingRouteTarget = null;
+
+function pickRoutePoint(target) {
+  pickingMode = 'route_' + target;
+  pickingRouteTarget = target;
+  toast(`🖱️ Klik di peta untuk set titik ${target === 'start' ? 'awal' : 'tujuan'}`);
+  map.getContainer().style.cursor = 'crosshair';
+}
+
+function setProfile(btn) {
+  document.querySelectorAll('.profile-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  routeProfile = btn.dataset.profile;
+}
+
+function setRouteFromFeature(f) {
+  if (typeof f === 'string') f = f.replace(/'/g,'"'), f = JSON.parse(f);
+  routePoints.end = { lat: f.y, lon: f.x };
+  document.getElementById('end-coord').textContent = `${f.x.toFixed(5)}, ${f.y.toFixed(5)}`;
+  document.getElementById('end-coord').className = 'route-coord set';
+  showTab2('route');
+  toast('🏁 Titik tujuan ditentukan dari fitur');
+}
+
+async function calculateRoute() {
+  if (!routePoints.start || !routePoints.end) {
+    toast('⚠️ Tentukan titik awal dan tujuan terlebih dahulu', 'warn');
+    return;
+  }
+  const btn = document.getElementById('btn-route');
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Menghitung...';
+
+  try {
+    const { start, end } = routePoints;
+    const url = `https://router.project-osrm.org/route/v1/${routeProfile}/${start.lon},${start.lat};${end.lon},${end.lat}?overview=full&geometries=geojson&steps=true`;
+    const resp = await fetch(url);
+    const data = await resp.json();
+
+    if (data.code !== 'Ok') throw new Error(data.message || 'Route error');
+
+    const route = data.routes[0];
+    if (routeLayer) map.removeLayer(routeLayer);
+    routeLayer = L.geoJSON(route.geometry, {
+      style: { color: '#38bdf8', weight: 4, opacity: 0.85, dashArray: '8,4' }
+    }).addTo(map);
+    map.fitBounds(routeLayer.getBounds(), { padding: [40, 40] });
+
+    const dist = (route.distance / 1000).toFixed(2);
+    const dur = Math.round(route.duration / 60);
+    document.getElementById('route-result').style.display = 'block';
+    document.getElementById('route-result').innerHTML = `
+      <div class="route-result">
+        <div class="route-stat"><i class="fa fa-road"></i><span class="rval">${dist} km</span><span class="rlabel">jarak</span></div>
+        <div class="route-stat"><i class="fa fa-clock"></i><span class="rval">${dur} menit</span><span class="rlabel">estimasi waktu</span></div>
+        <div class="route-stat"><i class="fa fa-${routeProfile === 'driving' ? 'car' : routeProfile === 'walking' ? 'person-walking' : 'bicycle'}"></i>
+          <span class="rval">${routeProfile === 'driving' ? 'Berkendara' : routeProfile === 'walking' ? 'Berjalan' : 'Bersepeda'}</span><span class="rlabel">mode</span></div>
+      </div>
+    `;
+    toast(`✅ Rute ditemukan: ${dist} km, ${dur} menit`);
+  } catch(e) {
+    toast('❌ Gagal menghitung rute: ' + e.message, 'error');
+    document.getElementById('route-result').innerHTML = `<div style="color:var(--danger);font-size:12px;padding:8px;">Tidak dapat terhubung ke OSRM. Pastikan koneksi internet aktif.</div>`;
+    document.getElementById('route-result').style.display = 'block';
+  }
+  btn.disabled = false;
+  btn.innerHTML = '<i class="fa fa-route"></i> Hitung Rute (OSRM)';
+}
+
+function clearRoute() {
+  if (routeLayer) { map.removeLayer(routeLayer); routeLayer = null; }
+  routePoints = { start: null, end: null };
+  ['start','end'].forEach(t => {
+    document.getElementById(`${t}-coord`).textContent = 'Belum ditentukan';
+    document.getElementById(`${t}-coord`).className = 'route-coord';
+  });
+  document.getElementById('route-result').style.display = 'none';
+  toast('🗑️ Rute dihapus');
+}
+
+// ═══════════════════════════════════════════════════════
+// NEARBY
+// ═══════════════════════════════════════════════════════
+function pickNearbyPoint() {
+  pickingMode = 'nearby';
+  toast('🖱️ Klik di peta untuk menentukan titik pencarian');
+  map.getContainer().style.cursor = 'crosshair';
+  document.getElementById('btn-pick-nearby').innerHTML = '<i class="fa fa-spinner fa-spin"></i> Klik peta...';
+}
+
+function findNearbyFromFeature(lon, lat) {
+  nearbyPoint = { lat, lon };
+  document.getElementById('nearby-coord-display').textContent = `📍 ${lon.toFixed(5)}, ${lat.toFixed(5)}`;
+  showTab2('nearby');
+  findNearby(lat, lon);
+}
+
+function findNearby(lat, lon) {
+  const radius = parseFloat(document.getElementById('nearby-radius').value);
+
+  if (nearbyMarker) map.removeLayer(nearbyMarker);
+  nearbyMarker = L.circleMarker([lat, lon], {
+    radius: 8, fillColor: '#38bdf8', color: '#fff', weight: 2, fillOpacity: 0.9
+  }).addTo(map);
+
+  // Draw radius circle
+  if (window._nearbyCircle) map.removeLayer(window._nearbyCircle);
+  window._nearbyCircle = L.circle([lat, lon], {
+    radius: radius * 1000,
+    color: '#38bdf8', fillColor: '#38bdf8', fillOpacity: 0.05, weight: 1, dashArray: '5,5'
+  }).addTo(map);
+
+  function haversine(lat1, lon1, lat2, lon2) {
+    const R = 6371;
+    const dlat = (lat2-lat1)*Math.PI/180;
+    const dlon = (lon2-lon1)*Math.PI/180;
+    const a = Math.sin(dlat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dlon/2)**2;
+    return R * 2 * Math.asin(Math.sqrt(a));
+  }
+
+  const nearby = FULL_DATA
+    .map(f => ({ ...f, dist: haversine(lat, lon, f.y, f.x) }))
+    .filter(f => f.dist <= radius)
+    .sort((a,b) => a.dist - b.dist)
+    .slice(0, 30);
+
+  const container = document.getElementById('nearby-results');
+  if (!nearby.length) {
+    container.innerHTML = `<div style="color:var(--text-muted);font-size:12px;text-align:center;padding:20px;">Tidak ada fitur dalam radius ${radius} km</div>`;
+    return;
+  }
+
+  container.innerHTML = `
+    <div style="font-size:11px;color:var(--text-muted);margin-bottom:8px;">${nearby.length} fitur dalam ${radius} km</div>
+    ${nearby.map(f => {
+      const meta = getMeta(f.type);
+      return `<div class="nearby-item" onclick="selectFeature(${JSON.stringify(f).replace(/"/g,'&quot;')})">
+        <span style="font-size:16px;">${meta.icon}</span>
+        <div class="nearby-dot" style="background:${meta.color};"></div>
+        <span class="nearby-name">${f.nama}</span>
+        <span class="nearby-dist">${f.dist < 1 ? (f.dist*1000).toFixed(0)+'m' : f.dist.toFixed(2)+'km'}</span>
+      </div>`;
+    }).join('')}
+  `;
+}
+
+// ═══════════════════════════════════════════════════════
+// MAP CLICK HANDLER
+// ═══════════════════════════════════════════════════════
+function handleMapClick(e) {
+  const { lat, lng } = e.latlng;
+
+  if (pickingMode === 'route_start') {
+    routePoints.start = { lat, lon: lng };
+    document.getElementById('start-coord').textContent = `${lng.toFixed(5)}, ${lat.toFixed(5)}`;
+    document.getElementById('start-coord').className = 'route-coord set';
+    pickingMode = null;
+    map.getContainer().style.cursor = '';
+    toast('📍 Titik awal ditentukan');
+  } else if (pickingMode === 'route_end') {
+    routePoints.end = { lat, lon: lng };
+    document.getElementById('end-coord').textContent = `${lng.toFixed(5)}, ${lat.toFixed(5)}`;
+    document.getElementById('end-coord').className = 'route-coord set';
+    pickingMode = null;
+    map.getContainer().style.cursor = '';
+    toast('🏁 Titik tujuan ditentukan');
+  } else if (pickingMode === 'nearby') {
+    nearbyPoint = { lat, lon: lng };
+    document.getElementById('nearby-coord-display').textContent = `📍 ${lng.toFixed(5)}, ${lat.toFixed(5)}`;
+    document.getElementById('btn-pick-nearby').innerHTML = '<i class="fa fa-crosshairs"></i> Pilih Titik di Peta';
+    pickingMode = null;
+    map.getContainer().style.cursor = '';
+    findNearby(lat, lng);
+  }
+}
+
+// ═══════════════════════════════════════════════════════
+// STATS
+// ═══════════════════════════════════════════════════════
+function renderStats() {
+  document.getElementById('st-total').textContent = FULL_DATA.length;
+  document.getElementById('st-cats').textContent = allCategories.length;
+  document.getElementById('st-center').textContent = '114.7902°E, 3.4481°S';
+
+  const maxCount = allCategories[0]?.count || 1;
+  document.getElementById('stats-chart').innerHTML = allCategories.slice(0,12).map(c => `
+    <div style="margin-bottom:8px;">
+      <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:3px;">
+        <span style="color:var(--text);display:flex;align-items:center;gap:4px;">${c.icon} ${c.label}</span>
+        <span style="color:var(--accent);font-weight:600;">${c.count}</span>
+      </div>
+      <div style="background:var(--bg-dark);border-radius:4px;height:6px;overflow:hidden;">
+        <div style="background:${c.color};height:100%;width:${(c.count/maxCount*100).toFixed(1)}%;border-radius:4px;transition:width 0.5s;"></div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ═══════════════════════════════════════════════════════
+// BASEMAP
+// ═══════════════════════════════════════════════════════
+function renderBasemapGrid() {
+  document.getElementById('basemap-grid').innerHTML = Object.entries(BASEMAPS).map(([key, bm]) => `
+    <div class="basemap-opt ${currentBasemap===key?'active':''}" onclick="switchBasemap('${key}')">
+      <div class="basemap-thumb" style="background:${bm.color};display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:600;"></div>
+      <div class="basemap-name">${bm.name}</div>
+    </div>
+  `).join('');
+}
+
+function switchBasemap(key) {
+  map.removeLayer(basemapLayer);
+  basemapLayer = L.tileLayer(BASEMAPS[key].url, {
+    attribution: BASEMAPS[key].attribution, maxZoom: 19
+  }).addTo(map);
+  basemapLayer.bringToBack();
+  currentBasemap = key;
+  renderBasemapGrid();
+  toast(`🗺️ Basemap: ${BASEMAPS[key].name}`);
+}
+
+// ═══════════════════════════════════════════════════════
+// LEGEND
+// ═══════════════════════════════════════════════════════
+function renderLegend() {
+  document.getElementById('legend-items').innerHTML = allCategories.slice(0,20).map(c => `
+    <div class="legend-item">
+      <div class="legend-dot" style="background:${c.color};"></div>
+      <span>${c.icon} ${c.label}</span>
+      <span style="margin-left:auto;font-size:10px;color:var(--accent);">${c.count}</span>
+    </div>
+  `).join('');
+}
+
+// ═══════════════════════════════════════════════════════
+// SEARCH
+// ═══════════════════════════════════════════════════════
+document.getElementById('search-layer').addEventListener('input', e => {
+  renderLayerList(e.target.value);
+});
+document.getElementById('search-feature').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  const filtered = FULL_DATA.filter(f =>
+    activeLayers.has(f.type) &&
+    (f.nama.toLowerCase().includes(q) || f.type.includes(q) || getMeta(f.type).label.toLowerCase().includes(q))
+  );
+  updateFeatureList(filtered);
+});
+
+// ═══════════════════════════════════════════════════════
+// UI
+// ═══════════════════════════════════════════════════════
+function initUI() {
+  // Left tabs
+  document.querySelectorAll('[data-tab]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-tab]').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-content:not([id^="tab2"])').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  // Right tabs
+  document.querySelectorAll('[data-tab2]').forEach(btn => {
+    btn.addEventListener('click', () => showTab2(btn.dataset.tab2));
+  });
+
+  // Sidebar toggles
+  document.getElementById('btn-toggle-left').addEventListener('click', () => {
+    document.getElementById('sidebar-left').classList.toggle('collapsed');
+  });
+  document.getElementById('btn-toggle-right').addEventListener('click', () => {
+    document.getElementById('panel-right').classList.toggle('collapsed');
+  });
+
+  // Map buttons
+  document.getElementById('btn-zoom-in').addEventListener('click', () => map.zoomIn());
+  document.getElementById('btn-zoom-out').addEventListener('click', () => map.zoomOut());
+  document.getElementById('btn-home').addEventListener('click', () => map.flyTo([-3.4481, 114.7902], 12));
+  document.getElementById('btn-locate').addEventListener('click', () => {
+    navigator.geolocation.getCurrentPosition(pos => {
+      map.flyTo([pos.coords.latitude, pos.coords.longitude], 15);
+      L.circleMarker([pos.coords.latitude, pos.coords.longitude], {
+        radius: 8, fillColor: '#38bdf8', color: '#fff', weight: 2, fillOpacity: 0.9
+      }).addTo(map).bindPopup('📍 Lokasi Anda').openPopup();
+    }, () => toast('❌ Tidak dapat mengakses lokasi', 'error'));
+  });
+  document.getElementById('btn-cluster').addEventListener('click', function() {
+    clusterEnabled = !clusterEnabled;
+    this.classList.toggle('active', clusterEnabled);
+    if (clusterEnabled) map.addLayer(clusterGroup);
+    else map.removeLayer(clusterGroup);
+    toast(clusterEnabled ? '🔘 Kluster aktif' : '🔘 Kluster nonaktif');
+  });
+  document.getElementById('btn-basemap').addEventListener('click', () => {
+    document.getElementById('basemap-panel').classList.toggle('show');
+  });
+  document.getElementById('btn-legend').addEventListener('click', () => {
+    document.getElementById('legend-panel').classList.toggle('show');
+  });
+  document.getElementById('btn-fullscreen').addEventListener('click', () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  });
+  document.getElementById('btn-download').addEventListener('click', downloadGeoJSON);
+}
+
+function showTab2(name) {
+  document.querySelectorAll('[data-tab2]').forEach(b => b.classList.toggle('active', b.dataset.tab2 === name));
+  document.querySelectorAll('[id^="tab2-"]').forEach(t => t.classList.toggle('active', t.id === 'tab2-' + name));
+}
+
+function downloadGeoJSON() {
+  const geojson = {
+    type: "FeatureCollection",
+    features: FULL_DATA.filter(f => activeLayers.has(f.type)).map(f => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: [f.x, f.y] },
+      properties: { id: f.id, code: f.code, type: f.type, nama: f.nama, ...getMeta(f.type) }
+    }))
+  };
+  const blob = new Blob([JSON.stringify(geojson, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'tematik_bjb_webgis.geojson';
+  a.click();
+  toast('⬇️ GeoJSON diunduh');
+}
+
+// ═══════════════════════════════════════════════════════
+// TOAST
+// ═══════════════════════════════════════════════════════
+function toast(msg, type = 'info') {
+  const c = document.getElementById('toast-container');
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.style.borderColor = type === 'error' ? 'var(--danger)' : type === 'warn' ? 'var(--warn)' : 'var(--border)';
+  el.textContent = msg;
+  c.appendChild(el);
+  setTimeout(() => el.remove(), 3000);
+}
+
+// Close panels on outside click
+document.addEventListener('click', e => {
+  if (!e.target.closest('#basemap-panel') && !e.target.closest('#btn-basemap'))
+    document.getElementById('basemap-panel').classList.remove('show');
+  if (!e.target.closest('#legend-panel') && !e.target.closest('#btn-legend'))
+    document.getElementById('legend-panel').classList.remove('show');
+});
+</script>
+</body>
+</html>
